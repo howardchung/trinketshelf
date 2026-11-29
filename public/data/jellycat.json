@@ -982,17 +982,6 @@
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-mona-macaron"
     },
     {
-      "id": "jc-bashful-animals-bashful-rufferty-puppy-original",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Rufferty Puppy Original",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "/images/jc-bashful-animals-bashful-rufferty-puppy-original.webp",
-      "sourceUrl": "https://www.babycubby.com/products/jellycat-bashful-black-cream-puppy-original-medium",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/BAS3BCP__92284_93bec534-6e37-4aa1-893a-ce832c81fbc3.jpg?v=1761594778",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-black-cream-puppy-original-medium"
-    },
-    {
       "id": "jc-amuseables-amuseables-ginger",
       "collectionId": "jc-amuseables",
       "name": "Amuseables Ginger",
@@ -2060,28 +2049,6 @@
       "priceSourceUrl": "https://pacifierkids.com/products/amuseables-cheese-fondue-by-jellycat"
     },
     {
-      "id": "jc-bears-leola-bear-large-14-inch",
-      "collectionId": "jc-bears",
-      "name": "Leola Bear - Large 14 Inch",
-      "series": "Bears & Bartholomew",
-      "rarity": "Regular",
-      "image": "/images/jc-bears-leola-bear-large-14-inch.webp",
-      "sourceUrl": "https://www.babycubby.com/products/jellycat-leola-bear",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/BARM2BP__71137_1.webp?v=1757518154",
-      "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-bear-plush-toy-leola-large-14-inch"
-    },
-    {
-      "id": "jc-animals-fuddlewuddle-lion-medium-9-inch",
-      "collectionId": "jc-animals",
-      "name": "Fuddlewuddle Lion - Medium 9 Inch",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-fuddlewuddle-lion-medium-9-inch.webp",
-      "sourceUrl": "https://www.kidly.co.uk/products/jellycat-medium-fuddlewuddle-lion",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/Fuddlewuddle_Lion.jpg?v=1667199672",
-      "priceSourceUrl": "https://pacifierkids.com/products/fuddlewuddlelionmedium12inchjellycat"
-    },
-    {
       "id": "jc-amuseables-amuseables-treasure-chest",
       "collectionId": "jc-amuseables",
       "name": "Amuseables Treasure Chest",
@@ -2962,17 +2929,6 @@
       "priceSourceUrl": "https://www.kidly.co.uk/products/old-jellycat-little-amuseable-candy-cane"
     },
     {
-      "id": "jc-animals-little-odell-octopus",
-      "collectionId": "jc-animals",
-      "name": "Little Odell Octopus",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-little-odell-octopus.webp",
-      "sourceUrl": "https://www.kidly.co.uk/products/jellycat-little-odell-octopus",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/Odell_Octopus_Little.jpg?v=1625487070",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-odell-octopus?variant=36517785796772"
-    },
-    {
       "id": "jc-animals-cordy-roy-lion-activity",
       "collectionId": "jc-animals",
       "name": "Cordy Roy Lion Activity",
@@ -3213,17 +3169,6 @@
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-bashful-turtle",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/BAS3TUR_-_Bashful_Turtle_Medium_17df98ff-e77e-4e21-be4a-ab4432ae8419.jpg?v=1609917117",
       "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-bashful-turtle"
-    },
-    {
-      "id": "jc-animals-little-odyssey-octopus",
-      "collectionId": "jc-animals",
-      "name": "Little Odyssey Octopus",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-little-odyssey-octopus.webp",
-      "sourceUrl": "https://www.kidly.co.uk/products/jellycat-little-odyssey-octopus",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/Odyssey_Octopus_Little.jpg?v=1625487064",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-little-odyssey-octopus"
     },
     {
       "id": "jc-animals-jolly-gingerbread-ruby",
@@ -3554,17 +3499,6 @@
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-lollie-lamb",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/LO4L-Lollie-Lamb-Neutral-Detail-Shot-1_3a3344b9-382d-46cc-a798-78bf1b347a52.jpg?v=1761119504",
       "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-lollie-lamb"
-    },
-    {
-      "id": "jc-animals-little-charley-cheetah",
-      "collectionId": "jc-animals",
-      "name": "Little Charley Cheetah",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-little-charley-cheetah.webp",
-      "sourceUrl": "https://www.kidly.co.uk/products/jellycat-little-charley-cheetah",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/Charley-Cheetah-Front.webp?v=1672919208",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-little-charley-cheetah"
     },
     {
       "id": "jc-animals-cream-bunny-with-rose",
@@ -3941,17 +3875,6 @@
       "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-yummy-bunny-beige"
     },
     {
-      "id": "jc-animals-odell-octopus-little",
-      "collectionId": "jc-animals",
-      "name": "Odell Octopus Little",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-odell-octopus-little.webp",
-      "sourceUrl": "https://www.indigo.ca/products/octopus-small",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_b5383bfb-7d9c-411b-90cd-ffc782f1ebe0.jpg?v=1765585270",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-odell-octopus?variant=36517785796772"
-    },
-    {
       "id": "jc-animals-chip-seagull",
       "collectionId": "jc-animals",
       "name": "Chip Seagull",
@@ -3963,28 +3886,6 @@
       "priceSourceUrl": "https://southcoastbabyco.com/products/jellycat-chip-seagull"
     },
     {
-      "id": "jc-animals-fawn-flufflet-bunny-little",
-      "collectionId": "jc-animals",
-      "name": "Fawn Flufflet Bunny Little",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-fawn-flufflet-bunny-little.webp",
-      "sourceUrl": "https://www.indigo.ca/products/fawn-flufflet-bunny-little",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_a5adbaa9-2a40-4dcc-b66a-1acb4636dd4a.jpg?v=1776335550",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-fluffet-bunny?variant=53936539271540"
-    },
-    {
-      "id": "jc-animals-wheat-flufflet-bunny-little",
-      "collectionId": "jc-animals",
-      "name": "Wheat Flufflet Bunny Little",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-wheat-flufflet-bunny-little.webp",
-      "sourceUrl": "https://www.indigo.ca/products/wheat-flufflet-bunny-little",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_8885d652-a6e6-4207-aa74-2e6fcc104351.jpg?v=1776335549",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-fluffet-bunny?variant=53936539337076"
-    },
-    {
       "id": "jc-animals-timmy-turtle-romantic-outfit",
       "collectionId": "jc-animals",
       "name": "Timmy Turtle Romantic Outfit",
@@ -3994,17 +3895,6 @@
       "sourceUrl": "https://www.activebaby.ca/products/jellycat-timmy-turtle-romantic-outfit",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0787/2387/5042/files/valentine-timmy.jpg?v=1769629920",
       "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-timmy-turtle-romantic-outfit"
-    },
-    {
-      "id": "jc-animals-oat-flufflet-bunny-little",
-      "collectionId": "jc-animals",
-      "name": "Oat Flufflet Bunny Little",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-oat-flufflet-bunny-little.webp",
-      "sourceUrl": "https://www.indigo.ca/products/oat-flufflet-bunny-little",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_7d8a907e-c702-4ec7-b881-5c7a747f1dce.jpg?v=1776335550",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-fluffet-bunny?variant=53936539304308"
     },
     {
       "id": "jc-animals-tulip-bunny",
@@ -4269,17 +4159,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=AM2B",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-amore-bunny",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amore_Bunny_sm.webp"
-    },
-    {
-      "id": "jc-animals-amore-black-cat",
-      "collectionId": "jc-animals",
-      "name": "Amore Black Cat",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Amore_Cat_Black_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amore%20Black%20Cat",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amore_Cat_Black_sm.webp"
     },
     {
       "id": "jc-animals-amore-cream-cat",
@@ -5916,17 +5795,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Dusky_Blue_Bunny_-_Small_sm.webp"
     },
     {
-      "id": "jc-bashful-bunnies-bashful-evey-bunny",
-      "collectionId": "jc-bashful-bunnies",
-      "name": "Bashful Evey Bunny",
-      "series": "Bashful Bunnies",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Ivy_Bunny_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-evey-bunny-original",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Ivy_Bunny_sm.webp"
-    },
-    {
       "id": "jc-bashful-animals-bashful-flamingo",
       "collectionId": "jc-bashful-animals",
       "name": "Bashful Flamingo",
@@ -6079,17 +5947,6 @@
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-luxe-bunny-luna-soother"
     },
     {
-      "id": "jc-bashful-bunnies-bashful-luxe-bunny-rose",
-      "collectionId": "jc-bashful-bunnies",
-      "name": "Bashful Luxe Bunny Rose",
-      "series": "Bashful Bunnies",
-      "rarity": "Special",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Luxe_Bunny_Rosa_-_Huge2_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-luxe-bunny-willow-blankie",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Luxe_Bunny_Rosa_-_Huge2_sm.webp"
-    },
-    {
       "id": "jc-bashful-bunnies-bashful-luxe-bunny-willow",
       "collectionId": "jc-bashful-bunnies",
       "name": "Bashful Luxe Bunny Willow",
@@ -6142,17 +5999,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASS6NUT",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-nutmeg-bunny-small",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Nutmeg_Bunny_sm.webp"
-    },
-    {
-      "id": "jc-bashful-animals-bashful-owl",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Owl",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Owl_(Original)_-_Medium_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-owl-medium",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Owl_(Original)_-_Medium_sm.webp"
     },
     {
       "id": "jc-bashful-animals-bashful-panda",
@@ -6462,17 +6308,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Birdling_Hummingbird_sm.webp"
     },
     {
-      "id": "jc-animals-birdling-millard",
-      "collectionId": "jc-animals",
-      "name": "Birdling Millard",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Birdling_Mallard_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Birdling%20Millard",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Birdling_Mallard_sm.webp"
-    },
-    {
       "id": "jc-animals-birdling-pigeon",
       "collectionId": "jc-animals",
       "name": "Birdling Pigeon",
@@ -6669,28 +6504,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bonnie_Bunny_with_Egg_sm.webp"
     },
     {
-      "id": "jc-animals-breezy-butterfly-iris",
-      "collectionId": "jc-animals",
-      "name": "Breezy Butterfly Iris",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Breezy_Iris_Butterfly_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Breezy%20Butterfly%20Iris",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Breezy_Iris_Butterfly_sm.webp"
-    },
-    {
-      "id": "jc-animals-breezy-butterfly-poppy",
-      "collectionId": "jc-animals",
-      "name": "Breezy Butterfly Poppy",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Breezy_Poppy_Butterfly_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Breezy%20Butterfly%20Poppy",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Breezy_Poppy_Butterfly_sm.webp"
-    },
-    {
       "id": "jc-animals-brooke-otter",
       "collectionId": "jc-animals",
       "name": "Brooke Otter",
@@ -6823,17 +6636,6 @@
       "priceSourceUrl": "https://www.snugglebugz.ca/products/jellycat-cecile-chicken-plush-toy"
     },
     {
-      "id": "jc-animals-chrissy-crab",
-      "collectionId": "jc-animals",
-      "name": "Chrissy Crab",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Chrissie_Crab_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Chrissy%20Crab",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Chrissie_Crab_sm.webp"
-    },
-    {
       "id": "jc-animals-christmas-grizzo",
       "collectionId": "jc-animals",
       "name": "Christmas Grizzo",
@@ -6887,17 +6689,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Clemmie_Clam_sm.webp"
     },
     {
-      "id": "jc-animals-cluny-cokerel",
-      "collectionId": "jc-animals",
-      "name": "Cluny Cokerel",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Cluny_Cockerel_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Cluny%20Cokerel",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Cluny_Cockerel_sm.webp"
-    },
-    {
       "id": "jc-animals-clyde-capybara",
       "collectionId": "jc-animals",
       "name": "Clyde Capybara",
@@ -6940,17 +6731,6 @@
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/cooper-doodle-dog",
       "imageSourceUrl": "https://www.cherriebaby.com.au/products/cooper-doodle-dog"
-    },
-    {
-      "id": "jc-animals-cordy-roy-ducking",
-      "collectionId": "jc-animals",
-      "name": "Cordy Roy Ducking",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/cordyroyducksmall.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Cordy%20Roy%20Ducking",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/cordyroyducksmall.webp"
     },
     {
       "id": "jc-animals-cordy-roy-fox",
@@ -7104,17 +6884,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=DD6H",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Dancing%20Darcey%20Hippo",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Dancing_Darcey_Hippo_-_Medium_sm.webp"
-    },
-    {
-      "id": "jc-animals-dancing-darcey-pig",
-      "collectionId": "jc-animals",
-      "name": "Dancing Darcey Pig",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Dancing_Darcey_Piglet_-_Smaller_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Dancing%20Darcey%20Pig",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Dancing_Darcey_Piglet_-_Smaller_sm.webp"
     },
     {
       "id": "jc-animals-daphne-pomeranian",
@@ -7334,28 +7103,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/FleuryGerberasmall.webp"
     },
     {
-      "id": "jc-animals-floofy-sheepdog",
-      "collectionId": "jc-animals",
-      "name": "Floofy Sheepdog",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-floofy-sheepdog.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Floofy%20Sheepdog",
-      "imageSourceUrl": "https://www.cherriebaby.com.au/products/floofie-sheepdog"
-    },
-    {
-      "id": "jc-animals-floofy-st-bernard",
-      "collectionId": "jc-animals",
-      "name": "Floofy St Bernard",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Floofie_St_Bernard_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Floofy%20St%20Bernard",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Floofie_St_Bernard_sm.webp"
-    },
-    {
       "id": "jc-animals-fluffy-chicken",
       "collectionId": "jc-animals",
       "name": "Fluffy Chicken",
@@ -7486,50 +7233,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Forest_Fauna_Owl_sm.webp"
     },
     {
-      "id": "jc-animals-fossily-brontosaurus",
-      "collectionId": "jc-animals",
-      "name": "Fossily Brontosaurus",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Fossilly_Brontosaurus_-_Medium_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Fossily%20Brontosaurus",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Fossilly_Brontosaurus_-_Medium_sm.webp"
-    },
-    {
-      "id": "jc-animals-fossily-pterodactyl",
-      "collectionId": "jc-animals",
-      "name": "Fossily Pterodactyl",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Fossilly_Pterodactyl_-_Small_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Fossily%20Pterodactyl",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Fossilly_Pterodactyl_-_Small_sm.webp"
-    },
-    {
-      "id": "jc-animals-fossily-stegosaurus",
-      "collectionId": "jc-animals",
-      "name": "Fossily Stegosaurus",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Fossilly_Stegosaurus_-_Small_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Fossily%20Stegosaurus",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Fossilly_Stegosaurus_-_Small_sm.webp"
-    },
-    {
-      "id": "jc-animals-fossily-triceratops",
-      "collectionId": "jc-animals",
-      "name": "Fossily Triceratops",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Fossilly_Triceratops_-_Small_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Fossily%20Triceratops",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Fossilly_Triceratops_-_Small_sm.webp"
-    },
-    {
       "id": "jc-animals-fou-fou-ostrich",
       "collectionId": "jc-animals",
       "name": "Fou Fou Ostrich",
@@ -7572,17 +7275,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=FR3SD",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/freddie-sausage-dog-small",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Freddie_Sausage_Dog_-_Medium_sm.webp"
-    },
-    {
-      "id": "jc-animals-frey-pony",
-      "collectionId": "jc-animals",
-      "name": "Frey Pony",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Freya_Pony_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Frey%20Pony",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Freya_Pony_sm.webp"
     },
     {
       "id": "jc-animals-fuddlewuddle-ginger-cat",
@@ -7934,17 +7626,6 @@
       "sourceUrl": "https://www.snugglebugz.ca/products/jellycat-isobel-chihuahua-plush-toy",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0693/0212/4823/files/JL-ISB3CH-Jellycat-Isobel-Chihuahua-WEB_58f3b8a5-70fd-485f-9366-04cd899d1181.png?v=1720113772",
       "priceSourceUrl": "https://www.snugglebugz.ca/products/jellycat-isobel-chihuahua-plush-toy"
-    },
-    {
-      "id": "jc-animals-isodora-unicorn",
-      "collectionId": "jc-animals",
-      "name": "Isodora Unicorn",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Isadora_Unicorn_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Isodora%20Unicorn",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Isadora_Unicorn_sm.webp"
     },
     {
       "id": "jc-animals-jackson-husky",
@@ -8699,17 +8380,6 @@
       "priceSourceUrl": "https://www.snugglebugz.ca/products/jellycat-peanut-penguin-snowboarding-plush-toy"
     },
     {
-      "id": "jc-animals-penney-praying-mantis",
-      "collectionId": "jc-animals",
-      "name": "Penney Praying Mantis",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Penny_Praying_Mantis_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Penney%20Praying%20Mantis",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Penny_Praying_Mantis_sm.webp"
-    },
-    {
       "id": "jc-dragons-persimmon-dragon",
       "collectionId": "jc-dragons",
       "name": "Persimmon Dragon",
@@ -8805,17 +8475,6 @@
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-ramsley-sheep",
       "imageSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-ramsley-sheep"
-    },
-    {
-      "id": "jc-animals-randall-basseet-hound",
-      "collectionId": "jc-animals",
-      "name": "Randall Basseet Hound",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Randall_Basset_Hound_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Randall%20Basseet%20Hound",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Randall_Basset_Hound_sm.webp"
     },
     {
       "id": "jc-animals-richie-dromedary",
@@ -9255,17 +8914,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Snoozling_Owl_sm.webp"
     },
     {
-      "id": "jc-animals-snow-owling",
-      "collectionId": "jc-animals",
-      "name": "Snow Owling",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Snowy_Owling_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Snow%20Owling",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Snowy_Owling_sm.webp"
-    },
-    {
       "id": "jc-animals-snowman-timmy-turtle",
       "collectionId": "jc-animals",
       "name": "Snowman Timmy Turtle",
@@ -9424,17 +9072,6 @@
       "sourceUrl": "https://www.activebaby.ca/products/jellycat-tilly-golden-retriever",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0787/2387/5042/files/TIL3GR.jpg?v=1769628576",
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-tilly-golden-retriever-dog"
-    },
-    {
-      "id": "jc-animals-truffle-sheep",
-      "collectionId": "jc-animals",
-      "name": "Truffle Sheep",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/trufflessheep_1.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Truffle%20Sheep",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/trufflessheep_1.webp"
     },
     {
       "id": "jc-animals-tumbletuft-bunny",
@@ -9832,17 +9469,6 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Avocado_Bag_Charm_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A4AVBC",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Avocado%20Bag%20Charm",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Avocado_Bag_Charm_sm.webp"
-    },
-    {
-      "id": "jc-bag-charms-amuseables-avocado-bag-charm-2024",
-      "collectionId": "jc-bag-charms",
-      "name": "Amuseables Avocado Bag Charm 2024",
-      "series": "Bag Charms",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Avocado_Bag_Charm_sm.webp",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Avocado%20Bag%20Charm%202024",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Avocado_Bag_Charm_sm.webp"
     },
     {
@@ -13577,17 +13203,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAH2TWS",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/SelfridgesBashfulSilverTwinkleBunnyHuge.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Jellycat%20x%20Selfridges%20Bashful%20Silver%20Twinkle%20Bunny"
-    },
-    {
-      "id": "jc-bashful-bunnies-bashful-silver-bunny-really",
-      "collectionId": "jc-bashful-bunnies",
-      "name": "Bashful Silver Bunny - Really",
-      "series": "Bashful Bunnies",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/BashfulSilverBunnyReallyREALLYBig.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BARRBIBS",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/BashfulSilverBunnyReallyREALLYBig.webp",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-really-really-big-silver-bunny"
     },
     {
       "id": "jc-bears-chubble-bear",
@@ -20531,17 +20146,6 @@
       "priceSourceUrl": "https://us.jellycat.com/search?q=Tawny%20Reindeer"
     },
     {
-      "id": "jc-amuseables-amuseables-cherry-original",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables Cherry (Original)",
-      "series": "Amuseables",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Cherry_2018_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A2CH",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Cherry_2018_sm.webp",
-      "priceSourceUrl": "https://pacifierkids.com/products/amuseables-cherry-5-inch-by-jellycat"
-    },
-    {
       "id": "jc-animals-chloe-clam",
       "collectionId": "jc-animals",
       "name": "Chloe Clam",
@@ -20826,17 +20430,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=FF4BC",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Fergus_Frog_Bag_Charm_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Fergus%20Frog%20Bag%20Charm"
-    },
-    {
-      "id": "jc-bashful-animals-bashful-black-cream-puppy-giant",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Black & Cream Puppy - Giant",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Black_%26_Cream_Puppy_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASG1BCP",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Black_%26_Cream_Puppy_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-bashful-black-cream-puppy?variant=47381492498658"
     },
     {
       "id": "jc-animals-chequer-lion",
@@ -22773,17 +22366,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=PIN20K",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/New_Ping_Pong_Kitty_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=New%20Ping%20Pong%20Kitty"
-    },
-    {
-      "id": "jc-animals-ping-pong-kitty-original",
-      "collectionId": "jc-animals",
-      "name": "Ping Pong Kitty (Original)",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Ping_Pong_Kitty_%28Original%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=P15P",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Ping_Pong_Kitty_%28Original%29_sm.webp",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Ping%20Pong%20Kitty%20%28Original%29"
     },
     {
       "id": "jc-animals-woolly-sheep",
@@ -26196,17 +25778,6 @@
       "priceSourceUrl": "https://us.jellycat.com/search?q=Pedlar%20Mouse"
     },
     {
-      "id": "jc-bashful-animals-bashful-badger-original",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Badger (Original)",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Badger_%28Original%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS3BA",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Badger_%28Original%29_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-black-cream-puppy-original-medium"
-    },
-    {
       "id": "jc-animals-sea-sorbet-fuchsia",
       "collectionId": "jc-animals",
       "name": "Sea Sorbet Fuchsia",
@@ -26260,17 +25831,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=PNM3PAN",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Peanut_Panda_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Peanut%20Panda"
-    },
-    {
-      "id": "jc-bashful-animals-bashful-lion-original",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Lion (Original)",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Lion_%28Original%29_-_Small_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS6LNN",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Lion_%28Original%29_-_Small_sm.webp",
-      "priceSourceUrl": "https://kolkid.ca/products/bashful-lion-original"
     },
     {
       "id": "jc-animals-personalised-hopscone-luxe-bunny",
@@ -26381,17 +25941,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASS6BNW",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Wriggle_Bunny_-_Small_sm.webp",
       "priceSourceUrl": "https://www.snugglebugz.ca/products/jellycat-bashful-bunnies-plush-toy?variant=52942921728367"
-    },
-    {
-      "id": "jc-amuseables-amuseables-aubergine-original",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables Aubergine (Original)",
-      "series": "Amuseables",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Aubergine_%28Original%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A2AUB",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Aubergine_%28Original%29_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-aubergine-large"
     },
     {
       "id": "jc-animals-woodlander-deer",
@@ -26513,17 +26062,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=ETO3B",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Etoile_Bunny_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Etoile%20Bunny"
-    },
-    {
-      "id": "jc-dragons-bashful-dragon-giant",
-      "collectionId": "jc-dragons",
-      "name": "Bashful Dragon - Giant",
-      "series": "Dragons",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Dragon_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASG1DGN",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Dragon_-_Giant_sm.webp",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Bashful%20Dragon%20-%20Giant"
     },
     {
       "id": "jc-bag-charms-fancy-peacock-bag-charm",
@@ -26689,17 +26227,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=POP6BR",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Poppet_Reindeer_%28Scarf%29_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Poppet%20Reindeer%20%28Scarf%29"
-    },
-    {
-      "id": "jc-animals-poppet-reindeer-hat-original",
-      "collectionId": "jc-animals",
-      "name": "Poppet Reindeer (Hat Original)",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Poppet_Reindeer_%28Hat_Original%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=PB6RUNKNOWN",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Poppet_Reindeer_%28Hat_Original%29_sm.webp",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Poppet%20Reindeer%20%28Hat%20Original%29"
     },
     {
       "id": "jc-animals-dino-doppy",
@@ -27043,17 +26570,6 @@
       "priceSourceUrl": "https://us.jellycat.com/search?q=Fuddlewuddle%20Polar%20Bear"
     },
     {
-      "id": "jc-bashful-animals-bashful-zebra-original",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Zebra (Original)",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Zebra_%28Original%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS3NZ",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Zebra_%28Original%29_sm.webp",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/bashful-zebra-medium"
-    },
-    {
       "id": "jc-bashful-animals-bashful-zebra-grey",
       "collectionId": "jc-bashful-animals",
       "name": "Bashful Zebra (Grey)",
@@ -27131,17 +26647,6 @@
       "priceSourceUrl": "https://us.jellycat.com/search?q=Arthur%20Anteater"
     },
     {
-      "id": "jc-bashful-animals-bashful-penguin-small-grey",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Penguin - Small (Grey)",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Penguin_-_Small_%28Grey%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS6NPN",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Penguin_-_Small_%28Grey%29_sm.webp",
-      "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-bashful-bunny-small-plush-toy-7-inch?variant=47798278914342"
-    },
-    {
       "id": "jc-bashful-animals-bashful-penguin-medium-grey",
       "collectionId": "jc-bashful-animals",
       "name": "Bashful Penguin - Medium (Grey)",
@@ -27173,28 +26678,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASS6GL",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Gorilla_-_Small_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Bashful%20Gorilla"
-    },
-    {
-      "id": "jc-amuseables-amuseables-baguette-original",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables Baguette (Original)",
-      "series": "Amuseables",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Baguette_%28Original%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A2BA",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Baguette_%28Original%29_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-baguette"
-    },
-    {
-      "id": "jc-amuseables-amuseables-christmas-pudding-original",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables Christmas Pudding (Original)",
-      "series": "Amuseables",
-      "rarity": "Special",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Christmas_Pudding_%28Original%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A6CP",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Christmas_Pudding_%28Original%29_sm.webp",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Christmas%20Pudding%20%28Original%29"
     },
     {
       "id": "jc-animals-sugar-and-spice-mouse",
@@ -27802,17 +27285,6 @@
       "priceSourceUrl": "https://us.jellycat.com/search?q=Bashful%20Joey%20Kangaroo"
     },
     {
-      "id": "jc-bashful-animals-bashful-gorilla-small-brown",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Gorilla - Small (Brown)",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Gorilla_-_Small_%28Brown%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS6GOR",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Gorilla_-_Small_%28Brown%29_sm.webp",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Bashful%20Gorilla%20-%20Small%20%28Brown%29"
-    },
-    {
       "id": "jc-bashful-animals-bashful-gorilla-medium-brown",
       "collectionId": "jc-bashful-animals",
       "name": "Bashful Gorilla - Medium (Brown)",
@@ -27822,17 +27294,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS3GOR",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Gorilla_-_Medium_%28Brown%29_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Bashful%20Gorilla%20-%20Medium%20%28Brown%29"
-    },
-    {
-      "id": "jc-bashful-animals-bashful-poodle-small-pink",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Poodle - Small (Pink)",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Poodle_-_Small_%28Pink%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS6PO",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Poodle_-_Small_%28Pink%29_sm.webp",
-      "priceSourceUrl": "https://kolkid.ca/products/bashful-tulip-pink-bunny?variant=48409467912506"
     },
     {
       "id": "jc-bashful-animals-bashful-poodle-medium-pink",
@@ -30539,17 +30000,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=JUMPCBAS3BRW",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Luxe_Bunny_Pine_with_Personalised_Cream_Jumper_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Bashful%20Luxe%20Bunny%20Pine%20with%20Personalised%20Cream%20Jumper"
-    },
-    {
-      "id": "jc-bashful-animals-original-bashful-koala",
-      "collectionId": "jc-bashful-animals",
-      "name": "Original Bashful Koala",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Original_Bashful_Koala_-_Small_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS6KA",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Original_Bashful_Koala_-_Small_sm.webp",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-koala-medium"
     },
     {
       "id": "jc-bashful-bunnies-bashful-dixie-bunny",
@@ -33654,17 +33104,6 @@
       "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-bashful-bunny-medium-plush-toy-12-inch?variant=47798278095142"
     },
     {
-      "id": "jc-bashful-animals-bashful-toffee-puppy-giant",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Toffee Puppy - Giant",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Toffee_Puppy_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASG1TPUS",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Toffee_Puppy_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-bashful-black-cream-puppy?variant=47381492498658"
-    },
-    {
       "id": "jc-bashful-animals-bashful-piglet",
       "collectionId": "jc-bashful-animals",
       "name": "Bashful Piglet",
@@ -34182,17 +33621,6 @@
       "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-bashful-bunny-medium-plush-toy-12-inch?variant=47798278127910"
     },
     {
-      "id": "jc-bashful-bunnies-bashful-cream-bunny-giant",
-      "collectionId": "jc-bashful-bunnies",
-      "name": "Bashful Cream Bunny - Giant",
-      "series": "Bashful Bunnies",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Cream_Bunny_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BARRB1BC",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Cream_Bunny_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-giant-really-really-big-cream-bunny"
-    },
-    {
       "id": "jc-animals-billow-manatee",
       "collectionId": "jc-animals",
       "name": "Billow Manatee",
@@ -34334,17 +33762,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=FWULBNWA",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Fuddlewuddle_Lamb_-_The_White_Company_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Fuddlewuddle%20Lamb%20-%20The%20White%20Company"
-    },
-    {
-      "id": "jc-bashful-animals-bashful-fox-cub-giant",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Fox Cub - Giant",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Fox_Cub_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASG1FXC",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Fox_Cub_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-musical-pull?variant=52513701495156"
     },
     {
       "id": "jc-animals-curvie-sheep-dog",
@@ -36217,17 +35634,6 @@
       "priceSourceUrl": "https://us.jellycat.com/search?q=Woodland%20Holly%20Leaf"
     },
     {
-      "id": "jc-amuseables-amuseables-original-christmas-tree",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables Original Christmas Tree",
-      "series": "Amuseables",
-      "rarity": "Special",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Original_Christmas_Tree_-_Small_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A6XMAS",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Original_Christmas_Tree_-_Small_sm.webp",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Original%20Christmas%20Tree"
-    },
-    {
       "id": "jc-animals-swellegant-willow-horse",
       "collectionId": "jc-animals",
       "name": "Swellegant Willow Horse",
@@ -37238,17 +36644,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAH2BW",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Cottontail_Bunny_-_Large_sm.webp",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-cottontail-bunny-medium-1"
-    },
-    {
-      "id": "jc-bashful-bunnies-bashful-cottontail-bunny-giant",
-      "collectionId": "jc-bashful-bunnies",
-      "name": "Bashful Cottontail Bunny - Giant",
-      "series": "Bashful Bunnies",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Cottontail_Bunny_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASG1BW",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Cottontail_Bunny_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-bashful-beige-bunny?variant=47381491679458"
     },
     {
       "id": "jc-animals-diddle-donkey",
@@ -38703,17 +38098,6 @@
       "priceSourceUrl": "https://us.jellycat.com/search?q=Smart%20Stationery%20Sharpener"
     },
     {
-      "id": "jc-bashful-bunnies-bashful-silver-bunny-giant",
-      "collectionId": "jc-bashful-bunnies",
-      "name": "Bashful Silver Bunny - Giant",
-      "series": "Bashful Bunnies",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Silver_Bunny_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BARRB1SB",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Silver_Bunny_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-really-really-big-silver-bunny"
-    },
-    {
       "id": "jc-bashful-bunnies-bashful-tangerine-bunny-with-personalised-navy-jumper",
       "collectionId": "jc-bashful-bunnies",
       "name": "Bashful Tangerine Bunny with Personalised Navy Jumper",
@@ -38945,17 +38329,6 @@
       "priceSourceUrl": "https://us.jellycat.com/search?q=Tommy%20Turtle"
     },
     {
-      "id": "jc-bashful-animals-bashful-dino-giant",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Dino - Giant",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Dino_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASG1DNO",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Dino_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/medium-bashful-dino-original"
-    },
-    {
       "id": "jc-animals-snuggler-fox",
       "collectionId": "jc-animals",
       "name": "Snuggler Fox",
@@ -39075,17 +38448,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BEB3W",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Beatnik_Buddy_Whippet_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Beatnik%20Buddy%20Whippet"
-    },
-    {
-      "id": "jc-bashful-animals-bashful-unicorn-giant",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Unicorn - Giant",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Unicorn_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASG1UC",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Unicorn_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.daisyandhen.com.au/products/jellycat-bashful-unicorn-giant"
     },
     {
       "id": "jc-bashful-bunnies-bashful-golden-bunny",
@@ -39394,17 +38756,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS3SEAL",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Seal_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Bashful%20Seal"
-    },
-    {
-      "id": "jc-bashful-bunnies-bashful-beige-bunny-giant",
-      "collectionId": "jc-bashful-bunnies",
-      "name": "Bashful Beige Bunny - Giant",
-      "series": "Bashful Bunnies",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Beige_Bunny_-_Giant_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BARRB1BB",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Beige_Bunny_-_Giant_sm.webp",
-      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-bashful-beige-bunny?variant=47381491679458"
     },
     {
       "id": "jc-bashful-bunnies-bashful-petal-bunny",
@@ -48095,17 +47446,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=FC3STICK",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Fish_%26_Chip_Stickers_3_sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Fish%20%26%20Chip%20Stickers"
-    },
-    {
-      "id": "jc-accessories-garden-tails-book-original",
-      "collectionId": "jc-accessories",
-      "name": "Garden Tails Book (Original)",
-      "series": "Accessories, Bags & Books",
-      "rarity": "Regular",
-      "image": "https://jellyjournal.com/assets/images/jellycats/Garden_Tails_Book_%28Original%29_sm.webp",
-      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BK4GT",
-      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Garden_Tails_Book_%28Original%29_sm.webp",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-garden-tails-soft-book"
     },
     {
       "id": "jc-accessories-garden-tails-book",
