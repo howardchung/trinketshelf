@@ -179,17 +179,6 @@
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-espresso-cup"
     },
     {
-      "id": "jc-blossom-bunny",
-      "collectionId": "jc-blossom-bunnies",
-      "name": "Blossom Tulip Pink Bunny",
-      "series": "Blossom Bunnies",
-      "rarity": "Special",
-      "image": "/images/jc-blossom-bunny.webp",
-      "sourceUrl": "https://us.jellycat.com/",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-tulip-bunny-medium",
-      "imageSourceUrl": "https://us.jellycat.com/"
-    },
-    {
       "id": "jc-cloud",
       "collectionId": "jc-amuseables",
       "name": "Amuseables Cloud",
@@ -2333,17 +2322,6 @@
       "sourceUrl": "https://faoschwarz.com/products/bartholomew-bear-shoulder-bag",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/2284/6393/files/Bartholomew-Bear-Shoulder-Bag-Plush-27718243483735.jpg?v=1789705645",
       "priceSourceUrl": "https://faoschwarz.com/products/bartholomew-bear-shoulder-bag"
-    },
-    {
-      "id": "jc-animals-gilbert-the-great-blue-whale",
-      "collectionId": "jc-animals",
-      "name": "Gilbert The Great Blue Whale",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-gilbert-the-great-blue-whale.webp",
-      "sourceUrl": "https://www.babycubby.com/products/jellycat-gilbert-great-blue-whale-gigantic",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/download---2024-12-27T205029.390.jpg?v=1735358444",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-gilbert-great-blue-whale-gigantic"
     },
     {
       "id": "jc-animals-fuddlewuddle-lion",
