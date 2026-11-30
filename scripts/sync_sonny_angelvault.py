@@ -62,6 +62,7 @@ NEW_SERIES_SPECS: list[tuple[str, str, str, str, str, str, str, str, str]] = [
     ("15th Anniversary Robby Angel", "sonny-limited.json", "sonny-lim-15th-anniversary-robby", "Sonny Angel · 15th Anniversary Robby Angel", "2019-05", "#E86A7D", "#FDECEF", "#A83247", "🎉"),
     ("Crown Series", "sonny-limited.json", "sonny-lim-crown-series", "Sonny Angel · Crown Series", "2012-05", "#D49B38", "#FDF6E7", "#8A6015", "👑"),
     ("T-Shirt Series", "sonny-limited.json", "sonny-lim-t-shirt-series", "Sonny Angel · T-Shirt Series", "2014-05", "#5B8EC9", "#ECF3FA", "#2D598A", "👕"),
+    ("T-shirt Series 1300K Version", "sonny-limited.json", "sonny-lim-t-shirt-series-1300k-version", "Sonny Angel · T-Shirt Series 1300K Version", "2014-05", "#5B8EC9", "#ECF3FA", "#2D598A", "👕"),
     ("Chinoiserie Series", "sonny-limited.json", "sonny-lim-chinoiserie-series", "Sonny Angel · Chinoiserie Series", "2018-01", "#C64545", "#FDECEC", "#8F2222", "🏮"),
     ("Beach Series - Hawaii Version -", "sonny-limited.json", "sonny-lim-beach-hawaii-version", "Sonny Angel · Beach Series - Hawaii Version", "2013-07", "#3D9BB5", "#E8F6FA", "#1F6478", "🌺"),
     ("Summer Series Huntington Beach Version 2014", "sonny-limited.json", "sonny-lim-summer-huntington-beach-2014", "Sonny Angel · Summer Huntington Beach (2014)", "2014-07", "#3D9BB5", "#E8F6FA", "#1F6478", "🏄"),

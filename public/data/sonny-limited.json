@@ -979,6 +979,17 @@
       "accentText": "#A83247",
       "emoji": "🌈",
       "releaseDate": "2007-05"
+    },
+    {
+      "id": "sonny-lim-t-shirt-series-1300k-version",
+      "name": "Sonny Angel · T-Shirt Series 1300K Version",
+      "subtitle": "Sonny Angel · T-shirt Series 1300K Version",
+      "maker": "Dreams Inc.",
+      "accent": "#5B8EC9",
+      "accentSoft": "#ECF3FA",
+      "accentText": "#2D598A",
+      "emoji": "👕",
+      "releaseDate": "2014-05"
     }
   ],
   "items": [
@@ -8482,6 +8493,72 @@
       "image": "/images/sonny-lim-animal-series-ver-2-special-color-kappa.webp",
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-completion-user-sources/page-64-13-kappa.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-t-shirt-series-1300k-version-good-luck",
+      "collectionId": "sonny-lim-t-shirt-series-1300k-version",
+      "name": "Good Luck",
+      "series": "T-Shirt Series 1300K Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-t-shirt-series-1300k-version-good-luck.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/t-shirt-1300k/good-luck-candidate.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-new-japanese-good-luck-series-lucky-cat"
+    },
+    {
+      "id": "sonny-lim-t-shirt-series-1300k-version-it-s-ok",
+      "collectionId": "sonny-lim-t-shirt-series-1300k-version",
+      "name": "It's OK",
+      "series": "T-Shirt Series 1300K Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-t-shirt-series-1300k-version-it-s-ok.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/t-shirt-1300k/its-ok-candidate.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-t-shirt-series-1300k-version-dream-come-true",
+      "collectionId": "sonny-lim-t-shirt-series-1300k-version",
+      "name": "Dream Come True",
+      "series": "T-Shirt Series 1300K Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-t-shirt-series-1300k-version-dream-come-true.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/t-shirt-1300k/dream-come-true-candidate.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-t-shirt-series-1300k-version-i-m-genie",
+      "collectionId": "sonny-lim-t-shirt-series-1300k-version",
+      "name": "I'm Genie",
+      "series": "T-Shirt Series 1300K Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-t-shirt-series-1300k-version-i-m-genie.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/t-shirt-1300k/im-genie-candidate.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-t-shirt-series-1300k-version-try-again",
+      "collectionId": "sonny-lim-t-shirt-series-1300k-version",
+      "name": "Try Again",
+      "series": "T-Shirt Series 1300K Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-t-shirt-series-1300k-version-try-again.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/t-shirt-1300k/try-again-candidate.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-t-shirt-series-1300k-version-free-your-style",
+      "collectionId": "sonny-lim-t-shirt-series-1300k-version",
+      "name": "Free Your Style",
+      "series": "T-Shirt Series 1300K Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-t-shirt-series-1300k-version-free-your-style.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/t-shirt-1300k/free-your-style-candidate.png",
       "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
     }
   ]
