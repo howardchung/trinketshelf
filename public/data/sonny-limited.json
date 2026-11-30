@@ -5718,9 +5718,10 @@
       "name": "Shaved Ice / Kakigori (Secret)",
       "series": "Summer Festival Series(2021)",
       "rarity": "Secret",
-      "image": "/images/sonny-lim-summer-festival-series-2021-secret.svg",
+      "image": "/images/sonny-lim-summer-festival-series-2021-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/limited-series/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/gift-mixed-secrets-user-sources/page-47-10-ice.png"
     },
     {
       "id": "sonny-lim-the-town-musicians-2021-secret",
@@ -6201,9 +6202,10 @@
       "name": "Okinawa Series Secret",
       "series": "Okinawa Series",
       "rarity": "Secret",
-      "image": "/images/sonny-lim-okinawa-series-secret.svg",
+      "image": "/images/sonny-lim-okinawa-series-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/limited-series/",
-      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-okinawa-series?variant=51290581795128"
+      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-okinawa-series?variant=51290581795128",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/seasonal-city-secrets-user-sources/page-63-07-pineapple-swimmer.png"
     },
     {
       "id": "sonny-lim-okinawa-series-robby",
@@ -6211,9 +6213,10 @@
       "name": "Robby Angel (Okinawa Series)",
       "series": "Okinawa Series",
       "rarity": "Secret",
-      "image": "/images/sonny-lim-okinawa-series-robby.svg",
+      "image": "/images/sonny-lim-okinawa-series-robby.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/limited-series/",
-      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-okinawa-series?variant=51495025606968"
+      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-okinawa-series?variant=51495025606968",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/seasonal-city-secrets-user-sources/page-63-08-pineapple-robby-angel.png"
     },
     {
       "id": "sonny-lim-seoul-series-secret",

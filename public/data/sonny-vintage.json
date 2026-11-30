@@ -434,9 +434,10 @@
       "name": "Limited Gold Santa",
       "series": "Christmas Series (2012)",
       "rarity": "Secret",
-      "image": "/images/sonny-vin-christmas-series-2012-limited-gold-santa.svg",
+      "image": "/images/sonny-vin-christmas-series-2012-limited-gold-santa.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-secret-2144"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-secret-2144",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-secrets-user-sources/2012-santa.png"
     },
     {
       "id": "sonny-vin-christmas-series-2013-santa-claus",
@@ -686,9 +687,10 @@
       "name": "Glow-in-the-Dark Vampire",
       "series": "Halloween Series (2012)",
       "rarity": "Secret",
-      "image": "/images/sonny-vin-halloween-series-2012-glow-in-the-dark-vampire.svg",
+      "image": "/images/sonny-vin-halloween-series-2012-glow-in-the-dark-vampire.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/final-hawaii-halloween-user-sources/page-43-04-vampire.png"
     },
     {
       "id": "sonny-vin-halloween-series-2014-pumpkin",
@@ -949,9 +951,10 @@
       "name": "Dreamy Robby Angel",
       "series": "Dreamy Halloween (2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-vin-dreamy-halloween-2018-dreamy-robby-angel.svg",
+      "image": "/images/sonny-vin-dreamy-halloween-2018-dreamy-robby-angel.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-halloween-series-figures?variant=52628243611960"
+      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-halloween-series-figures?variant=52628243611960",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/halloween-2018-user-sources/dreamy-robby-angel.png"
     },
     {
       "id": "sonny-vin-easter-series-2016-easter-rabbit",
@@ -1278,9 +1281,10 @@
       "name": "Pirate Captain",
       "series": "Caribbean Sea Summer (2016)",
       "rarity": "Secret",
-      "image": "/images/sonny-vin-caribbean-sea-summer-2016-pirate-captain.svg",
+      "image": "/images/sonny-vin-caribbean-sea-summer-2016-pirate-captain.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-summer-series-caribbean-sea?variant=52623606874424"
+      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-summer-series-caribbean-sea?variant=52623606874424",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/seasonal-city-secrets-user-sources/page-47-17-caribbean-hat.png"
     },
     {
       "id": "sonny-vin-caribbean-sea-summer-2016-pirate-robby-angel",

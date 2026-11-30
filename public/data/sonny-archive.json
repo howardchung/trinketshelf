@@ -268,9 +268,10 @@
       "name": "Robby Angel (Animal 1 Unrefined)",
       "series": "Animal Series 1 (~2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-unr-animal-1-robby.svg",
+      "image": "/images/sonny-unr-animal-series-1-2018-robby.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-1-series-secret-robby"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-1-series-secret-robby",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-18-14-robby-angel.png"
     },
     {
       "id": "sonny-unr-animal-series-2-2018-fawn",
@@ -421,9 +422,10 @@
       "name": "Robby Angel (Animal 2 Unrefined)",
       "series": "Animal Series 2 (~2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-unr-animal-2-robby.svg",
+      "image": "/images/sonny-unr-animal-series-2-2018-robby.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-2-series-secret-robby"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-2-series-secret-robby",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-18-28-robby-angel.png"
     },
     {
       "id": "sonny-unr-animal-series-3-2018-hippopotamus",
@@ -574,9 +576,10 @@
       "name": "Robby Angel (Animal 3 Unrefined)",
       "series": "Animal Series 3 (~2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-unr-animal-3-robby.svg",
+      "image": "/images/sonny-unr-animal-series-3-2018-robby.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-3-series-secret-robby"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-3-series-secret-robby",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-19-14-robby-angel.png"
     },
     {
       "id": "sonny-unr-animal-series-4-2018-horse",
