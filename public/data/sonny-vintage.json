@@ -743,7 +743,7 @@
       "image": "/images/sonny-vin-halloween-series-2014-secret-ghost.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
-      "imageSourceUrl": "https://toysez.com/search?q=Sonny%20Angel%20Secret%20Ghost"
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/halloween-2014-user-sources/ghost-secret.png"
     },
     {
       "id": "sonny-vin-halloween-series-2014-pumpkin-robby-angel",
@@ -938,9 +938,10 @@
       "name": "Pastel Purple Ghost",
       "series": "Dreamy Halloween (2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-vin-dreamy-halloween-2018-pastel-purple-ghost.svg",
+      "image": "/images/sonny-vin-dreamy-halloween-2018-pastel-purple-ghost.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/halloween-2018-user-sources/ghost-secret.png"
     },
     {
       "id": "sonny-vin-dreamy-halloween-2018-dreamy-robby-angel",
