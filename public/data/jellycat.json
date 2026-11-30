@@ -41464,6 +41464,17 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=PIG3EONY",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Strutton_Pigeon2__sm.webp",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Strutton%20Pigeon"
+    },
+    {
+      "id": "jc-amuseables-amuseables-sports-sparely-bowling-pin",
+      "collectionId": "jc-amuseables",
+      "name": "Amuseables Sports Sparely Bowling Pin",
+      "series": "Amuseables",
+      "rarity": "Regular",
+      "image": "https://jellyjournal.com/assets/images/jellycats/AmuseablesSportsSparelyBowlingPin.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=AS2BP",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/AmuseablesSportsSparelyBowlingPin.webp",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Sports%20Sparely%20Bowling%20Pin"
     }
   ]
 }
