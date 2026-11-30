@@ -71,6 +71,14 @@ NEW_SERIES_SPECS: list[tuple[str, str, str, str, str, str, str, str, str]] = [
     ("Lucky Meow Meow Series", "sonny-limited.json", "sonny-lim-lucky-meow-meow", "Sonny Angel · Lucky Meow Meow Series", "2019-08", "#E07A5F", "#FDEFE9", "#94422B", "🐱"),
     ("Happy New Year Series 2021", "sonny-limited.json", "sonny-lim-happy-new-year-2021", "Sonny Angel · Happy New Year (2021)", "2020-12", "#C64545", "#FDECEC", "#8F2222", "🎍"),
     ("Happy New Year Series 2023", "sonny-limited.json", "sonny-lim-happy-new-year-2023", "Sonny Angel · Happy New Year (2023)", "2022-12", "#C64545", "#FDECEC", "#8F2222", "🎍"),
+    ("Animal Series Ver. 1 Special Color", "sonny-limited.json", "sonny-lim-animal-series-ver-1-special-color", "Sonny Angel · Animal Series ver.1 Special Color", "2007-05", "#E86A7D", "#FDECEF", "#A83247", "🌈"),
+    ("Animal Series Ver. 2 Special Color", "sonny-limited.json", "sonny-lim-animal-series-ver-2-special-color", "Sonny Angel · Animal Series ver.2 Special Color", "2007-05", "#E86A7D", "#FDECEF", "#A83247", "🌈"),
+    # --- Missed Archive Variant Series -> sonny-archive.json (specialCollections/specialItems) ---
+    ("Bobbing Head Limited Color Ver.", "sonny-archive.json", "sonny-spc-av-bobbing-head-limited-color-ver", "Sonny Angel · Bobbing Head Limited Color Ver.", "2008", "#C97B63", "#FAF0EC", "#874532", "✨"),
+    ("Bobbing Head Vivid Color Ver.", "sonny-archive.json", "sonny-spc-av-bobbing-head-vivid-color-ver", "Sonny Angel · Bobbing Head Vivid Color Ver.", "2008", "#C97B63", "#FAF0EC", "#874532", "✨"),
+    ("Francfranc Christmas Series 2007", "sonny-archive.json", "sonny-spc-av-francfranc-christmas-series-2007", "Sonny Angel · Francfranc Christmas Series 2007", "2007-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
+    ("Christmas Series 2008 Sample", "sonny-archive.json", "sonny-spc-av-christmas-series-2008-sample", "Sonny Angel · Christmas Series 2008 Sample", "2008-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
+    ("NYLON 15th Anniversary Series", "sonny-archive.json", "sonny-spc-av-nylon-15th-anniversary-series", "Sonny Angel · NYLON 15th Anniversary Series", "2019", "#C97B63", "#FAF0EC", "#874532", "✨"),
 ]
 
 # Backfill specific missing secret/lucky figures in 6 matched series
@@ -137,6 +145,132 @@ BACKFILL_SPECS: list[tuple[str, str, str, str, list[tuple[str, str, str]]]] = [
             ("Red Bear", "Red Bear (Secret)", "Secret"),
             ("Red Robby Angel", "Red Robby Angel", "Secret"),
         ],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-new-year-card",
+        "New Year Card",
+        "Dreams Inc. New Year Card Figures",
+        [
+            ("Uribou 2019", "Uribou 2019", "Special"),
+            ("Mouse 2020", "Mouse 2020", "Special"),
+            ("Cow 2021", "Cow 2021", "Special"),
+            ("Tiger 2022", "Tiger 2022", "Special"),
+            ("Robby 2023", "Robby 2023", "Secret"),
+            ("Dragon 2024", "Dragon 2024", "Special"),
+        ],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-animal-series-ver-3-special-color",
+        "Animal Series ver.3 Special Color",
+        "Animal Series Ver. 3 Special Color",
+        [("Unicorn", "Unicorn (Secret)", "Secret")],
+    ),
+    (
+        "sonny-regular.json",
+        "sonny-birthday-bear",
+        "Birthday Bear",
+        "Birthday Gift -Bear-",
+        [("Aurora Robby Angel", "Aurora Robby Angel", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-valentine-s-chocolate-2016",
+        "Valentine's Chocolate (2016)",
+        "Chocolate Series 2016",
+        [("Orange Chocolate", "Orange Chocolate (Secret)", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-christmas-series-2011",
+        "Christmas Series (2011)",
+        "Christmas Series 2011",
+        [("Cross Pendant", "Cross Pendant", "Special")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-christmas-series-2012",
+        "Christmas Series (2012)",
+        "Christmas Series 2012",
+        [("Reindeer", "Reindeer (Secret)", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-christmas-series-2013",
+        "Christmas Series (2013)",
+        "Christmas Series 2013",
+        [("Reindeer", "Reindeer (Secret)", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-christmas-series-2015",
+        "Christmas Series (2015)",
+        "Christmas Series 2015",
+        [("Santa Claus", "Santa Claus (Secret)", "Secret")],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-christmas-series-2016",
+        "Christmas Series 2016",
+        "Christmas Series 2016",
+        [("Reindeer", "Reindeer (Secret)", "Secret")],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-christmas-series-2017",
+        "Christmas Series 2017",
+        "Christmas Series 2017",
+        [("Reindeer Plushie", "Reindeer Plushie (Secret)", "Secret")],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-christmas-series-2018",
+        "Christmas Series 2018",
+        "Christmas Series 2018",
+        [("Classic Reindeer", "Classic Reindeer (Secret)", "Secret")],
+    ),
+    (
+        "sonny-archive.json",
+        "sonny-art-collaboration-with-cai",
+        "Collaboration with Cai",
+        "Collaboration with Kangyong Cai",
+        [("Brave as me Limited Color", "Brave as me Limited Color", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-halloween-series-2014",
+        "Halloween Series (2014)",
+        "Halloween Series 2014",
+        [("Witch", "Witch (Secret)", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-halloween-series-2015",
+        "Halloween Series (2015)",
+        "Halloween Series 2015",
+        [("Skeleton", "Skeleton (Secret)", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-halloween-series-2016",
+        "Halloween Series (2016)",
+        "Halloween Series 2016",
+        [("Pumpkin", "Pumpkin (Secret)", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-dreamy-halloween-2018",
+        "Dreamy Halloween (2018)",
+        "Halloween Series 2018",
+        [("Witch", "Pastel Witch (Secret)", "Secret")],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-ladur-e-p-tisserie-collection",
+        "Ladurée Pâtisserie Collection",
+        "Ladurée Pâtisserie Collection",
+        [("Mini Marie-Antoinette", "Mini Marie-Antoinette", "Secret")],
     ),
 ]
 
@@ -282,8 +416,18 @@ def main() -> None:
 
     # Load target catalog files + all existing Sonny Angel series names for auto-dedup
     files: dict[str, dict] = {}
-    for fn in ("sonny-vintage.json", "sonny-limited.json", "sonny-archive.json"):
+    for fn in ("sonny-regular.json", "sonny-vintage.json", "sonny-limited.json", "sonny-archive.json"):
         files[fn] = json.loads((PUBLIC_DATA_DIR / fn).read_text(encoding="utf-8"))
+
+    def get_lists(fn: str, col_id: str) -> tuple[list[dict], list[dict]]:
+        data = files[fn]
+        if fn == "sonny-archive.json":
+            if col_id.startswith("sonny-art-"):
+                return data["artistCollections"], data["artistItems"]
+            if col_id.startswith("sonny-unr-"):
+                return data["unrefinedCollections"], data["unrefinedItems"]
+            return data["specialCollections"], data["specialItems"]
+        return data["collections"], data["items"]
 
     # Helper to upgrade an already-existing Angel Vault item if manual_overrides has a better artPath
     upgraded_overrides = 0
@@ -305,11 +449,11 @@ def main() -> None:
         except Exception:
             pass
 
-    # --- Part A: Backfill 6 matched series ---
+    # --- Part A: Backfill matched series ---
     backfilled = 0
     for fn, col_id, ser_label, av_ser, targets in BACKFILL_SPECS:
-        data = files[fn]
-        existing_by_id = {it["id"]: it for it in data["items"]}
+        _, items_list = get_lists(fn, col_id)
+        existing_by_id = {it["id"]: it for it in items_list}
         av_list = av_by_ser.get(av_ser, [])
         for av_name_match, disp_name, rarity in targets:
             new_id = f"{col_id}-{slugify(disp_name)}"
@@ -335,25 +479,25 @@ def main() -> None:
                 "imageSourceUrl": src_img_url,
                 "priceSourceUrl": TOYSEZ_FALLBACK,
             }
-            data["items"].append(new_obj)
+            items_list.append(new_obj)
             existing_by_id[new_id] = new_obj
             backfilled += 1
             print(f"  [BACKFILL] {col_id}: +{disp_name}")
 
-    # --- Part B: Add 27 missing vintage & limited series ---
+    # --- Part B: Add missing vintage, limited & variant series ---
     added_cols = 0
     added_items = 0
     for av_ser, fn, col_id, col_name, rel_date, accent, accent_soft, accent_text, emoji in NEW_SERIES_SPECS:
-        data = files[fn]
-        existing_col_ids = {c["id"] for c in data["collections"]}
-        existing_by_id = {it["id"]: it for it in data["items"]}
+        cols_list, items_list = get_lists(fn, col_id)
+        existing_col_ids = {c["id"] for c in cols_list}
+        existing_by_id = {it["id"]: it for it in items_list}
         av_list = av_by_ser.get(av_ser, [])
         if not av_list:
             print(f"  [SKIP] No items found in Angel Vault for {av_ser}")
             continue
 
         if col_id not in existing_col_ids:
-            data["collections"].append({
+            cols_list.append({
                 "id": col_id,
                 "name": col_name,
                 "subtitle": f"Sonny Angel · {av_ser}",
@@ -396,7 +540,7 @@ def main() -> None:
                 "imageSourceUrl": src_img_url,
                 "priceSourceUrl": TOYSEZ_FALLBACK,
             }
-            data["items"].append(new_obj)
+            items_list.append(new_obj)
             existing_by_id[iid] = new_obj
             added_items += 1
         print(f"  [SERIES  ] {col_name}: synced ({len(av_list)} in AV)")

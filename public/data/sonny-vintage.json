@@ -2033,6 +2033,105 @@
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/valentine-2015-user-sources/mint-chocolate-robby-angel.png",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-valentine-s-day-series-2018-secret-robby"
+    },
+    {
+      "id": "sonny-vin-valentine-s-chocolate-2016-orange-chocolate-secret",
+      "collectionId": "sonny-vin-valentine-s-chocolate-2016",
+      "name": "Orange Chocolate (Secret)",
+      "series": "Valentine's Chocolate (2016)",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-valentine-s-chocolate-2016-orange-chocolate-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/valentine-mixed-user-sources/orange-chocolate-secret.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-valentines-day-series-2016-orange-chocolate-secret-296"
+    },
+    {
+      "id": "sonny-vin-christmas-series-2011-cross-pendant",
+      "collectionId": "sonny-vin-christmas-series-2011",
+      "name": "Cross Pendant",
+      "series": "Christmas Series (2011)",
+      "rarity": "Special",
+      "image": "/images/sonny-vin-christmas-series-2011-cross-pendant.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-secrets-user-sources/2011-cross-pendant.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-vin-christmas-series-2012-reindeer-secret",
+      "collectionId": "sonny-vin-christmas-series-2012",
+      "name": "Reindeer (Secret)",
+      "series": "Christmas Series (2012)",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-christmas-series-2012-reindeer-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-secrets-user-sources/2012-reindeer.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-secret-2144"
+    },
+    {
+      "id": "sonny-vin-christmas-series-2013-reindeer-secret",
+      "collectionId": "sonny-vin-christmas-series-2013",
+      "name": "Reindeer (Secret)",
+      "series": "Christmas Series (2013)",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-christmas-series-2013-reindeer-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-2013-user-sources/reindeer-secret.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-secret-2144"
+    },
+    {
+      "id": "sonny-vin-christmas-series-2015-santa-claus-secret",
+      "collectionId": "sonny-vin-christmas-series-2015",
+      "name": "Santa Claus (Secret)",
+      "series": "Christmas Series (2015)",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-christmas-series-2015-santa-claus-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-2015-user-sources/santa-claus-secret.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-secret-2144"
+    },
+    {
+      "id": "sonny-vin-halloween-series-2014-witch-secret",
+      "collectionId": "sonny-vin-halloween-series-2014",
+      "name": "Witch (Secret)",
+      "series": "Halloween Series (2014)",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-halloween-series-2014-witch-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/halloween-2014-user-sources/witch-secret.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-vin-halloween-series-2015-skeleton-secret",
+      "collectionId": "sonny-vin-halloween-series-2015",
+      "name": "Skeleton (Secret)",
+      "series": "Halloween Series (2015)",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-halloween-series-2015-skeleton-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/halloween-2015-user-sources/skeleton-secret.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-vin-halloween-series-2016-pumpkin-secret",
+      "collectionId": "sonny-vin-halloween-series-2016",
+      "name": "Pumpkin (Secret)",
+      "series": "Halloween Series (2016)",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-halloween-series-2016-pumpkin-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/halloween-secret-fixes-user-sources/pumpkin-secret-2016.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-secret-pumpkin-rabbit"
+    },
+    {
+      "id": "sonny-vin-dreamy-halloween-2018-pastel-witch-secret",
+      "collectionId": "sonny-vin-dreamy-halloween-2018",
+      "name": "Pastel Witch (Secret)",
+      "series": "Dreamy Halloween (2018)",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-dreamy-halloween-2018-pastel-witch-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/halloween-2018-user-sources/witch-secret.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
     }
   ]
 }

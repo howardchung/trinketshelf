@@ -957,6 +957,28 @@
       "accentText": "#1F6478",
       "emoji": "🌺",
       "releaseDate": "2013-07"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Sonny Angel · Animal Series ver.1 Special Color",
+      "subtitle": "Sonny Angel · Animal Series Ver. 1 Special Color",
+      "maker": "Dreams Inc.",
+      "accent": "#E86A7D",
+      "accentSoft": "#FDECEF",
+      "accentText": "#A83247",
+      "emoji": "🌈",
+      "releaseDate": "2007-05"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Sonny Angel · Animal Series ver.2 Special Color",
+      "subtitle": "Sonny Angel · Animal Series Ver. 2 Special Color",
+      "maker": "Dreams Inc.",
+      "accent": "#E86A7D",
+      "accentSoft": "#FDECEF",
+      "accentText": "#A83247",
+      "emoji": "🌈",
+      "releaseDate": "2007-05"
     }
   ],
   "items": [
@@ -8042,7 +8064,7 @@
       "image": "/images/sonny-lim-advent-calendar-2025-red-bear-secret.webp",
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/official-secrets-linked/page-98-14-red-bear.png",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://arttoyfamilia.com/products/sonny-angel-advent-calendar-2025?variant=54833516478782"
     },
     {
       "id": "sonny-lim-advent-calendar-2025-red-robby-angel",
@@ -8053,6 +8075,413 @@
       "image": "/images/sonny-lim-advent-calendar-2025-red-robby-angel.webp",
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/official-secrets-linked/page-98-15-red-robby-angel.png",
+      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-advent-calendar-2025-christmas?variant=51505957241144"
+    },
+    {
+      "id": "sonny-lim-new-year-card-uribou-2019",
+      "collectionId": "sonny-lim-new-year-card",
+      "name": "Uribou 2019",
+      "series": "New Year Card",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-new-year-card-uribou-2019.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/new-year-cards-user-sources/page-81-06-uribou-2019.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-new-year-card-mouse-2020",
+      "collectionId": "sonny-lim-new-year-card",
+      "name": "Mouse 2020",
+      "series": "New Year Card",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-new-year-card-mouse-2020.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/new-year-cards-user-sources/page-81-05-mouse-2020.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-2020-year-of-the-mouse-happy-new-year-limited"
+    },
+    {
+      "id": "sonny-lim-new-year-card-cow-2021",
+      "collectionId": "sonny-lim-new-year-card",
+      "name": "Cow 2021",
+      "series": "New Year Card",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-new-year-card-cow-2021.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/new-year-cards-user-sources/page-81-04-cow-2021.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-2021-year-of-the-cow-happy-new-year-limited"
+    },
+    {
+      "id": "sonny-lim-new-year-card-tiger-2022",
+      "collectionId": "sonny-lim-new-year-card",
+      "name": "Tiger 2022",
+      "series": "New Year Card",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-new-year-card-tiger-2022.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/new-year-cards-user-sources/page-81-02-tiger-2022.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-2022-year-of-the-tiger-happy-new-year-limited"
+    },
+    {
+      "id": "sonny-lim-new-year-card-robby-2023",
+      "collectionId": "sonny-lim-new-year-card",
+      "name": "Robby 2023",
+      "series": "New Year Card",
+      "rarity": "Secret",
+      "image": "/images/sonny-lim-new-year-card-robby-2023.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/new-year-cards-user-sources/page-81-03-robby-2023.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-new-year-card-dragon-2024",
+      "collectionId": "sonny-lim-new-year-card",
+      "name": "Dragon 2024",
+      "series": "New Year Card",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-new-year-card-dragon-2024.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/new-year-cards-user-sources/page-81-01-dragon-2024.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-3-special-color-unicorn-secret",
+      "collectionId": "sonny-lim-animal-series-ver-3-special-color",
+      "name": "Unicorn (Secret)",
+      "series": "Animal Series ver.3 Special Color",
+      "rarity": "Secret",
+      "image": "/images/sonny-lim-animal-series-ver-3-special-color-unicorn-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unicorn-hipper-secrets-user-sources/page-64-26-unicorn.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-christmas-series-2016-reindeer-secret",
+      "collectionId": "sonny-lim-christmas-series-2016",
+      "name": "Reindeer (Secret)",
+      "series": "Christmas Series 2016",
+      "rarity": "Secret",
+      "image": "/images/sonny-lim-christmas-series-2016-reindeer-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/reindeer-secret.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2016-secret-reindeer"
+    },
+    {
+      "id": "sonny-lim-christmas-series-2017-reindeer-plushie-secret",
+      "collectionId": "sonny-lim-christmas-series-2017",
+      "name": "Reindeer Plushie (Secret)",
+      "series": "Christmas Series 2017",
+      "rarity": "Secret",
+      "image": "/images/sonny-lim-christmas-series-2017-reindeer-plushie-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-secrets-user-sources/2017-reindeer-plushie.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2017-secret-reindeer"
+    },
+    {
+      "id": "sonny-lim-christmas-series-2018-classic-reindeer-secret",
+      "collectionId": "sonny-lim-christmas-series-2018",
+      "name": "Classic Reindeer (Secret)",
+      "series": "Christmas Series 2018",
+      "rarity": "Secret",
+      "image": "/images/sonny-lim-christmas-series-2018-classic-reindeer-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-secrets-user-sources/2018-classic-reindeer.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2018-secret-classic-reindeer"
+    },
+    {
+      "id": "sonny-lim-ladur-e-p-tisserie-collection-mini-marie-antoinette",
+      "collectionId": "sonny-lim-ladur-e-p-tisserie-collection",
+      "name": "Mini Marie-Antoinette",
+      "series": "Ladurée Pâtisserie Collection",
+      "rarity": "Secret",
+      "image": "/images/sonny-lim-ladur-e-p-tisserie-collection-mini-marie-antoinette.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/collaboration-prototypes-user-sources/page-71-13-mini-marie-antoinette.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-cheetah",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Cheetah",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-cheetah.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/cheetah.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-4-cheetah"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-cockerel",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Cockerel",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-cockerel.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/cockerel.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-1-refine-series-cockerel"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-elephant",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Elephant",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-elephant.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/elephant.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-elephant"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-crocodile",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Crocodile",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-crocodile.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/crocodile.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-3refine-series-crocodile"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-koala",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Koala",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-koala.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/koala.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-koala"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-monkey",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Monkey",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-monkey.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/monkey.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-monkey"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-panda",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Panda",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-panda.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/panda.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-panda"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-tiger",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Tiger",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-tiger.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/tiger.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-tiger"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-dalmatian",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Dalmatian",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-dalmatian.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/dalmatian.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-dalmatian"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-frog",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Frog",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-frog.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/frog.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-frog"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-lion",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Lion",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-lion.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/lion.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-4-lion"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-rabbit",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Rabbit",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-rabbit.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/rabbit.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-rabbit"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-1-special-color-chipmunk",
+      "collectionId": "sonny-lim-animal-series-ver-1-special-color",
+      "name": "Chipmunk",
+      "series": "Animal Series ver.1 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-1-special-color-chipmunk.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v1-user-sources/chipmunk-secret.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-fawn",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Fawn",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-fawn.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v2-user-sources/fawn.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-fawn"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-pig",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Pig",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-pig.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v2-user-sources/pig.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-pig"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-lesser-panda",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Lesser Panda",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-lesser-panda.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v2-user-sources/lesser-panda.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-lessser-panda"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-bear",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Bear",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-bear.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-completion-user-sources/page-64-04-bear.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-white-bear"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-parakeet",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Parakeet",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-parakeet.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-completion-user-sources/page-64-05-parakeet.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-rhinoceros",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Rhinoceros",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-rhinoceros.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-completion-user-sources/page-64-06-rhinoceros.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-3refine-series-rhinoceros"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-uribou",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Uribou",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-uribou.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v2-user-sources/uribou.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-uribou"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-giraffe",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Giraffe",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-giraffe.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v2-user-sources/giraffe.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-3refine-series-giraffe-1"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-sheep",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Sheep",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-sheep.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-v2-user-sources/sheep.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-sheep"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-mouse",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Mouse",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-mouse.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-completion-user-sources/page-64-10-mouse.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-mouse"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-reindeer",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Reindeer",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-reindeer.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-completion-user-sources/page-64-11-reindeer.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-reindeer"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-cow",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Cow",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-cow.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-completion-user-sources/page-64-12-cow.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-cow"
+    },
+    {
+      "id": "sonny-lim-animal-series-ver-2-special-color-kappa",
+      "collectionId": "sonny-lim-animal-series-ver-2-special-color",
+      "name": "Kappa",
+      "series": "Animal Series ver.2 Special Color",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-animal-series-ver-2-special-color-kappa.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/special-color-completion-user-sources/page-64-13-kappa.png",
       "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
     }
   ]

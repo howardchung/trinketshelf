@@ -1937,6 +1937,17 @@
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-birthday-gift-bear-series-secret-robby",
       "imageSourceUrl": "https://toysez.com/products/sonny-angel-birthday-gift-bear-series-secret-robby"
+    },
+    {
+      "id": "sonny-birthday-bear-aurora-robby-angel",
+      "collectionId": "sonny-birthday-bear",
+      "name": "Aurora Robby Angel",
+      "series": "Birthday Bear",
+      "rarity": "Secret",
+      "image": "/images/sonny-birthday-bear-aurora-robby-angel.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/gift-mixed-secrets-user-sources/page-22-15-aurora-robby-angel.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-birthday-gift-bear-series-secret-robby"
     }
   ]
 }

@@ -2127,6 +2127,17 @@
       "sourceUrl": "https://www.sonnyangel.com/en/products/artist-collection/",
       "priceSourceUrl": "https://ri-son.com/products/sonny-angel-flower-series?variant=51317394932024",
       "imageSourceUrl": "https://www.sonnyangel.com/en/products/artist-collection/"
+    },
+    {
+      "id": "sonny-art-collaboration-with-cai-brave-as-me-limited-color",
+      "collectionId": "sonny-art-collaboration-with-cai",
+      "name": "Brave as me Limited Color",
+      "series": "Collaboration with Cai",
+      "rarity": "Secret",
+      "image": "/images/sonny-art-collaboration-with-cai-brave-as-me-limited-color.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/collaboration/collaboration-collections/collaboration-with-cai/03__brave-as-me-limited-color.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
     }
   ],
   "specialCollections": [
@@ -2897,6 +2908,61 @@
       "accentSoft": "#FAF0EC",
       "accentText": "#874532",
       "emoji": "✨"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-limited-color-ver",
+      "name": "Sonny Angel · Bobbing Head Limited Color Ver.",
+      "subtitle": "Sonny Angel · Bobbing Head Limited Color Ver.",
+      "maker": "Dreams Inc.",
+      "accent": "#C97B63",
+      "accentSoft": "#FAF0EC",
+      "accentText": "#874532",
+      "emoji": "✨",
+      "releaseDate": "2008"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-vivid-color-ver",
+      "name": "Sonny Angel · Bobbing Head Vivid Color Ver.",
+      "subtitle": "Sonny Angel · Bobbing Head Vivid Color Ver.",
+      "maker": "Dreams Inc.",
+      "accent": "#C97B63",
+      "accentSoft": "#FAF0EC",
+      "accentText": "#874532",
+      "emoji": "✨",
+      "releaseDate": "2008"
+    },
+    {
+      "id": "sonny-spc-av-francfranc-christmas-series-2007",
+      "name": "Sonny Angel · Francfranc Christmas Series 2007",
+      "subtitle": "Sonny Angel · Francfranc Christmas Series 2007",
+      "maker": "Dreams Inc.",
+      "accent": "#C64545",
+      "accentSoft": "#FDECEC",
+      "accentText": "#8F2222",
+      "emoji": "🎄",
+      "releaseDate": "2007-11"
+    },
+    {
+      "id": "sonny-spc-av-christmas-series-2008-sample",
+      "name": "Sonny Angel · Christmas Series 2008 Sample",
+      "subtitle": "Sonny Angel · Christmas Series 2008 Sample",
+      "maker": "Dreams Inc.",
+      "accent": "#C64545",
+      "accentSoft": "#FDECEC",
+      "accentText": "#8F2222",
+      "emoji": "🎄",
+      "releaseDate": "2008-11"
+    },
+    {
+      "id": "sonny-spc-av-nylon-15th-anniversary-series",
+      "name": "Sonny Angel · NYLON 15th Anniversary Series",
+      "subtitle": "Sonny Angel · NYLON 15th Anniversary Series",
+      "maker": "Dreams Inc.",
+      "accent": "#C97B63",
+      "accentSoft": "#FAF0EC",
+      "accentText": "#874532",
+      "emoji": "✨",
+      "releaseDate": "2019"
     }
   ],
   "specialItems": [
@@ -6331,6 +6397,215 @@
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-86-09-mouse.png",
       "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-limited-color-ver-elephant",
+      "collectionId": "sonny-spc-av-bobbing-head-limited-color-ver",
+      "name": "Elephant",
+      "series": "Bobbing Head Limited Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-limited-color-ver-elephant.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-17-elephant.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-limited-color-ver-frog",
+      "collectionId": "sonny-spc-av-bobbing-head-limited-color-ver",
+      "name": "Frog",
+      "series": "Bobbing Head Limited Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-limited-color-ver-frog.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-18-frog.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-limited-color-ver-koala",
+      "collectionId": "sonny-spc-av-bobbing-head-limited-color-ver",
+      "name": "Koala",
+      "series": "Bobbing Head Limited Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-limited-color-ver-koala.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-15-koala.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-limited-color-ver-panda",
+      "collectionId": "sonny-spc-av-bobbing-head-limited-color-ver",
+      "name": "Panda",
+      "series": "Bobbing Head Limited Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-limited-color-ver-panda.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-14-panda.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-limited-color-ver-rabbit",
+      "collectionId": "sonny-spc-av-bobbing-head-limited-color-ver",
+      "name": "Rabbit",
+      "series": "Bobbing Head Limited Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-limited-color-ver-rabbit.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-13-rabbit.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-bobbing-head-cloud-style-cloud-rabbit"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-limited-color-ver-sheep",
+      "collectionId": "sonny-spc-av-bobbing-head-limited-color-ver",
+      "name": "Sheep",
+      "series": "Bobbing Head Limited Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-limited-color-ver-sheep.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-16-sheep.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-bobbing-head-cloud-style-cloud-sheep"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-vivid-color-ver-elephant",
+      "collectionId": "sonny-spc-av-bobbing-head-vivid-color-ver",
+      "name": "Elephant",
+      "series": "Bobbing Head Vivid Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-vivid-color-ver-elephant.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-20-elephant.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-vivid-color-ver-rabbit",
+      "collectionId": "sonny-spc-av-bobbing-head-vivid-color-ver",
+      "name": "Rabbit",
+      "series": "Bobbing Head Vivid Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-vivid-color-ver-rabbit.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-19-rabbit.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-bobbing-head-cloud-style-cloud-rabbit"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-vivid-color-ver-sheep",
+      "collectionId": "sonny-spc-av-bobbing-head-vivid-color-ver",
+      "name": "Sheep",
+      "series": "Bobbing Head Vivid Color Ver.",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-vivid-color-ver-sheep.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-21-sheep.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-bobbing-head-cloud-style-cloud-sheep"
+    },
+    {
+      "id": "sonny-spc-av-francfranc-christmas-series-2007-santa-clause",
+      "collectionId": "sonny-spc-av-francfranc-christmas-series-2007",
+      "name": "Santa Clause",
+      "series": "Francfranc Christmas Series 2007",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-francfranc-christmas-series-2007-santa-clause.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/francfranc-santa.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2016-santa-clause"
+    },
+    {
+      "id": "sonny-spc-av-francfranc-christmas-series-2007-reindeer",
+      "collectionId": "sonny-spc-av-francfranc-christmas-series-2007",
+      "name": "Reindeer",
+      "series": "Francfranc Christmas Series 2007",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-francfranc-christmas-series-2007-reindeer.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/francfranc-reindeer.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-confirmed-style"
+    },
+    {
+      "id": "sonny-spc-av-francfranc-christmas-series-2007-santa-claus",
+      "collectionId": "sonny-spc-av-francfranc-christmas-series-2007",
+      "name": "Santa Claus",
+      "series": "Francfranc Christmas Series 2007",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-francfranc-christmas-series-2007-santa-claus.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/francfranc-santa-secret.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-confirmed-style"
+    },
+    {
+      "id": "sonny-spc-av-francfranc-christmas-series-2007-reindeer-secret",
+      "collectionId": "sonny-spc-av-francfranc-christmas-series-2007",
+      "name": "Reindeer (Secret)",
+      "series": "Francfranc Christmas Series 2007",
+      "rarity": "Secret",
+      "image": "/images/sonny-spc-av-francfranc-christmas-series-2007-reindeer-secret.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/francfranc-reindeer-secret.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-christmas-series-2008-sample-santa-claus",
+      "collectionId": "sonny-spc-av-christmas-series-2008-sample",
+      "name": "Santa Claus",
+      "series": "Christmas Series 2008 Sample",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-christmas-series-2008-sample-santa-claus.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/sample-santa.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-confirmed-style"
+    },
+    {
+      "id": "sonny-spc-av-christmas-series-2008-sample-snowman",
+      "collectionId": "sonny-spc-av-christmas-series-2008-sample",
+      "name": "Snowman",
+      "series": "Christmas Series 2008 Sample",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-christmas-series-2008-sample-snowman.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/sample-snowman.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-ornament-series-snowman"
+    },
+    {
+      "id": "sonny-spc-av-christmas-series-2008-sample-christmas-cone",
+      "collectionId": "sonny-spc-av-christmas-series-2008-sample",
+      "name": "Christmas Cone",
+      "series": "Christmas Series 2008 Sample",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-christmas-series-2008-sample-christmas-cone.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/sample-cone.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-christmas-series-2008-sample-bell",
+      "collectionId": "sonny-spc-av-christmas-series-2008-sample",
+      "name": "Bell",
+      "series": "Christmas Series 2008 Sample",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-christmas-series-2008-sample-bell.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/sample-bell.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2018-church-bell"
+    },
+    {
+      "id": "sonny-spc-av-nylon-15th-anniversary-series-rabbit",
+      "collectionId": "sonny-spc-av-nylon-15th-anniversary-series",
+      "name": "Rabbit",
+      "series": "NYLON 15th Anniversary Series",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-nylon-15th-anniversary-series-rabbit.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/nylon-15th-anniversary/nylon-rabbit-candidate.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-12th-anniversary-series-9th-lop-ear-rabbit"
+    },
+    {
+      "id": "sonny-spc-av-nylon-15th-anniversary-series-monkey",
+      "collectionId": "sonny-spc-av-nylon-15th-anniversary-series",
+      "name": "Monkey",
+      "series": "NYLON 15th Anniversary Series",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-nylon-15th-anniversary-series-monkey.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/nylon-15th-anniversary/nylon-monkey-candidate.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-12th-anniversary-series-8th-monkey"
     }
   ]
 }
