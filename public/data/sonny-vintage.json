@@ -203,9 +203,10 @@
       "name": "Santa Claus",
       "series": "Christmas Series (2011)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2011-santa-claus.svg",
+      "image": "/images/sonny-vin-christmas-series-2011-santa-claus.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2011/01__santa-claus.png"
     },
     {
       "id": "sonny-vin-christmas-series-2011-reindeer",
@@ -213,19 +214,21 @@
       "name": "Reindeer",
       "series": "Christmas Series (2011)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2011-reindeer.svg",
+      "image": "/images/sonny-vin-christmas-series-2011-reindeer.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2011/03__reindeer.png"
     },
     {
       "id": "sonny-vin-christmas-series-2011-christmas-tree",
       "collectionId": "sonny-vin-christmas-series-2011",
-      "name": "Christmas Tree",
+      "name": "Star Pendant",
       "series": "Christmas Series (2011)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2011-christmas-tree.svg",
+      "image": "/images/sonny-vin-christmas-series-2011-christmas-tree.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-christmas-tree-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-christmas-tree-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2011/04__star-pendant.png"
     },
     {
       "id": "sonny-vin-christmas-series-2011-snowman",
@@ -233,19 +236,21 @@
       "name": "Snowman",
       "series": "Christmas Series (2011)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2011-snowman.svg",
+      "image": "/images/sonny-vin-christmas-series-2011-snowman.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-ornament-series-snowman"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-ornament-series-snowman",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2011/02__snowman.png"
     },
     {
       "id": "sonny-vin-christmas-series-2011-christmas-2011-secret",
       "collectionId": "sonny-vin-christmas-series-2011",
-      "name": "Christmas 2011 Secret",
+      "name": "Snowflake Pendant",
       "series": "Christmas Series (2011)",
       "rarity": "Secret",
-      "image": "/images/sonny-vin-christmas-series-2011-christmas-2011-secret.svg",
+      "image": "/images/sonny-vin-christmas-series-2011-christmas-2011-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-cat-christmas-blind-box-series-silver-tabby-secret"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-cat-christmas-blind-box-series-silver-tabby-secret",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2011/06__snowflake-pendant.png"
     },
     {
       "id": "sonny-vin-christmas-series-2012-santa-claus",
@@ -253,9 +258,10 @@
       "name": "Santa Claus",
       "series": "Christmas Series (2012)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2012-santa-claus.svg",
+      "image": "/images/sonny-vin-christmas-series-2012-santa-claus.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2012/01__santa-claus.png"
     },
     {
       "id": "sonny-vin-christmas-series-2012-reindeer",
@@ -263,9 +269,10 @@
       "name": "Reindeer",
       "series": "Christmas Series (2012)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2012-reindeer.svg",
+      "image": "/images/sonny-vin-christmas-series-2012-reindeer.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2012/02__reindeer.png"
     },
     {
       "id": "sonny-vin-christmas-series-2012-christmas-tree",
@@ -273,9 +280,10 @@
       "name": "Christmas Tree",
       "series": "Christmas Series (2012)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2012-christmas-tree.svg",
+      "image": "/images/sonny-vin-christmas-series-2012-christmas-tree.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-christmas-tree-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-christmas-tree-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2012/03__tree-cape.png"
     },
     {
       "id": "sonny-vin-christmas-series-2012-christmas-cake",
@@ -283,9 +291,10 @@
       "name": "Christmas Cake",
       "series": "Christmas Series (2012)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2012-christmas-cake.svg",
+      "image": "/images/sonny-vin-christmas-series-2012-christmas-cake.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2014-chocolate-cake-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2014-chocolate-cake-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2012/04__christmas-cake.png"
     },
     {
       "id": "sonny-vin-christmas-series-2012-limited-gold-santa",
@@ -303,9 +312,10 @@
       "name": "Santa Claus",
       "series": "Christmas Series (2013)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2013-santa-claus.svg",
+      "image": "/images/sonny-vin-christmas-series-2013-santa-claus.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-santa-claus-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2013/01__santa-claus.png"
     },
     {
       "id": "sonny-vin-christmas-series-2013-reindeer",
@@ -313,9 +323,10 @@
       "name": "Reindeer",
       "series": "Christmas Series (2013)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2013-reindeer.svg",
+      "image": "/images/sonny-vin-christmas-series-2013-reindeer.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-confirmed-style"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-2015-blind-box-series-reindeer-confirmed-style",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2013/03__reindeer.png"
     },
     {
       "id": "sonny-vin-christmas-series-2013-snowman",
@@ -323,19 +334,21 @@
       "name": "Snowman",
       "series": "Christmas Series (2013)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2013-snowman.svg",
+      "image": "/images/sonny-vin-christmas-series-2013-snowman.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-ornament-series-snowman"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-ornament-series-snowman",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2013/02__snowman.png"
     },
     {
       "id": "sonny-vin-christmas-series-2013-moose",
       "collectionId": "sonny-vin-christmas-series-2013",
-      "name": "Moose",
+      "name": "Gingerbread Man",
       "series": "Christmas Series (2013)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-christmas-series-2013-moose.svg",
+      "image": "/images/sonny-vin-christmas-series-2013-moose.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/christmas-collections/christmas-series-2013/04__gingerbread-man.png"
     },
     {
       "id": "sonny-vin-christmas-series-2013-pearl-pink-santa-claus",
@@ -497,9 +510,10 @@
       "name": "Witch",
       "series": "Halloween Series (2012)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2012-witch.svg",
+      "image": "/images/sonny-vin-halloween-series-2012-witch.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-witch"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-witch",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/pages/page-043.png"
     },
     {
       "id": "sonny-vin-halloween-series-2012-vampire",
@@ -507,9 +521,10 @@
       "name": "Vampire",
       "series": "Halloween Series (2012)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2012-vampire.svg",
+      "image": "/images/sonny-vin-halloween-series-2012-vampire.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/pages/page-043.png"
     },
     {
       "id": "sonny-vin-halloween-series-2012-mummy",
@@ -517,9 +532,10 @@
       "name": "Mummy",
       "series": "Halloween Series (2012)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2012-mummy.svg",
+      "image": "/images/sonny-vin-halloween-series-2012-mummy.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2012/01__mummy.png"
     },
     {
       "id": "sonny-vin-halloween-series-2012-pumpkin",
@@ -527,9 +543,10 @@
       "name": "Pumpkin",
       "series": "Halloween Series (2012)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2012-pumpkin.svg",
+      "image": "/images/sonny-vin-halloween-series-2012-pumpkin.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-artist-collection-halloween-pumpkin-elephant-2017-limited-edition"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-artist-collection-halloween-pumpkin-elephant-2017-limited-edition",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/pages/page-043.png"
     },
     {
       "id": "sonny-vin-halloween-series-2012-glow-in-the-dark-vampire",
@@ -547,9 +564,10 @@
       "name": "Pumpkin",
       "series": "Halloween Series (2014)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2014-pumpkin.svg",
+      "image": "/images/sonny-vin-halloween-series-2014-pumpkin.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-artist-collection-halloween-pumpkin-elephant-2017-limited-edition"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-artist-collection-halloween-pumpkin-elephant-2017-limited-edition",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2014/03__pumpkin.png"
     },
     {
       "id": "sonny-vin-halloween-series-2014-ghost",
@@ -557,9 +575,10 @@
       "name": "Ghost",
       "series": "Halloween Series (2014)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2014-ghost.svg",
+      "image": "/images/sonny-vin-halloween-series-2014-ghost.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-ghost"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-ghost",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2014/01__ghost.png"
     },
     {
       "id": "sonny-vin-halloween-series-2014-purple-cat",
@@ -575,12 +594,13 @@
     {
       "id": "sonny-vin-halloween-series-2014-devil",
       "collectionId": "sonny-vin-halloween-series-2014",
-      "name": "Devil",
+      "name": "Witch",
       "series": "Halloween Series (2014)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2014-devil.svg",
+      "image": "/images/sonny-vin-halloween-series-2014-devil.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2014/02__witch.png"
     },
     {
       "id": "sonny-vin-halloween-series-2014-secret-ghost",
@@ -610,9 +630,10 @@
       "name": "Pumpkin",
       "series": "Halloween Series (2015)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2015-pumpkin.svg",
+      "image": "/images/sonny-vin-halloween-series-2015-pumpkin.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-artist-collection-halloween-pumpkin-elephant-2017-limited-edition"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-artist-collection-halloween-pumpkin-elephant-2017-limited-edition",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2015/02__pumpkin-cat.png"
     },
     {
       "id": "sonny-vin-halloween-series-2015-witch",
@@ -620,9 +641,10 @@
       "name": "Witch",
       "series": "Halloween Series (2015)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2015-witch.svg",
+      "image": "/images/sonny-vin-halloween-series-2015-witch.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-witch"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-witch",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2015/04__skeleton.png"
     },
     {
       "id": "sonny-vin-halloween-series-2015-vampire",
@@ -630,9 +652,10 @@
       "name": "Vampire",
       "series": "Halloween Series (2015)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2015-vampire.svg",
+      "image": "/images/sonny-vin-halloween-series-2015-vampire.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2015/03__vampire.png"
     },
     {
       "id": "sonny-vin-halloween-series-2015-werewolf",
@@ -673,9 +696,10 @@
       "name": "Pumpkin",
       "series": "Halloween Series (2016)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2016-pumpkin.svg",
+      "image": "/images/sonny-vin-halloween-series-2016-pumpkin.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-artist-collection-halloween-pumpkin-elephant-2017-limited-edition"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-artist-collection-halloween-pumpkin-elephant-2017-limited-edition",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2016/03__pumpkin.png"
     },
     {
       "id": "sonny-vin-halloween-series-2016-witch",
@@ -683,9 +707,10 @@
       "name": "Witch",
       "series": "Halloween Series (2016)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2016-witch.svg",
+      "image": "/images/sonny-vin-halloween-series-2016-witch.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-witch"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-witch",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2016/04__witch.png"
     },
     {
       "id": "sonny-vin-halloween-series-2016-spider",
@@ -693,9 +718,10 @@
       "name": "Spider",
       "series": "Halloween Series (2016)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2016-spider.svg",
+      "image": "/images/sonny-vin-halloween-series-2016-spider.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2016/02__spider.png"
     },
     {
       "id": "sonny-vin-halloween-series-2016-bat",
@@ -703,9 +729,10 @@
       "name": "Bat",
       "series": "Halloween Series (2016)",
       "rarity": "Special",
-      "image": "/images/sonny-vin-halloween-series-2016-bat.svg",
+      "image": "/images/sonny-vin-halloween-series-2016-bat.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-sonny-angel-bat"
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-halloween-series-2021-sonny-angel-bat",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/halloween-series-2016/01__bat.png"
     },
     {
       "id": "sonny-vin-halloween-series-2016-secret-witch-variant",
@@ -713,9 +740,10 @@
       "name": "Secret Witch Variant",
       "series": "Halloween Series (2016)",
       "rarity": "Secret",
-      "image": "/images/sonny-vin-halloween-series-2016-secret-witch-variant.svg",
+      "image": "/images/sonny-vin-halloween-series-2016-secret-witch-variant.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/pages/page-042.png"
     },
     {
       "id": "sonny-vin-halloween-series-2016-zombie-robby-angel",
