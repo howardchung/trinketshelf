@@ -1928,17 +1928,6 @@
       "imageSourceUrl": "https://toysez.com/products/sonny-angel-birthday-gift-series-secret-rainbow-cake"
     },
     {
-      "id": "sonny-birthday-gift-robby",
-      "collectionId": "sonny-birthday-gift",
-      "name": "Robby Angel (Birthday Gift)",
-      "series": "Birthday Gift Series",
-      "rarity": "Secret",
-      "image": "/images/sonny-birthday-gift-robby.webp",
-      "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
-      "priceSourceUrl": "https://toysez.com/products/sonny-angel-birthday-gift-bear-series-secret-robby",
-      "imageSourceUrl": "https://toysez.com/products/sonny-angel-birthday-gift-bear-series-secret-robby"
-    },
-    {
       "id": "sonny-birthday-bear-aurora-robby-angel",
       "collectionId": "sonny-birthday-bear",
       "name": "Aurora Robby Angel",
