@@ -257,10 +257,10 @@
       "name": "Chipmunk (Unrefined)",
       "series": "Animal Series 1 (~2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-animal-1-chipmunk.webp",
+      "image": "/images/sonny-unr-animal-series-1-2018-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-1-series-secret-chipmuck",
-      "imageSourceUrl": "https://toysez.com/search?q=Sonny%20Angel%20Chipmunk"
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-18-13-chipmunk.png"
     },
     {
       "id": "sonny-unr-animal-series-1-2018-robby",
@@ -411,10 +411,10 @@
       "name": "Kappa (Unrefined)",
       "series": "Animal Series 2 (~2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-animal-2-kappa.webp",
+      "image": "/images/sonny-unr-animal-series-2-2018-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-2-series-secret-kappa-baby",
-      "imageSourceUrl": "https://toysez.com/products/sonny-angel-animal-2-series-secret-kappa-baby"
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/unrefined-kappa-candidate.png"
     },
     {
       "id": "sonny-unr-animal-series-2-2018-robby",
@@ -565,10 +565,10 @@
       "name": "Unicorn (Unrefined)",
       "series": "Animal Series 3 (~2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-animal-3-unicorn.webp",
+      "image": "/images/sonny-unr-animal-series-3-2018-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-3-series-secret-unicorn",
-      "imageSourceUrl": "https://toysez.com/products/sonny-angel-animal-3-series-secret-unicorn"
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-19-13-unicorn.png"
     },
     {
       "id": "sonny-unr-animal-series-3-2018-robby",
@@ -719,10 +719,10 @@
       "name": "Dragon (Unrefined)",
       "series": "Animal Series 4 (~2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-animal-4-dragon.webp",
+      "image": "/images/sonny-unr-animal-series-4-2018-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-4-series-secret-dragon",
-      "imageSourceUrl": "https://toysez.com/products/sonny-angel-animal-4-series-secret-dragon"
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-19-27-dragon.png"
     },
     {
       "id": "sonny-unr-animal-series-4-2018-robby",
@@ -730,8 +730,8 @@
       "name": "Robby Angel (Animal 4 Unrefined)",
       "series": "Animal Series 4 (~2018)",
       "rarity": "Secret",
-      "image": "/images/sonny-unr-animal-4-robby.webp",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0561/4606/7644/files/1_88724459-52ff-40c1-b1f3-267e8fb449b0.jpg?v=1701106877",
+      "image": "/images/sonny-unr-animal-series-4-2018-robby.webp",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-19-28-robby-angel.png",
       "sourceUrl": "https://toysez.com/collections/sonny-angel",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-4-series-secret-robby"
     },
@@ -1016,10 +1016,10 @@
       "name": "Turtle (Unrefined)",
       "series": "Marine Series (~2019)",
       "rarity": "Secret",
-      "image": "/images/sonny-marine-turtle.webp",
+      "image": "/images/sonny-unr-marine-series-2019-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-marine-series-secret-turtle",
-      "imageSourceUrl": "https://toysez.com/search?q=Sonny%20Angel%20Turtle"
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-20-13-turtle.png"
     },
     {
       "id": "sonny-unr-marine-series-2019-robby",
@@ -1027,8 +1027,8 @@
       "name": "Robby Angel (Marine Unrefined)",
       "series": "Marine Series (~2019)",
       "rarity": "Secret",
-      "image": "/images/sonny-unr-marine-robby.webp",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0561/4606/7644/files/3_f2de61dc-f0df-4069-bb0f-95387e00af40.jpg?v=1701105824",
+      "image": "/images/sonny-unr-marine-series-2019-robby.webp",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-20-14-robby-angel.png",
       "sourceUrl": "https://toysez.com/collections/sonny-angel",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-marine-series-secret-robby"
     },
@@ -1170,10 +1170,10 @@
       "name": "Shiitake (Unrefined)",
       "series": "Vegetable Series (~2019)",
       "rarity": "Secret",
-      "image": "/images/sonny-vegetable-shiitake.webp",
+      "image": "/images/sonny-unr-vegetable-series-2019-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://ri-son.com/products/sonny-angel-mini-figure-vegetable-series?variant=51208450703672",
-      "imageSourceUrl": "https://toysez.com/search?q=Sonny%20Angel%20Shiitake"
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-21-27-shiitake.png"
     },
     {
       "id": "sonny-unr-vegetable-series-2019-robby",
@@ -1181,8 +1181,8 @@
       "name": "Robby Angel (Vegetable Unrefined)",
       "series": "Vegetable Series (~2019)",
       "rarity": "Secret",
-      "image": "/images/sonny-unr-vegetable-robby.webp",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0561/4606/7644/files/2_8ed4c7ac-2e99-4874-b6ff-53894ef6c42f.jpg?v=1701108688",
+      "image": "/images/sonny-unr-vegetable-series-2019-robby.webp",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-21-28-robby-angel.png",
       "sourceUrl": "https://toysez.com/collections/sonny-angel",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-vegetable-series-secret-robby"
     },
@@ -1335,8 +1335,8 @@
       "name": "Robby Angel (Fruit Unrefined)",
       "series": "Fruit Series (~2019)",
       "rarity": "Secret",
-      "image": "/images/sonny-unr-fruit-robby.webp",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0561/4606/7644/files/1_b5f32d29-906c-4d31-95ec-86a38c6bc7de.jpg?v=1701104425",
+      "image": "/images/sonny-unr-fruit-series-2019-robby.webp",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-20-28-robby-angel.png",
       "sourceUrl": "https://toysez.com/collections/sonny-angel",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-fruit-series-secret-robby"
     },
@@ -1478,10 +1478,10 @@
       "name": "Bee (Unrefined)",
       "series": "Flower Series (~2019)",
       "rarity": "Secret",
-      "image": "/images/sonny-flower-bee.webp",
+      "image": "/images/sonny-unr-flower-series-2019-secret.webp",
       "sourceUrl": "https://www.sonnyangel.com/en/products/mini-figure/",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-flower-series-2019-secret-bee",
-      "imageSourceUrl": "https://toysez.com/products/sonny-angel-flower-series-2019-secret-bee"
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-21-13-bee.png"
     },
     {
       "id": "sonny-unr-flower-series-2019-robby",
@@ -1489,8 +1489,8 @@
       "name": "Robby Angel (Flower Unrefined)",
       "series": "Flower Series (~2019)",
       "rarity": "Secret",
-      "image": "/images/sonny-unr-flower-robby.webp",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0561/4606/7644/files/4_5e65aa5a-8339-45c2-b2ab-c33f88b5b8ae.jpg?v=1701104972",
+      "image": "/images/sonny-unr-flower-series-2019-robby.webp",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/unrefined-secrets-user-sources/page-21-14-robby-angel.png",
       "sourceUrl": "https://toysez.com/collections/sonny-angel",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-flower-series-secret-flower-robby"
     }
@@ -3336,7 +3336,7 @@
       "series": "Sky Color Series",
       "rarity": "Secret",
       "image": "/images/sonny-spc-sky-color-series-secret.webp",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0561/4606/7644/files/2_2_018b61a0-fb21-4890-a61c-db1adf2dbe80.jpg?v=1776179439",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/gift-mixed-secrets-user-sources/page-23-14-aurora.png",
       "sourceUrl": "https://toysez.com/collections/sonny-angel",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-sky-color-series-2020-secret-aurora"
     },
@@ -3347,7 +3347,7 @@
       "series": "Sky Color Series",
       "rarity": "Secret",
       "image": "/images/sonny-spc-sky-color-series-robby.webp",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0561/4606/7644/files/5_69271af6-37e4-473a-9965-7e9dcd8c2ed7.jpg?v=1701106572",
+      "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/special-collections/sky-color-series/07__shooting-star-robby-angel.png",
       "sourceUrl": "https://toysez.com/collections/sonny-angel",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-sky-color-series-2020-secret-robby"
     },
