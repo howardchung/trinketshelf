@@ -62,7 +62,6 @@ jobs:
           python3 scripts/fetch_sylvanian_families.py
           python3 scripts/apply_catalog_overrides.py
           python3 scripts/fetch_pokemon_tcg.py
-          python3 scripts/fetch_prices.py --skip-pokemon
 
       - name: Bump Service Worker cache version if data changed
         if: >-

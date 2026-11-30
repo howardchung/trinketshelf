@@ -47,7 +47,9 @@ from common import (
     PROJECT_ROOT,
     download_and_normalize_image,
     fetch_shopify_products,
+    fetch_store_prices,
     is_existing_series,
+    refresh_shelf_prices,
     series_tokens,
 )
 
@@ -582,6 +584,7 @@ def discover_toysez_new_sets(data: dict, dry_run: bool = False) -> int:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Unified reproducible Sonny Angel catalog & image fetcher.")
     parser.add_argument("--refresh-images", action="store_true", help="Re-download missing/outdated local WebPs.")
+    parser.add_argument("--skip-prices", action="store_true", help="Skip refreshing Sonny Angel market prices.")
     parser.add_argument("--dry-run", action="store_true", help="Preview changes without modifying files.")
     args = parser.parse_args()
 
@@ -942,6 +945,15 @@ def main() -> None:
         f"added_archive={extra_cols}/{extra_items}, toysez_new={toysez_added}, upgraded_overrides={upgraded_overrides}, "
         f"switched_nonofficial={switched_nonofficial}, removed={removed_cnt}, repaired={repaired_imgs})"
     )
+
+    if not args.skip_prices:
+        pool = (
+            fetch_store_prices("https://toysez.com/collections/sonny-angel/products.json?limit=250&page={}", 5)
+            + fetch_store_prices("https://ri-son.com/collections/sonny-angel/products.json?limit=250&page={}", 3)
+            + fetch_store_prices("https://arttoyfamilia.com/collections/sonny-angel/products.json?limit=250&page={}", 3)
+            + fetch_store_prices("https://gurashies.com/collections/sonny-angel/products.json?limit=250&page={}", 3)
+        )
+        refresh_shelf_prices("sonny-angel.json", pool, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":

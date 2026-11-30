@@ -19,6 +19,8 @@ from common import (
     PUBLIC_DATA_DIR,
     download_and_normalize_image,
     fetch_shopify_products,
+    fetch_store_prices,
+    refresh_shelf_prices,
     slugify,
 )
 
@@ -60,6 +62,7 @@ def jc_key(name: str) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Sync Jellycat catalog & upgrade SVG placeholders.")
     parser.add_argument("--refresh-images", action="store_true", help="Re-download existing local WebPs.")
+    parser.add_argument("--skip-prices", action="store_true", help="Skip refreshing live market prices.")
     parser.add_argument("--dry-run", action="store_true", help="Preview changes without modifying files.")
     args = parser.parse_args()
 
@@ -137,6 +140,28 @@ def main() -> None:
         f"Summary (Jellycat): {len(jc['collections'])} series, {len(jc['items'])} plushies "
         f"({webps} WebP, {svgs} SVG | upgraded_svgs={upgraded}, repaired_imgs={repaired})"
     )
+
+    if not args.skip_prices:
+        pool = (
+            fetch_store_prices("https://www.babycubby.com/collections/jellycat/products.json?limit=250&page={}", 3)
+            + fetch_store_prices("https://pacifierkids.com/collections/jellycat/products.json?limit=250&page={}", 3)
+            + fetch_store_prices("https://faoschwarz.com/collections/jellycat/products.json?limit=250&page={}", 2)
+            + fetch_store_prices("https://southcoastbabyco.com/collections/jellycat/products.json?limit=250&page={}", 3)
+            + fetch_store_prices("https://fernandfaunaboutique.com/collections/jellycat/products.json?limit=250&page={}", 2)
+            + fetch_store_prices("https://www.babesta.com/collections/jellycat/products.json?limit=250&page={}", 2)
+            + fetch_store_prices("https://www.kidly.co.uk/collections/jellycat/products.json?limit=250&page={}", 3, fx=1.27)
+            + fetch_store_prices("https://www.babymori.com/collections/jellycat/products.json?limit=250&page={}", 4, fx=1.27)
+            + fetch_store_prices("https://www.utilitygift.co.uk/collections/jellycat/products.json?limit=250&page={}", 2, fx=1.27)
+            + fetch_store_prices("https://www.activebaby.ca/collections/jellycat/products.json?limit=250&page={}", 3, fx=0.72)
+            + fetch_store_prices("https://kolkid.ca/collections/jellycat/products.json?limit=250&page={}", 3, fx=0.72)
+            + fetch_store_prices("https://www.snugglebugz.ca/collections/jellycat/products.json?limit=250&page={}", 2, fx=0.72)
+            + fetch_store_prices("https://www.dearbornbaby.com/collections/jellycat/products.json?limit=250&page={}", 2, fx=0.72)
+            + fetch_store_prices("https://www.cherriebaby.com.au/collections/jellycat-retired/products.json?limit=250&page={}", 10, fx=0.65)
+            + fetch_store_prices("https://www.daisyandhen.com.au/collections/jellycat/products.json?limit=250&page={}", 2, fx=0.65)
+            + fetch_store_prices("https://www.thememo.com.au/collections/jellycat/products.json?limit=250&page={}", 2, fx=0.65)
+            + fetch_store_prices("https://www.littlewhimsy.co.nz/collections/jellycat/products.json?limit=250&page={}", 2, fx=0.60)
+        )
+        refresh_shelf_prices("jellycat.json", pool, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":

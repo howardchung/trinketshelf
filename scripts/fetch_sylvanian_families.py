@@ -34,7 +34,14 @@ import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from common import IMAGES_DIR, PROJECT_ROOT, download_and_normalize_image, fetch_json
+from common import (
+    IMAGES_DIR,
+    PROJECT_ROOT,
+    download_and_normalize_image,
+    fetch_json,
+    fetch_store_prices,
+    refresh_shelf_prices,
+)
 
 SF_JSON = PROJECT_ROOT / "public" / "data" / "sylvanian-families.json"
 KOBEE_BASE = "https://store.kobeejapan.net/collections/blind-bag/products.json?limit=250&page={}"
@@ -177,6 +184,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Unified reproducible Sylvanian Families catalog & image sync.")
     parser.add_argument("--upgrade-svgs", action="store_true", help="Upgrade SVG placeholders using live Kobee Japan photos.")
     parser.add_argument("--refresh-images", action="store_true", help="Re-download existing local WebPs from imageSourceUrl.")
+    parser.add_argument("--skip-prices", action="store_true", help="Skip refreshing live market prices.")
     parser.add_argument("--dry-run", action="store_true", help="Preview changes without modifying files.")
     args = parser.parse_args()
 
@@ -291,6 +299,10 @@ def main() -> None:
         f"({webps} WebP, {svgs} SVG | meta_updated={meta_updated}, upgraded_svgs={upgraded_svgs}, "
         f"repaired_webp={repaired_webp}, repaired_svg={repaired_svg})"
     )
+
+    if not args.skip_prices:
+        pool = fetch_store_prices("https://store.kobeejapan.net/collections/blind-bag/products.json?limit=250&page={}", 3)
+        refresh_shelf_prices("sylvanian-families.json", pool, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":
