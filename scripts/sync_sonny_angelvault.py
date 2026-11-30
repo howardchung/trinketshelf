@@ -60,6 +60,7 @@ NEW_SERIES_SPECS: list[tuple[str, str, str, str, str, str, str, str, str]] = [
     ("Crown Series", "sonny-limited.json", "sonny-lim-crown-series", "Sonny Angel · Crown Series", "2012-05", "#D49B38", "#FDF6E7", "#8A6015", "👑"),
     ("T-Shirt Series", "sonny-limited.json", "sonny-lim-t-shirt-series", "Sonny Angel · T-Shirt Series", "2014-05", "#5B8EC9", "#ECF3FA", "#2D598A", "👕"),
     ("Chinoiserie Series", "sonny-limited.json", "sonny-lim-chinoiserie-series", "Sonny Angel · Chinoiserie Series", "2018-01", "#C64545", "#FDECEC", "#8F2222", "🏮"),
+    ("Beach Series - Hawaii Version -", "sonny-limited.json", "sonny-lim-beach-hawaii-version", "Sonny Angel · Beach Series - Hawaii Version", "2013-07", "#3D9BB5", "#E8F6FA", "#1F6478", "🌺"),
     ("Summer Series Huntington Beach Version 2014", "sonny-limited.json", "sonny-lim-summer-huntington-beach-2014", "Sonny Angel · Summer Huntington Beach (2014)", "2014-07", "#3D9BB5", "#E8F6FA", "#1F6478", "🏄"),
     ("Sonny Angel Cafe Series", "sonny-limited.json", "sonny-lim-sonny-angel-cafe", "Sonny Angel · Sonny Angel Cafe Series", "2014-04", "#9E6B47", "#F7EFEA", "#633F26", "☕"),
     ("Strong Current Series", "sonny-limited.json", "sonny-lim-strong-current", "Sonny Angel · Strong Current Series", "2013-07", "#3D9BB5", "#E8F6FA", "#1F6478", "🌊"),
@@ -177,6 +178,23 @@ def get_book_page(rel_page: str) -> tuple[Image.Image, str]:
 def download_av_image(av_item: dict, imgmap: dict, out_path: Path) -> str | None:
     """Download standalone PNG if valid (ink >= 4%), else crop cleanly from 20th Anniversary Book page."""
     av_id = av_item["id"]
+    # Manual override artwork for Beach Series - Hawaii Version (page-49h-*)
+    if av_id.startswith("page-49h-"):
+        subdir = (
+            "final-hawaii-halloween-user-sources"
+            if av_id in ("page-49h-13-aloha", "page-49h-14-robby-angel")
+            else "hawaii-regulars-user-source"
+        )
+        url = f"{AV_ORIGIN}/app/assets/manual/{subdir}/{av_id}.png"
+        try:
+            im = Image.open(io.BytesIO(fetch_bytes(url))).convert("RGBA")
+            if ink_ratio(im) >= 4.0:
+                im.thumbnail((480, 480), Image.Resampling.LANCZOS)
+                im.save(out_path, "WEBP", quality=86)
+                return url
+        except Exception:
+            pass
+
     if av_id in imgmap and imgmap[av_id].get("path"):
         rel = imgmap[av_id]["path"].lstrip("./")
         url = f"{AV_ORIGIN}/{urllib.parse.quote(rel, safe='/')}"
@@ -231,9 +249,9 @@ def main() -> None:
     for x in av_items:
         av_by_ser[x.get("series", "")].append(x)
 
-    # Load target catalog files
+    # Load target catalog files + all existing Sonny Angel series names for auto-dedup
     files: dict[str, dict] = {}
-    for fn in ("sonny-vintage.json", "sonny-limited.json"):
+    for fn in ("sonny-vintage.json", "sonny-limited.json", "sonny-archive.json"):
         files[fn] = json.loads((PUBLIC_DATA_DIR / fn).read_text(encoding="utf-8"))
 
     # --- Part A: Backfill 6 matched series ---
@@ -329,12 +347,117 @@ def main() -> None:
             added_items += 1
         print(f"  [SERIES  ] {col_name}: synced ({len(av_list)} in AV)")
 
+    # --- Part C: Auto-sync ALL remaining Angel Vault series (except internal QA queue & already-covered aliases) into sonny-archive.json ---
+    SKIP_SERIES = {
+        "Page 39 Review Queue",
+        "Cactus Series", "Creatures Series", "Harvest Series", "NewYork Series",
+        "Chocolate Series 2016", "Dreams Inc. New Year Card Figures", "Marguerite",
+        "Unrefined Flower Series", "Unrefined Fruit Series", "Unrefined Marine Series",
+        "Unrefined Vegetable Series", "Easter Series", "Halloween Series 2021 Additional Secret",
+        "Christmas Ornament Laduree Patisseries Collection",
+    }
+    STOP_T = {"sonny", "angel", "series", "edition", "collection", "mini", "figure", "the", "of", "in", "ver", "version", "and"}
+
+    def norm_ser(s: str) -> set[str]:
+        return set(re.sub(r"[^a-z0-9]+", " ", s.lower()).split()) - STOP_T
+
+    # Gather all existing Sonny Angel series names across all 5 files
+    all_existing_ser: list[tuple[str, set[str], set[str]]] = []
+    for fn_all in ("sonny-regular.json", "sonny-hippers.json", "sonny-limited.json", "sonny-vintage.json", "sonny-archive.json"):
+        raw = files[fn_all] if fn_all in files else json.loads((PUBLIC_DATA_DIR / fn_all).read_text(encoding="utf-8"))
+        for k, v in raw.items():
+            if k.lower().endswith("collections") and isinstance(v, list):
+                for c in v:
+                    cn = c["name"].replace("Sonny Angel · ", "")
+                    all_existing_ser.append((cn, norm_ser(cn), set(re.findall(r"20\d\d", cn))))
+
+    arch = files["sonny-archive.json"]
+    arch_col_ids = {c["id"] for c in arch["specialCollections"]}
+    arch_item_ids = {it["id"] for it in arch["specialItems"]}
+    spec_av_names = {s[0] for s in NEW_SERIES_SPECS}
+
+    extra_cols = 0
+    extra_items = 0
+    for av_ser, av_list in sorted(av_by_ser.items()):
+        if av_ser in SKIP_SERIES or av_ser in spec_av_names or not av_list:
+            continue
+        col_id = f"sonny-spc-av-{slugify(av_ser)}"
+        # Skip if already matched by an existing TrinketShelf series (unless it's our own av-synced col)
+        if col_id not in arch_col_ids:
+            at = norm_ser(av_ser)
+            ay = set(re.findall(r"20\d\d", av_ser))
+            already = False
+            for _, ct, cy in all_existing_ser:
+                if ay and cy and not (ay & cy):
+                    continue
+                if at and ct and len(at & ct) / len(at | ct) >= 0.50:
+                    already = True
+                    break
+            if already:
+                continue
+
+        ser_items_to_add = []
+        seen_names: dict[str, int] = defaultdict(int)
+        for av_it in av_list:
+            raw_name = (av_it.get("name") or "").strip()
+            if not raw_name:
+                continue
+            seen_names[raw_name.lower()] += 1
+            n_seen = seen_names[raw_name.lower()]
+            disp_name = raw_name if n_seen == 1 else f"{raw_name} ({n_seen})"
+            iid = f"{col_id}-{slugify(disp_name)}"
+            if iid in arch_item_ids:
+                continue
+            out_img = PUBLIC_IMG_DIR / f"{iid}.webp"
+            src_img_url = download_av_image(av_it, imgmap, out_img)
+            if not src_img_url:
+                continue
+            rarity = infer_rarity(disp_name, av_it, n_seen > 1)
+            ser_items_to_add.append({
+                "id": iid,
+                "collectionId": col_id,
+                "name": disp_name,
+                "series": av_ser,
+                "rarity": rarity,
+                "image": f"/images/{iid}.webp",
+                "sourceUrl": f"{AV_ORIGIN}/",
+                "imageSourceUrl": src_img_url,
+                "priceSourceUrl": TOYSEZ_FALLBACK,
+            })
+
+        if not ser_items_to_add and col_id not in arch_col_ids:
+            continue
+
+        if col_id not in arch_col_ids:
+            m_yr = re.search(r"(20\d\d)", av_ser)
+            col_obj: dict[str, str] = {
+                "id": col_id,
+                "name": f"Sonny Angel · {av_ser}",
+                "subtitle": f"Sonny Angel Archive · {av_ser}",
+                "maker": "Dreams Inc.",
+                "accent": "#C97B63",
+                "accentSoft": "#FAF0EC",
+                "accentText": "#874532",
+                "emoji": "✨",
+            }
+            if m_yr:
+                col_obj["releaseDate"] = m_yr.group(1)
+            arch["specialCollections"].append(col_obj)
+            arch_col_ids.add(col_id)
+            extra_cols += 1
+
+        for new_it in ser_items_to_add:
+            arch["specialItems"].append(new_it)
+            arch_item_ids.add(new_it["id"])
+            extra_items += 1
+        print(f"  [ARCHIVE ] {av_ser}: +{len(ser_items_to_add)} items")
+
     for fn, data in files.items():
         (PUBLIC_DATA_DIR / fn).write_text(
             json.dumps(data, indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
-    print(f"\nDone: backfilled {backfilled} figures, added {added_cols} new series ({added_items} figures).")
+    print(f"\nDone: backfilled {backfilled}, added {added_cols} curated series ({added_items} figs) + {extra_cols} archive series ({extra_items} figs).")
 
 
 if __name__ == "__main__":

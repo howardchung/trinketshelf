@@ -946,6 +946,17 @@
       "accentText": "#8F2222",
       "emoji": "🎍",
       "releaseDate": "2022-12"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version",
+      "name": "Sonny Angel · Beach Series - Hawaii Version",
+      "subtitle": "Sonny Angel · Beach Series - Hawaii Version -",
+      "maker": "Dreams Inc.",
+      "accent": "#3D9BB5",
+      "accentSoft": "#E8F6FA",
+      "accentText": "#1F6478",
+      "emoji": "🌺",
+      "releaseDate": "2013-07"
     }
   ],
   "items": [
@@ -7864,6 +7875,160 @@
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/sonny_png_library/limited/other-collections/happy-new-year-series-2023/02__lucky-lop-ear-rabbit.png",
       "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-ala-moana",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Ala Moana",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-ala-moana.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-01-ala-moana.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-hanauma-bay",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Hanauma Bay",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-hanauma-bay.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-02-hanauma-bay.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-kahaluu-beach",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Kahaluu Beach",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-kahaluu-beach.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-03-kahaluu-beach.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-kailua-beach",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Kailua Beach",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-kailua-beach.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-04-kailua-beach.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-ko-olina-bay",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Ko Olina Bay",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-ko-olina-bay.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-05-ko-olina-bay.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-kuhio-beach",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Kuhio Beach",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-kuhio-beach.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-06-kuhio-beach.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-laniakea",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Laniakea",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-laniakea.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-07-laniakea.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-lanikai-beach",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Lanikai Beach",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-lanikai-beach.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-08-lanikai-beach.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-sunset-beach",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Sunset Beach",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-sunset-beach.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-09-sunset-beach.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-waikiki-beach",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Waikiki Beach",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-waikiki-beach.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-10-waikiki-beach.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-waimanalo-beach",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Waimanalo Beach",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-waimanalo-beach.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-11-waimanalo-beach.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-waimea-beach",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Waimea Beach",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-waimea-beach.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/hawaii-regulars-user-source/page-49h-12-waimea-beach.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-aloha",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Aloha",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Special",
+      "image": "/images/sonny-lim-beach-hawaii-version-aloha.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/final-hawaii-halloween-user-sources/page-49h-13-aloha.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-lim-beach-hawaii-version-robby-angel",
+      "collectionId": "sonny-lim-beach-hawaii-version",
+      "name": "Robby Angel",
+      "series": "Beach Series - Hawaii Version",
+      "rarity": "Secret",
+      "image": "/images/sonny-lim-beach-hawaii-version-robby-angel.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/final-hawaii-halloween-user-sources/page-49h-14-robby-angel.png",
+      "priceSourceUrl": "https://ri-son.com/products/sonny-angel-hawaii-series-2015-secret-robby"
     }
   ]
 }
