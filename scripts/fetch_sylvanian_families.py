@@ -83,6 +83,52 @@ KNOWN_SERIES = [
     (r"very berry", "Very Berry Babies", "blind-box", "🫐"),
 ]
 
+SYLVANIAN_YEARS: dict[str, str] = {
+    "sf-01-baby-band": "2018",
+    "sf-02-baby-shopping": "2019",
+    "sf-03-baby-outdoor": "2019",
+    "sf-04-baby-party": "2019",
+    "sf-05-baby-camping": "2020",
+    "sf-06-baby-costume": "2020",
+    "sf-07-magical-baby": "2021",
+    "sf-08-baby-treats": "2021",
+    "sf-09-baby-fun-hair": "2022",
+    "sf-10-baby-fairytale": "2022",
+    "sf-11-baby-seashore-friends": "2023",
+    "sf-12-baby-forest-costume": "2023",
+    "sf-13-baking-baby-party": "2024",
+    "sf-14-blooming-baby-friends": "2024",
+    "sf-15-baby-builder": "2025",
+    "sf-16-baby-woodland-fairy": "2025",
+    "sf-16b-baby-magical-wizard-friends": "2026",
+    "sf-17-kuji-2021-shopping": "2021",
+    "sf-18-kuji-2022-undersea": "2022",
+    "sf-19-kuji-2023-forest": "2023",
+    "sf-20-kuji-2024-delicious-parade": "2024",
+    "sf-21-kuji-2025-happy-sweets": "2025",
+    "sf-22-40th-anniversary-rabbits": "2025",
+    "sf-23-pushchairs": "2025",
+    "sf-24-flower-beds": "2025",
+    "sf-25-flower-sofas": "2025",
+    "sf-26-aqua-parade": "2022",
+    "sf-27-fruits-1": "2023",
+    "sf-28-fruits-2": "2023",
+    "sf-29-ocean-babies": "2024",
+    "sf-30-milky-way": "2025",
+    "sf-31-tea-party": "2025",
+    "sf-32-seaside-friends-children": "2024",
+    "sf-33-milky-way-children": "2025",
+    "sf-34-tea-party-children": "2025",
+    "sf-35-mermaid-baby-furniture": "2023",
+    "sf-36-fruits-3": "2025",
+    "sf-37-fruits-4": "2025",
+    "sf-38-very-berry-babies": "2023",
+    "sf-39-bistro-babies": "2025",
+    "sf-40-mini-party-babies": "2025",
+    "sf-41-mini-fairytale-babies": "2025",
+    "sf-42-6-figure-baby-shopping": "2023",
+}
+
 PALETTE = [
     ("#639A67", "#EDF6EE", "#356338"),
     ("#D98A4E", "#FDF2E8", "#915221"),
@@ -212,7 +258,7 @@ def main() -> None:
         accent, accent_soft, accent_text = PALETTE[idx % len(PALETTE)]
         cnt = len(info["items"])
         kind_lbl = "Blind Box Series" if info["cat"] == "blind-box" else "Blind Bag Series"
-        collections.append({
+        col_meta = {
             "id": col_id,
             "name": f"Sylvanian Families · {info['series_name']}",
             "shortName": info["series_name"],
@@ -223,7 +269,10 @@ def main() -> None:
             "accentSoft": accent_soft,
             "accentText": accent_text,
             "emoji": info["emoji"],
-        })
+        }
+        if col_id in SYLVANIAN_YEARS:
+            col_meta["releaseDate"] = SYLVANIAN_YEARS[col_id]
+        collections.append(col_meta)
         items.extend(info["items"])
 
     print(f"Downloading {len(tasks)} Sylvanian Families photos across {len(collections)} series...")

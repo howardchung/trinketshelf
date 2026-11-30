@@ -26,6 +26,7 @@ import urllib.parse
 from common import PROJECT_ROOT, fetch_json
 import fetch_pokemon_csv4c
 import fetch_pokemon_prices
+from fetch_sylvanian_families import SYLVANIAN_YEARS
 
 PUBLIC_DATA_DIR = PROJECT_ROOT / "public" / "data"
 
@@ -79,7 +80,13 @@ def toks(text: str) -> set[str]:
     return set(re.findall(r"[a-z0-9]+", text.lower())) - STOP
 
 
-def make_entry(label: str, price: float, url: str | None = None) -> dict:
+def make_entry(
+    label: str,
+    price: float,
+    url: str | None = None,
+    image: str | None = None,
+    created_at: str | None = None,
+) -> dict:
     ll = label.lower()
     is_robby = "robby" in ll
     is_secret = is_robby or any(
@@ -91,6 +98,8 @@ def make_entry(label: str, price: float, url: str | None = None) -> dict:
         "toks": toks(label),
         "price": round(price, 2),
         "url": url,
+        "image": image,
+        "created_at": created_at,
         "is_secret": is_secret,
         "is_robby": is_robby,
         "is_lucky": is_lucky,
@@ -112,12 +121,16 @@ def extract_product_entries(
             if (store_origin and handle)
             else None
         )
+        imgs = p.get("images") or []
+        img_by_id = {im["id"]: im["src"] for im in imgs if im.get("id") and im.get("src")}
+        fallback_img = imgs[0].get("src") if imgs else None
+        created_at = (p.get("created_at") or "")[:10] or None
         variants = p.get("variants") or []
         if len(variants) == 1:
             try:
                 price = round(float(variants[0].get("price", 0)) * fx, 2)
                 if 2.0 <= price <= 5000.0:
-                    entries.append(make_entry(title, price, prod_url))
+                    entries.append(make_entry(title, price, prod_url, fallback_img, created_at))
             except Exception:
                 pass
         else:
@@ -133,7 +146,8 @@ def extract_product_entries(
                     if 2.0 <= price <= 5000.0:
                         vid = v.get("id")
                         var_url = f"{prod_url}?variant={vid}" if (prod_url and vid) else prod_url
-                        entries.append(make_entry(f"{title} {vt}", price, var_url))
+                        vimg = (v.get("featured_image") or {}).get("src") or img_by_id.get(v.get("image_id")) or fallback_img
+                        entries.append(make_entry(f"{title} {vt}", price, var_url, vimg, created_at))
                 except Exception:
                     pass
     return entries
@@ -244,7 +258,7 @@ def baseline_price(col_id: str, name: str, series: str, rarity: str) -> float:
     return 15.0
 
 
-def match_live_price(pool: list[dict], name: str, series: str, rarity: str) -> tuple[float, str | None] | None:
+def match_live_price(pool: list[dict], name: str, series: str, rarity: str) -> tuple[float, str | None, str | None] | None:
     is_robby = "robby" in name.lower()
     is_secret = rarity == "Secret"
     is_lucky = rarity == "Lucky"
@@ -257,6 +271,7 @@ def match_live_price(pool: list[dict], name: str, series: str, rarity: str) -> t
     best_score = 0.0
     best_price: float | None = None
     best_url: str | None = None
+    best_image: str | None = None
 
     for entry in pool:
         # Strict rarity/robby separation so Secrets NEVER match regular-figure prices
@@ -297,9 +312,10 @@ def match_live_price(pool: list[dict], name: str, series: str, rarity: str) -> t
             best_score = score
             best_price = entry["price"]
             best_url = entry.get("url")
+            best_image = entry.get("image")
 
     if best_price is not None and best_score >= (13.0 if is_secret else 13.5):
-        return (best_price, best_url)
+        return (best_price, best_url, best_image)
     return None
 
 
@@ -395,10 +411,16 @@ def main() -> None:
 
             matched = match_live_price(pool, name, series, rarity)
             if matched is not None:
-                matched_price, matched_url = matched
+                matched_price, matched_url, matched_img = matched
                 prices[iid] = matched_price
                 if matched_url and it.get("priceSourceUrl") != matched_url:
                     it["priceSourceUrl"] = matched_url
+                    f_url_updated += 1
+                if matched_url and not it.get("sourceUrl"):
+                    it["sourceUrl"] = matched_url.split("?")[0]
+                    f_url_updated += 1
+                if matched_img and not it.get("imageSourceUrl"):
+                    it["imageSourceUrl"] = matched_img
                     f_url_updated += 1
                 live_matched += 1
                 f_live += 1
@@ -408,6 +430,81 @@ def main() -> None:
                 prices[iid] = baseline_price(col_id, name, series, rarity)
                 estimated_ids.append(iid)
                 f_base += 1
+                # Ensure canonical sourceUrl / priceSourceUrl fallbacks if missing
+                if not it.get("sourceUrl"):
+                    if col_id.startswith("jc-"):
+                        it["sourceUrl"] = (
+                            "https://jellycat-crew.fandom.com/wiki/Master_List"
+                            if it.get("image", "").endswith(".svg")
+                            else "https://us.jellycat.com/"
+                        )
+                    elif col_id.startswith("sf-"):
+                        it["sourceUrl"] = (
+                            "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags"
+                            if it.get("image", "").endswith(".svg")
+                            else "https://store.kobeejapan.net/collections/blind-bag"
+                        )
+                    elif col_id.startswith("sp-"):
+                        it["sourceUrl"] = "https://arttoyfamilia.com/collections/skullpanda"
+                    elif col_id.startswith("zs-"):
+                        it["sourceUrl"] = "https://arttoyfamilia.com/collections/zsiga"
+                    elif col_id.startswith("tinytiny-"):
+                        it["sourceUrl"] = "https://arttoyfamilia.com/collections/tinytiny"
+                    if it.get("sourceUrl"):
+                        f_url_updated += 1
+                if not it.get("priceSourceUrl"):
+                    if col_id.startswith("sonny-"):
+                        it["priceSourceUrl"] = "https://toysez.com/collections/sonny-angel"
+                    elif col_id.startswith("jc-"):
+                        it["priceSourceUrl"] = "https://us.jellycat.com/"
+                    elif col_id.startswith("sf-"):
+                        it["priceSourceUrl"] = "https://store.kobeejapan.net/collections/blind-bag"
+                    elif col_id.startswith("sp-"):
+                        it["priceSourceUrl"] = "https://arttoyfamilia.com/collections/skullpanda"
+                    elif col_id.startswith("zs-"):
+                        it["priceSourceUrl"] = "https://arttoyfamilia.com/collections/zsiga"
+                    elif col_id.startswith("tinytiny-"):
+                        it["priceSourceUrl"] = "https://arttoyfamilia.com/collections/tinytiny"
+                    if it.get("priceSourceUrl"):
+                        f_url_updated += 1
+
+        # Fill missing collection releaseDate from known years or matched store created_at dates
+        pool_key = {
+            "skullpanda.json": "skullpanda",
+            "zsiga.json": "zsiga",
+            "tinytiny.json": "tinytiny",
+        }.get(path.name)
+        for c in data.get("collections") or []:
+            if c.get("releaseDate"):
+                continue
+            cid = c["id"]
+            if cid in SYLVANIAN_YEARS:
+                c["releaseDate"] = SYLVANIAN_YEARS[cid]
+                f_url_updated += 1
+                continue
+            if pool_key and not cid.endswith(("mixed-sets", "standalone", "mixed")):
+                ctoks = toks(c.get("shortName") or c["name"])
+                best_dt = ""
+                best_sc = 0.0
+                if ctoks:
+                    for entry in pools[pool_key]:
+                        dt = entry.get("created_at")
+                        ptoks = entry["toks"]
+                        if not dt or not ptoks:
+                            continue
+                        sc = len(ctoks & ptoks) / min(len(ctoks), len(ptoks))
+                        if sc > best_sc:
+                            best_sc = sc
+                            best_dt = dt
+                if best_dt and best_sc >= 0.65:
+                    c["releaseDate"] = best_dt
+                    f_url_updated += 1
+                    continue
+            m_yr = re.search(r"\b((?:19|20)\d\d)\b", f"{c.get('name', '')} {c.get('subtitle', '')} {cid}")
+            if m_yr:
+                c["releaseDate"] = m_yr.group(1)
+                f_url_updated += 1
+
         if f_url_updated:
             path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"  {path.name:26s}: {f_live:4d} live | {f_base:4d} baseline | {f_url_updated:4d} product URLs updated")

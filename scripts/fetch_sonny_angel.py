@@ -258,6 +258,99 @@ EXPLICIT_AV_SERIES_MAP = {
     "sonny-unr-vegetable-series-2019": "Unrefined Vegetable Series",
 }
 
+YEAR_RE = re.compile(r"\b((?:19|20)\d\d)\b")
+
+SONNY_KNOWN_YEARS: dict[str, str] = {
+    # Regular (Refined 2018+)
+    "sonny-animal-1": "2018",
+    "sonny-animal-2": "2018",
+    "sonny-animal-3": "2018",
+    "sonny-animal-4": "2018",
+    "sonny-sweets": "2018",
+    "sonny-fruit": "2018",
+    "sonny-vegetable": "2018",
+    "sonny-marine": "2018",
+    "sonny-flower": "2018",
+    "sonny-birthday-gift": "2018",
+    "sonny-birthday-bear": "2021",
+    "sonny-flower-gift": "2022",
+    "sonny-gift-wrapped": "2020",
+    "sonny-snack": "2025-07",
+    # Hippers
+    "sonny-hip-animal": "2021",
+    "sonny-hip-harvest": "2022",
+    "sonny-hip-dreaming": "2023",
+    "sonny-hip-looking-back": "2024",
+    "sonny-hip-cherry-blossom": "2025",
+    # Limited without year in title
+    "sonny-lim-cat-christmas-series": "2026-11",
+    "sonny-lim-summer-vacation-series-sun-kissed-style": "2026-06",
+    "sonny-lim-strawberry-love-series": "2026-02",
+    "sonny-lim-cherry-blossom-series-hanami-edition": "2025-03",
+    "sonny-lim-cherry-blossom-series": "2019-03",
+    "sonny-lim-santas-little-helper-series": "2025-11",
+    "sonny-lim-santa-s-little-helper-series": "2025-11",
+    "sonny-lim-pumpkin-patch-series": "2025-10",
+    "sonny-lim-snack-series": "2025-07",
+    "sonny-lim-rainy-day-series": "2025-05",
+    "sonny-lim-i-love-rainy-day-series": "2025-05",
+    "sonny-lim-kiss-kiss-series": "2025-01",
+    "sonny-lim-dog-time-series": "2024-09",
+    "sonny-lim-dinosaur-series": "2024-07",
+    "sonny-lim-candy-store-series": "2023-11",
+    "sonny-lim-cat-life-series": "2023-06",
+    "sonny-lim-home-sweet-home-series": "2024-03",
+    "sonny-lim-gol-series": "2024-01",
+    "sonny-lim-gifts-of-love-series": "2024-01",
+    "sonny-lim-winter-wonderland-series": "2023-11",
+    "sonny-lim-bugs-world-series": "2022-05",
+    "sonny-lim-creatures-series": "2022-09",
+    "sonny-lim-enjoy-the-moment-series": "2022-07",
+    "sonny-lim-space-adventure-series": "2020-07",
+    "sonny-lim-wonderland-series": "2020-09",
+    "sonny-lim-cactus-series": "2020-05",
+    "sonny-lim-circus-series": "2019-10",
+    "sonny-lim-seoul-series": "2021",
+    "sonny-lim-new-york-series": "2019",
+    "sonny-lim-jeju-series": "2020",
+    "sonny-lim-okinawa-series": "2020",
+    "sonny-lim-sky-color-series": "2017",
+    "sonny-lim-15th-anniversary-cake": "2019",
+    "sonny-lim-new-year-card": "2016",
+    "sonny-lim-ladur-e-p-tisserie-collection": "2014",
+    "sonny-lim-animal-series-ver-3-special-color": "2011",
+    # Artist Collection
+    "sonny-art-keme-life-everything-have-souls": "2021",
+    "sonny-art-jimmy-liao-a-garden-in-my-heart": "2020",
+    "sonny-art-angel-in-the-bird-garden": "2020",
+    "sonny-art-collaboration-with-cai": "2019",
+    "sonny-art-painted-by-robby": "2019",
+    "sonny-art-my-sweet-honey": "2018",
+    "sonny-art-joyful-garden": "2017",
+    "sonny-art-halloween-pumpkin": "2017",
+    "sonny-art-lucky-galo": "2017",
+    "sonny-art-nippon-asagao": "2016",
+    "sonny-art-my-happy-snack": "2015",
+    "sonny-art-halloween-night": "2015",
+    "sonny-art-tropical-marine": "2015",
+    "sonny-art-happiness-snow": "2014",
+    "sonny-art-marguerite": "2014",
+    "sonny-art-birthday-ribbon": "2014",
+    "sonny-art-heart-chocolate": "2014",
+    "sonny-art-kiss-mark-leopard": "2013",
+    # Special
+    "sonny-spc-plush-collection-cuddly-rabbit": "2024",
+    "sonny-spc-it-s-bananas": "2023",
+    "sonny-spc-plush-collection-cuddly-bear": "2024",
+    "sonny-spc-pet-treats": "2024",
+    "sonny-spc-summer-island-holiday": "2021",
+    "sonny-spc-bobbing-head": "2018",
+    "sonny-spc-sky-color-series": "2017",
+    "sonny-spc-snow-globe-ladur-e-p-tisserie-collection": "2014",
+    "sonny-spc-bobbing-head-series-1": "2017",
+    "sonny-spc-bobbing-head-butterfly": "2017",
+}
+
 STOP_TOKENS = {
     "sonny", "angel", "series", "edition", "collection", "mini", "figure",
     "the", "of", "in", "ver", "version", "and", "special",
@@ -657,12 +750,41 @@ def main() -> None:
     removed_cnt = 0
     repaired_imgs = 0
 
+    # Ensure every collection has a releaseDate when known or inferable from its name/id
+    for c in data["collections"]:
+        if c.get("releaseDate"):
+            continue
+        cid = c["id"]
+        if cid in SONNY_KNOWN_YEARS:
+            c["releaseDate"] = SONNY_KNOWN_YEARS[cid]
+        else:
+            m = YEAR_RE.search(f"{c.get('name', '')} {c.get('subtitle', '')} {cid}")
+            if m:
+                c["releaseDate"] = m.group(1)
+
     # Enforce curated removals
     before_n = len(items_list)
     data["items"] = [it for it in items_list if it["id"] not in REMOVED_ITEM_IDS]
     removed_cnt = before_n - len(data["items"])
 
     for it in data["items"]:
+        # Ensure canonical sourceUrl fallback if missing
+        if not it.get("sourceUrl"):
+            img_src = it.get("imageSourceUrl", "")
+            cid = it["collectionId"]
+            if "0561/4606/7644" in img_src:
+                it["sourceUrl"] = TOYSEZ_FALLBACK
+            elif "0866/2535/4046" in img_src:
+                it["sourceUrl"] = "https://arttoyfamilia.com/collections/sonny-angel"
+            elif cid.startswith("sonny-hip-"):
+                it["sourceUrl"] = "https://www.sonnyangel.com/en/products/hippers/"
+            elif cid.startswith("sonny-lim-"):
+                it["sourceUrl"] = "https://www.sonnyangel.com/en/products/limited-series/"
+            elif cid.startswith("sonny-art-"):
+                it["sourceUrl"] = "https://www.sonnyangel.com/en/products/artist-collection/"
+            else:
+                it["sourceUrl"] = "https://www.sonnyangel.com/en/products/mini-figure/"
+
         src = it.get("imageSourceUrl") or ""
         img_path = PROJECT_ROOT / "public" / it["image"].lstrip("/")
 
