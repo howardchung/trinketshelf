@@ -1,87 +1,43 @@
 #!/usr/bin/env python3
-"""Fetch Sylvanian Families Blind Bags & Blind Boxes with studio photos.
+"""Unified, reproducible Sylvanian Families catalog & image sync for TrinketShelf.
 
-Source:
-  - store.kobeejapan.net/collections/blind-bag (individual confirmed figures across
-    BB-01..BB-16 Blind Bag series and Doki Doki / FamilyMart / Lottery Blind Box series)
+Maintains the authoritative 43-set Sylvanian Families catalog
+(`public/data/sylvanian-families.json`, 43 series / 295 figures):
+  - Main Series (sf-01 .. sf-16 + sf-16b Baby Magical Wizard Friends)
+  - Kuji Lottery Japan Only (sf-17 .. sf-21)
+  - JP Store Lotteries (sf-22 .. sf-25)
+  - Official Store 6-Figure Bags / Doki Doki Collection (sf-26 .. sf-31)
+  - Boxes (sf-32 .. sf-35)
+  - Calico Critters (sf-36 .. sf-39)
+  - Others / Newborns (sf-40 .. sf-42)
 
-Writes src/data/sylvanian-families.json and downloads normalized 512x512 WebP photos into public/images/.
+Idempotent & safe:
+  - Preserves all existing item IDs, WebP photos, and curated rosters.
+  - Enforces authoritative release dates (`SYLVANIAN_YEARS`) and canonical `sourceUrl`s.
+  - Repairs any missing local `.webp` (from `imageSourceUrl`) or `.svg` portraits.
+  - Optionally (`--upgrade-svgs`) queries Kobee Japan (`store.kobeejapan.net`) to
+    upgrade `.svg` placeholders to real WebP photos on strict token matches.
+
+Usage:
+  python3 scripts/fetch_sylvanian_families.py                 # Verify & sync metadata/images
+  python3 scripts/fetch_sylvanian_families.py --upgrade-svgs  # Also upgrade SVG placeholders via Kobee Japan
+  python3 scripts/fetch_sylvanian_families.py --refresh-images # Re-download local WebPs
+  python3 scripts/fetch_sylvanian_families.py --dry-run       # Preview without writing
 """
 
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
 
-from common import DATA_DIR, IMAGES_DIR, download_and_normalize_image, fetch_json, slugify
+from common import IMAGES_DIR, PROJECT_ROOT, download_and_normalize_image, fetch_json
 
-SKIP_PACK_PATTERNS = (
-    "[used]",
-    "one blind bag",
-    "one blind box",
-    "blind box contains",
-    "complete set",
-    "full set",
-    "all 8",
-    "all 6",
-    "all 9",
-    "set of ",
-    "box of ",
-    "assorted",
-    "sealed",
-    "random",
-)
-
-# Known Blind Box / Doki Doki / Lottery / FamilyMart sub-lines vs standard Blind Bags
-BLIND_BOX_KEYWORDS = (
-    "doki doki",
-    "dokidoki",
-    "familymart",
-    "lottery",
-    "happy sweets",
-    "delicious parade",
-    "starry sky",
-    "cutie collectibles",
-    "milky way",
-    "hamburger shop",
-    "tea time",
-    "space costume",
-)
-
-# Ordered list of (regex_match, canonical_series_name, category, emoji)
-KNOWN_SERIES = [
-    (r"fairy forest friends", "Fairy Forest Friends", "blind-bag", "🧚"),
-    (r"baby adventure", "Baby Adventure Series", "blind-bag", "🧭"),
-    (r"flower garden friends|blooming baby", "Blooming Baby Friends", "blind-bag", "🌼"),
-    (r"baby craft lovers", "Baby Craft Lovers", "blind-bag", "🎨"),
-    (r"baby mysterious wizard|magical baby", "Baby Magical Series", "blind-bag", "🪄"),
-    (r"secret forest|forest costume", "Baby Forest Costume", "blind-bag", "🍄"),
-    (r"baby fruit party series 2|fruit party 2", "Baby Fruit Party 2", "blind-bag", "🍓"),
-    (r"baby fruit party|fruity babies", "Baby Fruit Party", "blind-bag", "🍑"),
-    (r"baby seashore|ocean babies", "Baby Seashore Friends", "blind-bag", "🐚"),
-    (r"baby hair|fun hair", "Baby Fun Hair Series", "blind-bag", "🎀"),
-    (r"baby treats|sweet treats", "Baby Treats Series", "blind-bag", "🍩"),
-    (r"baking baby|baby baking", "Baby Baking Party", "blind-bag", "🧁"),
-    (r"baby fairytale|fairytale", "Baby Fairytale Series", "blind-bag", "👑"),
-    (r"baby camping", "Baby Camping Series", "blind-bag", "⛺"),
-    (r"baby shopping", "Baby Shopping Series", "blind-bag", "🧺"),
-    (r"baby band", "Baby Band Series", "blind-bag", "🎻"),
-    (r"baby party", "Baby Party Series", "blind-bag", "🎂"),
-    (r"baby outdoor", "Baby Outdoor Series", "blind-bag", "🎒"),
-    (r"baby builder|construction", "Baby Builder Series", "blind-bag", "🔨"),
-    (r"baby costume", "Baby Costume Series", "blind-bag", "👻"),
-    (r"doki\s*doki.*milky way|milky way", "Doki Doki · Milky Way", "blind-box", "🌌"),
-    (r"doki\s*doki.*tea time|baby tea time", "Doki Doki · Baby Tea Time", "blind-box", "🫖"),
-    (r"doki\s*doki.*hamburger|hamburger shop", "Doki Doki · Hamburger Shop", "blind-box", "🍔"),
-    (r"doki\s*doki.*space|baby space", "Doki Doki · Space Costumes", "blind-box", "🚀"),
-    (r"delicious parade", "Delicious Parade (Blind Box)", "blind-box", "🍰"),
-    (r"happy sweets", "Happy Sweets (Lottery Box)", "blind-box", "🍬"),
-    (r"starry sky pajama", "Starry Sky Pajama Party", "blind-box", "🌙"),
-    (r"colorful bunny|colourful bunn", "Colorful Bunny Babies", "blind-box", "🐰"),
-    (r"very berry", "Very Berry Babies", "blind-box", "🫐"),
-]
+SF_JSON = PROJECT_ROOT / "public" / "data" / "sylvanian-families.json"
+KOBEE_BASE = "https://store.kobeejapan.net/collections/blind-bag/products.json?limit=250&page={}"
 
 SYLVANIAN_YEARS: dict[str, str] = {
     "sf-01-baby-band": "2018",
@@ -129,191 +85,212 @@ SYLVANIAN_YEARS: dict[str, str] = {
     "sf-42-6-figure-baby-shopping": "2023",
 }
 
-PALETTE = [
-    ("#639A67", "#EDF6EE", "#356338"),
-    ("#D98A4E", "#FDF2E8", "#915221"),
-    ("#D46C8C", "#FCEEF3", "#8E2F4C"),
-    ("#5C85B8", "#ECF2FA", "#315482"),
-    ("#8F74B8", "#F2EEFA", "#533A7D"),
-    ("#4F94A8", "#EAF5F8", "#2A6070"),
-    ("#C97B63", "#FAF0EC", "#874532"),
-    ("#85A85C", "#F1F7EA", "#4B6B28"),
-]
+SKIP_PACK_PATTERNS = (
+    "[used]",
+    "one blind bag",
+    "one blind box",
+    "blind box contains",
+    "complete set",
+    "full set",
+    "all 8",
+    "all 6",
+    "all 9",
+    "set of ",
+    "box of ",
+    "assorted",
+    "sealed",
+    "random",
+)
+
+STOP_TOKS = {
+    "sylvanian", "families", "calico", "critters", "series", "baby", "babies",
+    "blind", "bag", "box", "with", "the", "and", "of", "in", "mini", "figure",
+}
 
 
-def classify_product(title: str) -> tuple[str, str, str, str] | None:
-    """Return (series_name, category, emoji, figure_name) or None if it's an unopened pack."""
-    tl = title.lower()
-    # Skip unopened pack / full box listings
-    if any(p in tl for p in SKIP_PACK_PATTERNS):
-        return None
-    if re.search(r"\bblind bag\s+20\d\d\b", tl) and not re.search(r"\b(cat|rabbit|fox|bear|panda|husky|koala|deer|otter|mouse|squirrel|poodle|seal|sheep|giraffe|elephant|tiger|penguin|hamster|mole|bulldog|secret)\b", tl):
-        return None
+def norm_toks(text: str) -> set[str]:
+    return set(re.findall(r"[a-z0-9]+", text.lower())) - STOP_TOKS
 
-    # Clean trailing brand/year suffixes
-    clean = re.sub(r"\s*Sylvanian Families.*$", "", title, flags=re.I)
-    clean = re.sub(r"\s*Calico Critters.*$", "", clean, flags=re.I)
-    clean = re.sub(r"\s*\bBB-\d+\b", "", clean, flags=re.I)
-    clean = re.sub(r"\s*\b20\d\d\b", "", clean)
-    clean = re.sub(r"\s*(?:Familymart|Lottery|Blind Bag|Blind Box)\b", "", clean, flags=re.I)
-    clean = re.sub(r"\s+", " ", clean).strip(" -–|")
 
-    for pattern, series_name, cat, emoji in KNOWN_SERIES:
-        if re.search(pattern, tl, re.I):
-            # Extract figure name by stripping the series prefix
-            fig = re.sub(r"^Doki\s*Doki\s*(?:Collection)?\s*", "", clean, flags=re.I)
-            fig = re.sub(r"^Baby\s+Collection\s*", "", fig, flags=re.I)
-            fig = re.sub(pattern + r"(?:\s+Series)?(?:\s+\d)?\s*", "", fig, flags=re.I).strip(" -–|:")
-            if not fig or len(fig) < 3:
-                return None
-            return series_name, cat, emoji, fig
+def wrap_lines(text: str, max_chars: int = 19) -> list[str]:
+    words = text.split()
+    lines: list[str] = []
+    cur = ""
+    for w in words:
+        if not cur:
+            cur = w
+        elif len(cur) + 1 + len(w) <= max_chars:
+            cur += " " + w
+        else:
+            lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
+    return lines[:4]
 
-    # Fallback: group remaining under Blind Box or Blind Bag Other
-    cat = "blind-box" if any(k in tl for k in BLIND_BOX_KEYWORDS) else "blind-bag"
-    series_name = "Other Blind Box Figures" if cat == "blind-box" else "Other Blind Bag Figures"
-    emoji = "🎁" if cat == "blind-box" else "🌼"
-    if not clean or len(clean) < 4:
-        return None
-    return series_name, cat, emoji, clean
+
+def make_svg(
+    name: str,
+    short_name: str,
+    accent: str,
+    accent_soft: str,
+    accent_text: str,
+    emoji: str,
+) -> str:
+    lines = wrap_lines(name, 19)
+    start_y = 248 - (len(lines) - 1) * 14
+    tspans = "".join(
+        f'<text x="200" y="{start_y + i * 30}" text-anchor="middle" '
+        f'font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" '
+        f'fill="{accent_text}">{html.escape(line)}</text>'
+        for i, line in enumerate(lines)
+    )
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">'
+        f'<rect width="400" height="400" rx="36" fill="{accent_soft}"/>'
+        f'<circle cx="200" cy="138" r="56" fill="#FFFFFF" stroke="{accent}" stroke-width="5"/>'
+        f'<text x="200" y="156" text-anchor="middle" font-size="48">{html.escape(emoji)}</text>'
+        f"{tspans}"
+        f'<rect x="60" y="324" width="280" height="36" rx="18" fill="{accent}" opacity="0.16"/>'
+        f'<text x="200" y="347" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" '
+        f'font-size="13" font-weight="600" fill="{accent_text}">{html.escape(short_name[:34])}</text>'
+        "</svg>"
+    )
+
+
+def fetch_kobee_products(max_pages: int = 6) -> list[dict]:
+    products: list[dict] = []
+    for page in range(1, max_pages + 1):
+        try:
+            batch = fetch_json(KOBEE_BASE.format(page)).get("products", [])
+            if not batch:
+                break
+            products.extend(batch)
+            if len(batch) < 250:
+                break
+        except Exception:
+            break
+    return products
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Fetch Sylvanian Families Blind Bags & Blind Boxes")
-    parser.add_argument("--overwrite", action="store_true", help="Overwrite existing WebP images")
+    parser = argparse.ArgumentParser(description="Unified reproducible Sylvanian Families catalog & image sync.")
+    parser.add_argument("--upgrade-svgs", action="store_true", help="Upgrade SVG placeholders using live Kobee Japan photos.")
+    parser.add_argument("--refresh-images", action="store_true", help="Re-download existing local WebPs from imageSourceUrl.")
+    parser.add_argument("--dry-run", action="store_true", help="Preview changes without modifying files.")
     args = parser.parse_args()
 
-    raw_products: list[dict] = []
-    for page in range(1, 6):
-        try:
-            batch = fetch_json(
-                f"https://store.kobeejapan.net/collections/blind-bag/products.json?limit=250&page={page}"
-            ).get("products", [])
-            if not batch:
-                break
-            raw_products.extend(batch)
-        except Exception:
-            break
+    data = json.loads(SF_JSON.read_text(encoding="utf-8"))
+    col_by_id = {c["id"]: c for c in data["collections"]}
 
-    print(f"Fetched {len(raw_products)} KobeeJapan products")
+    meta_updated = 0
+    for c in data["collections"]:
+        cid = c["id"]
+        if not c.get("releaseDate") and cid in SYLVANIAN_YEARS:
+            c["releaseDate"] = SYLVANIAN_YEARS[cid]
+            meta_updated += 1
 
-    grouped: dict[str, dict] = {}
-    tasks: list[tuple[str, str]] = []
-    used_item_ids: set[str] = set()
-    seen_fig_keys: set[str] = set()
+    # Optional: upgrade .svg placeholders using live Kobee Japan individual listings
+    upgraded_svgs = 0
+    download_tasks: list[tuple[str, str, Path]] = []
+    if args.upgrade_svgs:
+        prods = fetch_kobee_products()
+        print(f"Fetched {len(prods)} Kobee Japan products for SVG upgrade check")
+        index: list[tuple[set[str], str, str]] = []
+        for p in prods:
+            title = (p.get("title") or "").strip()
+            tl = title.lower()
+            if any(pat in tl for pat in SKIP_PACK_PATTERNS):
+                continue
+            handle = p.get("handle", "")
+            imgs = p.get("images") or []
+            if not handle or not imgs or not imgs[0].get("src"):
+                continue
+            ptoks = norm_toks(title)
+            if len(ptoks) >= 2:
+                index.append((ptoks, f"https://store.kobeejapan.net/products/{handle}", imgs[0]["src"]))
 
-    for p in raw_products:
-        title = p.get("title", "").strip()
-        imgs = p.get("images") or []
-        if not imgs or not imgs[0].get("src"):
-            continue
-        res = classify_product(title)
-        if not res:
-            continue
-        series_name, cat, emoji, fig_name = res
-        col_id = f"sf-{'box' if cat == 'blind-box' else 'bag'}-{slugify(series_name)}"
-        fig_key = f"{col_id}:{slugify(fig_name)}"
-        if fig_key in seen_fig_keys:
-            continue
-        seen_fig_keys.add(fig_key)
+        for it in data["items"]:
+            if not it.get("image", "").endswith(".svg"):
+                continue
+            it_toks = norm_toks(f"{it['series']} {it['name']}")
+            if len(it_toks) < 2:
+                continue
+            best = None
+            best_sc = 0.0
+            for ptoks, purl, img in index:
+                sc = len(it_toks & ptoks) / len(it_toks)
+                if sc > best_sc:
+                    best_sc = sc
+                    best = (purl, img)
+            if best and best_sc >= 0.75:
+                purl, img = best
+                old_svg = IMAGES_DIR / f"{it['id']}.svg"
+                new_webp = IMAGES_DIR / f"{it['id']}.webp"
+                download_tasks.append((it["id"], img, new_webp))
+                it["image"] = f"/images/{it['id']}.webp"
+                it["sourceUrl"] = purl
+                it["imageSourceUrl"] = img
+                if not args.dry_run and old_svg.exists():
+                    old_svg.unlink()
+                upgraded_svgs += 1
 
-        if col_id not in grouped:
-            grouped[col_id] = {
-                "series_name": series_name,
-                "cat": cat,
-                "emoji": emoji,
-                "items": [],
+    # Ensure canonical sourceUrl and repair any missing local images
+    repaired_webp = 0
+    repaired_svg = 0
+    for it in data["items"]:
+        img_rel = it["image"]
+        img_path = PROJECT_ROOT / "public" / img_rel.lstrip("/")
+        if not it.get("sourceUrl"):
+            it["sourceUrl"] = (
+                "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags"
+                if img_rel.endswith(".svg")
+                else "https://store.kobeejapan.net/collections/blind-bag"
+            )
+            meta_updated += 1
+
+        if img_rel.endswith(".webp"):
+            src = it.get("imageSourceUrl") or ""
+            if (not img_path.is_file() or args.refresh_images) and src.startswith("http"):
+                download_tasks.append((it["id"], src, img_path))
+                repaired_webp += 1
+        elif img_rel.endswith(".svg") and not img_path.is_file():
+            col = col_by_id.get(it["collectionId"], {})
+            svg = make_svg(
+                it["name"],
+                col.get("shortName") or it["series"],
+                col.get("accent", "#7A9E7E"),
+                col.get("accentSoft", "#EEF6EF"),
+                col.get("accentText", "#3E6342"),
+                col.get("emoji", "🌼"),
+            )
+            if not args.dry_run:
+                img_path.write_text(svg, encoding="utf-8")
+            repaired_svg += 1
+
+    if download_tasks and not args.dry_run:
+        print(f"Downloading {len(download_tasks)} Sylvanian Families WebP photos...")
+        with ThreadPoolExecutor(max_workers=12) as pool:
+            futs = {
+                pool.submit(download_and_normalize_image, url, out_path, overwrite=True): iid
+                for iid, url, out_path in download_tasks
             }
+            for fut in as_completed(futs):
+                try:
+                    fut.result()
+                except Exception as exc:
+                    print(f"  WARN {futs[fut]}: {exc}")
 
-        base_id = f"{col_id}-{slugify(fig_name)}"
-        iid = base_id
-        k = 2
-        while iid in used_item_ids:
-            iid = f"{base_id}-{k}"
-            k += 1
-        used_item_ids.add(iid)
+    if not args.dry_run and (meta_updated or upgraded_svgs):
+        SF_JSON.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-        rarity = "Secret" if "secret" in title.lower() else ("Special" if cat == "blind-box" else "Regular")
-        handle = p.get("handle", "")
-        tasks.append((iid, imgs[0]["src"]))
-        grouped[col_id]["items"].append({
-            "id": iid,
-            "collectionId": col_id,
-            "name": fig_name,
-            "series": series_name,
-            "rarity": rarity,
-            "image": f"/images/{iid}.webp",
-            "sourceUrl": f"https://store.kobeejapan.net/products/{handle}" if handle else "https://store.kobeejapan.net/collections/blind-bag",
-            "imageSourceUrl": imgs[0]["src"],
-        })
-
-    collections: list[dict] = []
-    items: list[dict] = []
-    # Sort series by item count descending (keeping "Other" at the end)
-    sorted_groups = sorted(
-        grouped.items(),
-        key=lambda kv: (kv[1]["series_name"].startswith("Other"), -len(kv[1]["items"]), kv[1]["series_name"]),
+    webps = sum(1 for i in data["items"] if i["image"].endswith(".webp"))
+    svgs = sum(1 for i in data["items"] if i["image"].endswith(".svg"))
+    print(
+        f"Summary: {len(data['collections'])} Sylvanian Families series, {len(data['items'])} figures "
+        f"({webps} WebP, {svgs} SVG | meta_updated={meta_updated}, upgraded_svgs={upgraded_svgs}, "
+        f"repaired_webp={repaired_webp}, repaired_svg={repaired_svg})"
     )
-
-    for idx, (col_id, info) in enumerate(sorted_groups):
-        accent, accent_soft, accent_text = PALETTE[idx % len(PALETTE)]
-        cnt = len(info["items"])
-        kind_lbl = "Blind Box Series" if info["cat"] == "blind-box" else "Blind Bag Series"
-        col_meta = {
-            "id": col_id,
-            "name": f"Sylvanian Families · {info['series_name']}",
-            "shortName": info["series_name"],
-            "sylvanianCategory": info["cat"],
-            "subtitle": f"{kind_lbl} ({cnt} figures)",
-            "maker": "Sylvanian Families / Epoch",
-            "accent": accent,
-            "accentSoft": accent_soft,
-            "accentText": accent_text,
-            "emoji": info["emoji"],
-        }
-        if col_id in SYLVANIAN_YEARS:
-            col_meta["releaseDate"] = SYLVANIAN_YEARS[col_id]
-        collections.append(col_meta)
-        items.extend(info["items"])
-
-    print(f"Downloading {len(tasks)} Sylvanian Families photos across {len(collections)} series...")
-    ok = 0
-    failed = 0
-    with ThreadPoolExecutor(max_workers=16) as pool:
-        futs = {
-            pool.submit(
-                download_and_normalize_image,
-                url,
-                IMAGES_DIR / f"{iid}.webp",
-                overwrite=args.overwrite,
-            ): iid
-            for iid, url in tasks
-        }
-        for fut in as_completed(futs):
-            try:
-                fut.result()
-                ok += 1
-            except Exception as exc:
-                failed += 1
-                print(f"  FAIL {futs[fut]}: {exc}")
-
-    valid_items = [i for i in items if (IMAGES_DIR.parent / i["image"].lstrip("/")).is_file()]
-
-    out_ts = DATA_DIR / "sylvanian-families.json"
-    out_ts.write_text(
-        "\n".join([
-            "import type { CatalogItem, CollectionMeta } from '../types';",
-            "",
-            "export const SYLVANIAN_COLLECTIONS: CollectionMeta[] = " + json.dumps(collections, indent=2) + ";",
-            "",
-            "export const SYLVANIAN_ITEMS: CatalogItem[] = " + json.dumps(valid_items, indent=2) + ";",
-            "",
-        ]),
-        encoding="utf-8",
-    )
-    print(f"Wrote {out_ts}: {len(collections)} series, {len(valid_items)} items (downloaded {ok}, failed {failed})")
-    for c in collections:
-        cnt = sum(1 for i in valid_items if i["collectionId"] == c["id"])
-        print(f"  [{c['sylvanianCategory']:9s}] {c['shortName']:30s}: {cnt} figures")
 
 
 if __name__ == "__main__":

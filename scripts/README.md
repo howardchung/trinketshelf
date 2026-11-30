@@ -32,7 +32,7 @@ Python utilities used to fetch official product catalogs, download and normalize
   ```bash
   python3 scripts/fetch_zsiga.py
   ```
-- `fetch_sylvanian_families.py` — Fetches Sylvanian Families Blind Bag series and Blind Box series (Doki Doki Collection, FamilyMart, Lottery) with individual studio photos.
+- `fetch_sylvanian_families.py` — Unified, reproducible Sylvanian Families sync script maintaining the 43-set catalog (`public/data/sylvanian-families.json`), release dates (`SYLVANIAN_YEARS`), SVG fallback portraits, and optional Kobee Japan `.svg → .webp` photo upgrades (`--upgrade-svgs`).
   ```bash
   python3 scripts/fetch_sylvanian_families.py
   ```
