@@ -1,4 +1,4 @@
-import { type ChangeEvent, useMemo, useRef, useState } from 'react';
+import { type ChangeEvent, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   Download,
@@ -117,8 +117,19 @@ export default function App() {
   const [showAddModal, setShowAddModal] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const scrollPositionsRef = useRef<Record<string, number>>({});
+  const pendingScrollYRef = useRef<number | null>(null);
 
   const [visibleLimit, setVisibleLimit] = useState(120);
+  const viewKey = `${activeShelf}::${activeSubSeries}`;
+
+  useLayoutEffect(() => {
+    if (pendingScrollYRef.current !== null) {
+      const targetY = pendingScrollYRef.current;
+      pendingScrollYRef.current = null;
+      window.scrollTo({ top: targetY, behavior: 'instant' });
+    }
+  }, [viewKey]);
 
   const pokemonOwnedTotal = useMemo(() => {
     let count = 0;
@@ -398,9 +409,22 @@ export default function App() {
   };
 
   const selectTopShelf = (shelf: ActiveShelf) => {
+    scrollPositionsRef.current[viewKey] = window.scrollY;
+    const nextKey = `${shelf}::all`;
+    pendingScrollYRef.current = scrollPositionsRef.current[nextKey] ?? 0;
     setActiveShelf(shelf);
     setActiveSubSeries('all');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const selectSubSeries = (next: ActiveSubSeries, options?: { clearSearch?: boolean }) => {
+    scrollPositionsRef.current[viewKey] = window.scrollY;
+    const nextKey = `${activeShelf}::${next}`;
+    pendingScrollYRef.current = scrollPositionsRef.current[nextKey] ?? 0;
+    setActiveSubSeries(next);
+    if (options?.clearSearch) {
+      setSearchQuery('');
+    }
+    setVisibleLimit(120);
   };
 
   const defaultAddCollectionId: CollectionId =
@@ -639,7 +663,7 @@ export default function App() {
                   <button
                     type="button"
                     className="back-link"
-                    onClick={() => setActiveSubSeries('all')}
+                    onClick={() => selectSubSeries('all')}
                   >
                     <ArrowLeft size={14} />
                     <span>All {activeTopShelf.name} Series</span>
@@ -813,7 +837,7 @@ export default function App() {
               <button
                 type="button"
                 className={`subtab-pill ${activeSubSeries === 'all' ? 'active' : ''}`}
-                onClick={() => setActiveSubSeries('all')}
+                onClick={() => selectSubSeries('all')}
               >
                 <LayoutGrid size={13} />
                 <span>
@@ -826,7 +850,7 @@ export default function App() {
                       key={s.id}
                       type="button"
                       className={`subtab-pill ${activeSubSeries === s.id ? 'active' : ''}`}
-                      onClick={() => setActiveSubSeries(s.id)}
+                      onClick={() => selectSubSeries(s.id)}
                     >
                       <span>{s.emoji}</span>
                       <span>{s.shortName}</span>
@@ -844,7 +868,7 @@ export default function App() {
                         key={series.id}
                         type="button"
                         className={`subtab-pill ${activeSubSeries === series.id ? 'active' : ''}`}
-                        onClick={() => setActiveSubSeries(series.id)}
+                        onClick={() => selectSubSeries(series.id)}
                       >
                         <span>{series.emoji}</span>
                         <span>{series.name}</span>
@@ -945,11 +969,7 @@ export default function App() {
             <PokemonSetsOverview
               sets={filteredPokemonSets}
               tracking={trackingMap}
-              onSelectSet={(colId) => {
-                setActiveSubSeries(colId);
-                setSearchQuery('');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
+              onSelectSet={(colId) => selectSubSeries(colId, { clearSearch: true })}
             />
           )
         ) : showSubOverview ? (
@@ -957,10 +977,7 @@ export default function App() {
             groups={subSeriesGroups}
             allItems={allItems}
             getTracking={getTracking}
-            onSelect={(id) => {
-              setActiveSubSeries(id);
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
+            onSelect={(id) => selectSubSeries(id)}
           />
         ) : filteredItems.length === 0 ? (
           <div className="empty-state">
