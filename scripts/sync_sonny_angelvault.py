@@ -19,6 +19,7 @@ import io
 import json
 import re
 import ssl
+import subprocess
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -33,6 +34,7 @@ PUBLIC_IMG_DIR = PROJECT_ROOT / "public" / "images"
 AV_ORIGIN = "https://angelvaulttracker.com"
 AV_SONNIES_URL = f"{AV_ORIGIN}/app/data/sonnies.js"
 AV_IMGMAP_URL = f"{AV_ORIGIN}/app/data/sonny_image_map.js"
+AV_MANUAL_URL = f"{AV_ORIGIN}/app/data/manual_overrides.js"
 TOYSEZ_FALLBACK = "https://toysez.com/collections/sonny-angel"
 
 CTX = ssl.create_default_context()
@@ -154,6 +156,18 @@ def fetch_js_json(url: str):
     return json.loads(txt.split("=", 1)[1].strip().rstrip(";"))
 
 
+def fetch_manual_overrides() -> dict[str, dict]:
+    """Evaluate angelvaulttracker.com/app/data/manual_overrides.js via Node to extract SONNY_MANUAL_OVERRIDES.items."""
+    js_code = fetch_bytes(AV_MANUAL_URL).decode("utf-8")
+    runner = (
+        "global.window = {};\n"
+        + js_code
+        + "\nprocess.stdout.write(JSON.stringify((window.SONNY_MANUAL_OVERRIDES && window.SONNY_MANUAL_OVERRIDES.items) || {}));"
+    )
+    out = subprocess.check_output(["node", "-e", runner], text=True)
+    return json.loads(out)
+
+
 def ink_ratio(im: Image.Image) -> float:
     rgba = im.convert("RGBA")
     w, h = rgba.size
@@ -175,26 +189,41 @@ def get_book_page(rel_page: str) -> tuple[Image.Image, str]:
     return _PAGE_CACHE[url], url
 
 
-def download_av_image(av_item: dict, imgmap: dict, out_path: Path) -> str | None:
-    """Download standalone PNG if valid (ink >= 4%), else crop cleanly from 20th Anniversary Book page."""
+def resolve_manual_art_url(av_id: str, manual_overrides: dict[str, dict]) -> str | None:
+    ov = manual_overrides.get(av_id) or {}
+    art_path = ov.get("artPath")
+    if not art_path:
+        return None
+    clean = art_path.lstrip("./")
+    return f"{AV_ORIGIN}/{urllib.parse.quote(clean, safe='/')}"
+
+
+def download_av_image(
+    av_item: dict,
+    imgmap: dict,
+    manual_overrides: dict[str, dict],
+    out_path: Path,
+) -> str | None:
+    """Download the exact image shown on angelvaulttracker.com:
+    1. SONNY_MANUAL_OVERRIDES.items[id].artPath (highest priority — website overrides)
+    2. SONNY_IMAGE_MAP[id].path
+    3. 20th Anniversary Book page crop
+    """
     av_id = av_item["id"]
-    # Manual override artwork for Beach Series - Hawaii Version (page-49h-*)
-    if av_id.startswith("page-49h-"):
-        subdir = (
-            "final-hawaii-halloween-user-sources"
-            if av_id in ("page-49h-13-aloha", "page-49h-14-robby-angel")
-            else "hawaii-regulars-user-source"
-        )
-        url = f"{AV_ORIGIN}/app/assets/manual/{subdir}/{av_id}.png"
+
+    # 1. Website manual override artwork (exact match to what angelvaulttracker.com displays)
+    manual_url = resolve_manual_art_url(av_id, manual_overrides)
+    if manual_url:
         try:
-            im = Image.open(io.BytesIO(fetch_bytes(url))).convert("RGBA")
+            im = Image.open(io.BytesIO(fetch_bytes(manual_url))).convert("RGBA")
             if ink_ratio(im) >= 4.0:
                 im.thumbnail((480, 480), Image.Resampling.LANCZOS)
                 im.save(out_path, "WEBP", quality=86)
-                return url
+                return manual_url
         except Exception:
             pass
 
+    # 2. Standalone PNG library
     if av_id in imgmap and imgmap[av_id].get("path"):
         rel = imgmap[av_id]["path"].lstrip("./")
         url = f"{AV_ORIGIN}/{urllib.parse.quote(rel, safe='/')}"
@@ -207,6 +236,7 @@ def download_av_image(av_item: dict, imgmap: dict, out_path: Path) -> str | None
         except Exception:
             pass
 
+    # 3. Book page crop fallback
     img_meta = av_item.get("image") or {}
     if isinstance(img_meta, dict) and img_meta.get("page"):
         try:
@@ -214,7 +244,6 @@ def download_av_image(av_item: dict, imgmap: dict, out_path: Path) -> str | None
             pw, ph = pg.size
             x = int(img_meta.get("x", 0))
             y = int(img_meta.get("y", 0))
-            # Book grid cells are ~155x230px around (x, y)
             left = max(0, x)
             top = max(0, y)
             right = min(pw, x + 155)
@@ -242,9 +271,11 @@ def infer_rarity(name: str, av_item: dict, is_dup_name: bool) -> str:
 
 
 def main() -> None:
-    print("Fetching Angel Vault Tracker catalog and image map...")
+    print("Fetching Angel Vault Tracker catalog, image map, and manual overrides...")
     av_items = fetch_js_json(AV_SONNIES_URL)
     imgmap = fetch_js_json(AV_IMGMAP_URL)
+    manual_overrides = fetch_manual_overrides()
+    print(f"  Loaded {len(av_items)} items, {len(imgmap)} image-map entries, {len(manual_overrides)} manual overrides")
     av_by_ser: dict[str, list[dict]] = defaultdict(list)
     for x in av_items:
         av_by_ser[x.get("series", "")].append(x)
@@ -254,26 +285,46 @@ def main() -> None:
     for fn in ("sonny-vintage.json", "sonny-limited.json", "sonny-archive.json"):
         files[fn] = json.loads((PUBLIC_DATA_DIR / fn).read_text(encoding="utf-8"))
 
+    # Helper to upgrade an already-existing Angel Vault item if manual_overrides has a better artPath
+    upgraded_overrides = 0
+
+    def maybe_upgrade_existing(existing_item: dict, av_it: dict) -> None:
+        nonlocal upgraded_overrides
+        manual_url = resolve_manual_art_url(av_it["id"], manual_overrides)
+        if not manual_url or existing_item.get("imageSourceUrl") == manual_url:
+            return
+        out_img = PUBLIC_IMG_DIR / f"{existing_item['id']}.webp"
+        try:
+            im = Image.open(io.BytesIO(fetch_bytes(manual_url))).convert("RGBA")
+            if ink_ratio(im) >= 4.0:
+                im.thumbnail((480, 480), Image.Resampling.LANCZOS)
+                im.save(out_img, "WEBP", quality=86)
+                existing_item["image"] = f"/images/{existing_item['id']}.webp"
+                existing_item["imageSourceUrl"] = manual_url
+                upgraded_overrides += 1
+        except Exception:
+            pass
+
     # --- Part A: Backfill 6 matched series ---
     backfilled = 0
     for fn, col_id, ser_label, av_ser, targets in BACKFILL_SPECS:
         data = files[fn]
-        existing_ids = {it["id"] for it in data["items"]}
+        existing_by_id = {it["id"]: it for it in data["items"]}
         av_list = av_by_ser.get(av_ser, [])
         for av_name_match, disp_name, rarity in targets:
             new_id = f"{col_id}-{slugify(disp_name)}"
-            if new_id in existing_ids:
-                continue
-            # Prefer last matching entry in av_list (secrets appear after regulars)
             matches = [x for x in av_list if x.get("name", "").lower() == av_name_match.lower()]
             if not matches:
                 continue
             av_it = matches[-1]
+            if new_id in existing_by_id:
+                maybe_upgrade_existing(existing_by_id[new_id], av_it)
+                continue
             out_img = PUBLIC_IMG_DIR / f"{new_id}.webp"
-            src_img_url = download_av_image(av_it, imgmap, out_img)
+            src_img_url = download_av_image(av_it, imgmap, manual_overrides, out_img)
             if not src_img_url:
                 continue
-            data["items"].append({
+            new_obj = {
                 "id": new_id,
                 "collectionId": col_id,
                 "name": disp_name,
@@ -283,8 +334,9 @@ def main() -> None:
                 "sourceUrl": f"{AV_ORIGIN}/",
                 "imageSourceUrl": src_img_url,
                 "priceSourceUrl": TOYSEZ_FALLBACK,
-            })
-            existing_ids.add(new_id)
+            }
+            data["items"].append(new_obj)
+            existing_by_id[new_id] = new_obj
             backfilled += 1
             print(f"  [BACKFILL] {col_id}: +{disp_name}")
 
@@ -294,7 +346,7 @@ def main() -> None:
     for av_ser, fn, col_id, col_name, rel_date, accent, accent_soft, accent_text, emoji in NEW_SERIES_SPECS:
         data = files[fn]
         existing_col_ids = {c["id"] for c in data["collections"]}
-        existing_item_ids = {it["id"] for it in data["items"]}
+        existing_by_id = {it["id"]: it for it in data["items"]}
         av_list = av_by_ser.get(av_ser, [])
         if not av_list:
             print(f"  [SKIP] No items found in Angel Vault for {av_ser}")
@@ -324,15 +376,16 @@ def main() -> None:
             is_dup = seen_names[raw_name.lower()] > 1
             disp_name = f"{raw_name} (Secret)" if is_dup else raw_name
             iid = f"{col_id}-{slugify(disp_name)}"
-            if iid in existing_item_ids:
+            if iid in existing_by_id:
+                maybe_upgrade_existing(existing_by_id[iid], av_it)
                 continue
             out_img = PUBLIC_IMG_DIR / f"{iid}.webp"
-            src_img_url = download_av_image(av_it, imgmap, out_img)
+            src_img_url = download_av_image(av_it, imgmap, manual_overrides, out_img)
             if not src_img_url:
                 print(f"  [WARN] No image for {iid}")
                 continue
             rarity = infer_rarity(disp_name, av_it, is_dup)
-            data["items"].append({
+            new_obj = {
                 "id": iid,
                 "collectionId": col_id,
                 "name": disp_name,
@@ -342,8 +395,9 @@ def main() -> None:
                 "sourceUrl": f"{AV_ORIGIN}/",
                 "imageSourceUrl": src_img_url,
                 "priceSourceUrl": TOYSEZ_FALLBACK,
-            })
-            existing_item_ids.add(iid)
+            }
+            data["items"].append(new_obj)
+            existing_by_id[iid] = new_obj
             added_items += 1
         print(f"  [SERIES  ] {col_name}: synced ({len(av_list)} in AV)")
 
@@ -373,7 +427,7 @@ def main() -> None:
 
     arch = files["sonny-archive.json"]
     arch_col_ids = {c["id"] for c in arch["specialCollections"]}
-    arch_item_ids = {it["id"] for it in arch["specialItems"]}
+    arch_by_id = {it["id"]: it for it in arch["specialItems"]}
     spec_av_names = {s[0] for s in NEW_SERIES_SPECS}
 
     extra_cols = 0
@@ -406,10 +460,11 @@ def main() -> None:
             n_seen = seen_names[raw_name.lower()]
             disp_name = raw_name if n_seen == 1 else f"{raw_name} ({n_seen})"
             iid = f"{col_id}-{slugify(disp_name)}"
-            if iid in arch_item_ids:
+            if iid in arch_by_id:
+                maybe_upgrade_existing(arch_by_id[iid], av_it)
                 continue
             out_img = PUBLIC_IMG_DIR / f"{iid}.webp"
-            src_img_url = download_av_image(av_it, imgmap, out_img)
+            src_img_url = download_av_image(av_it, imgmap, manual_overrides, out_img)
             if not src_img_url:
                 continue
             rarity = infer_rarity(disp_name, av_it, n_seen > 1)
@@ -448,16 +503,17 @@ def main() -> None:
 
         for new_it in ser_items_to_add:
             arch["specialItems"].append(new_it)
-            arch_item_ids.add(new_it["id"])
+            arch_by_id[new_it["id"]] = new_it
             extra_items += 1
-        print(f"  [ARCHIVE ] {av_ser}: +{len(ser_items_to_add)} items")
+        if ser_items_to_add:
+            print(f"  [ARCHIVE ] {av_ser}: +{len(ser_items_to_add)} items")
 
     for fn, data in files.items():
         (PUBLIC_DATA_DIR / fn).write_text(
             json.dumps(data, indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
-    print(f"\nDone: backfilled {backfilled}, added {added_cols} curated series ({added_items} figs) + {extra_cols} archive series ({extra_items} figs).")
+    print(f"\nDone: backfilled {backfilled}, added {added_cols} curated ({added_items} figs) + {extra_cols} archive ({extra_items} figs); upgraded {upgraded_overrides} images to website manual overrides.")
 
 
 if __name__ == "__main__":
