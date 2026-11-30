@@ -3347,28 +3347,6 @@
       "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-odell-octopus-gift-set"
     },
     {
-      "id": "jc-amuseables-amuseables-arlette-heart-macaron-red",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables Arlette Heart Macaron Red",
-      "series": "Amuseables",
-      "rarity": "Regular",
-      "image": "/images/jc-amuseables-amuseables-arlette-heart-macaron-red.webp",
-      "sourceUrl": "https://www.kidly.co.uk/products/jellycat-amuseables-arlette-heart-macaron-red",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/A4MACHR-Amuseables-Arlette-Heart-Macaron-Pink-Detail-Shot-1_5a5d9cd8-d26f-4252-ad82-b07c283bbde6.jpg?v=1765379481",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-amuseables-arlette-heart-macaron-red"
-    },
-    {
-      "id": "jc-amuseables-amuseables-colette-heart-macaron-pink",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables Colette Heart Macaron Pink",
-      "series": "Amuseables",
-      "rarity": "Regular",
-      "image": "/images/jc-amuseables-amuseables-colette-heart-macaron-pink.webp",
-      "sourceUrl": "https://www.kidly.co.uk/products/jellycat-amuseables-colette-heart-macaron-pink",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/A4MACHP-Amuseables-Colette-Heart-Macaron-Pink-Detail-Shot-1_207ae341-c7db-4fe3-ae44-e137724bc76f.jpg?v=1765379500",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-amuseables-colette-heart-macaron-pink"
-    },
-    {
       "id": "jc-amuseables-amuseables-star-cookie",
       "collectionId": "jc-amuseables",
       "name": "Amuseables Star Cookie",
@@ -3455,17 +3433,6 @@
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-maddy-snowman",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/Maddy_Snowman_1.jpg?v=1660574515",
       "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-maddy-snowman"
-    },
-    {
-      "id": "jc-amuseables-amuseables-may-macaron-lavender",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables May Macaron Lavender",
-      "series": "Amuseables",
-      "rarity": "Regular",
-      "image": "/images/jc-amuseables-amuseables-may-macaron-lavender.webp",
-      "sourceUrl": "https://www.kidly.co.uk/products/jellycat-amuseables-may-macaron-lavender",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/1920x1080px_0015_A6MACL-Amuseables-May-Macaron-Yellow-Detail-Shot-1_f542635c-b47d-4d10-900d-9607d5ae220e.jpg?v=1771498309",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-amuseables-may-macaron-lavender"
     },
     {
       "id": "jc-amuseables-amuseables-rose-bouquet",
