@@ -76,6 +76,7 @@ NEW_SERIES_SPECS: list[tuple[str, str, str, str, str, str, str, str, str]] = [
     # --- Missed Archive Variant Series -> sonny-archive.json (specialCollections/specialItems) ---
     ("Bobbing Head Limited Color Ver.", "sonny-archive.json", "sonny-spc-av-bobbing-head-limited-color-ver", "Sonny Angel · Bobbing Head Limited Color Ver.", "2008", "#C97B63", "#FAF0EC", "#874532", "✨"),
     ("Bobbing Head Vivid Color Ver.", "sonny-archive.json", "sonny-spc-av-bobbing-head-vivid-color-ver", "Sonny Angel · Bobbing Head Vivid Color Ver.", "2008", "#C97B63", "#FAF0EC", "#874532", "✨"),
+    ("Bobbing Head Series 2", "sonny-archive.json", "sonny-spc-av-bobbing-head-series-2", "Sonny Angel · Bobbing Head Series 2", "2008", "#C97B63", "#FAF0EC", "#874532", "✨"),
     ("Francfranc Christmas Series 2007", "sonny-archive.json", "sonny-spc-av-francfranc-christmas-series-2007", "Sonny Angel · Francfranc Christmas Series 2007", "2007-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
     ("Christmas Series 2008 Sample", "sonny-archive.json", "sonny-spc-av-christmas-series-2008-sample", "Sonny Angel · Christmas Series 2008 Sample", "2008-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
     ("NYLON 15th Anniversary Series", "sonny-archive.json", "sonny-spc-av-nylon-15th-anniversary-series", "Sonny Angel · NYLON 15th Anniversary Series", "2019", "#C97B63", "#FAF0EC", "#874532", "✨"),
@@ -133,7 +134,6 @@ BACKFILL_SPECS: list[tuple[str, str, str, str, list[tuple[str, str, str]]]] = [
         "Easter Series (2016)",
         "Easter Series 2016",
         [
-            ("Egg Hat", "Egg Hat (Secret)", "Secret"),
             ("Easter Egg", "Easter Egg (Secret)", "Secret"),
         ],
     ),

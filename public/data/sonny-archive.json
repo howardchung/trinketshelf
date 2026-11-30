@@ -2974,6 +2974,17 @@
       "accentText": "#A83247",
       "emoji": "🐾",
       "releaseDate": "2006"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-series-2",
+      "name": "Sonny Angel · Bobbing Head Series 2",
+      "subtitle": "Sonny Angel · Bobbing Head Series 2",
+      "maker": "Dreams Inc.",
+      "accent": "#C97B63",
+      "accentSoft": "#FAF0EC",
+      "accentText": "#874532",
+      "emoji": "✨",
+      "releaseDate": "2008"
     }
   ],
   "specialItems": [
@@ -6760,6 +6771,39 @@
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-13-chipmunk.png",
       "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-series-2-cow",
+      "collectionId": "sonny-spc-av-bobbing-head-series-2",
+      "name": "Cow",
+      "series": "Bobbing Head Series 2",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-series-2-cow.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-07-cow.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-bobbing-head-cloud-style-cloud-cow"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-series-2-pig",
+      "collectionId": "sonny-spc-av-bobbing-head-series-2",
+      "name": "Pig",
+      "series": "Bobbing Head Series 2",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-series-2-pig.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-08-pig.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-pig"
+    },
+    {
+      "id": "sonny-spc-av-bobbing-head-series-2-mouse",
+      "collectionId": "sonny-spc-av-bobbing-head-series-2",
+      "name": "Mouse",
+      "series": "Bobbing Head Series 2",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-bobbing-head-series-2-mouse.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-90-09-mouse.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-2-refine-series-mouse"
     }
   ]
 }
