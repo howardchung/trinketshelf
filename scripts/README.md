@@ -10,20 +10,11 @@ Python utilities used to fetch official product catalogs, download and normalize
 ## Scripts
 
 - `common.py` — Shared HTTP fetching, FooGallery HTML parsing (`sonnyangel.com`), and Pillow image normalization helpers.
-- `fetch_sonny_official.py` — Scrapes official Sonny Angel sections (Regular, Gift, Hippers, Limited, Unrefined `~2018`/`~2019`, Artist Collection, and Others/Special) from `sonnyangel.com`.
+- `fetch_sonny_angel.py` — Unified, reproducible Sonny Angel fetcher combining `sonnyangel.com` official sections and `angelvaulttracker.com` (`sonnies.js`, `sonny_image_map.js`, `manual_overrides.js`) to maintain all 5 Sonny Angel JSON catalogs (`sonny-regular`, `sonny-hippers`, `sonny-limited`, `sonny-vintage`, `sonny-archive`).
   ```bash
-  python3 scripts/fetch_sonny_official.py                  # Dry-run summary
-  python3 scripts/fetch_sonny_official.py --download       # Download missing WebP images
-  ```
-- `fetch_sonny_secrets_and_lucky.py` — Matches Sonny Angel Secrets, Robby Angels, Lucky Figures, and Vintage Seasonal figures against public collector Shopify feeds (`toysez.com`, `arttoyfamilia.com`, `blinkbox.com.au`) to replace any `.svg` placeholders with real photos.
-  ```bash
-  python3 scripts/fetch_sonny_secrets_and_lucky.py         # Preview matches
-  python3 scripts/fetch_sonny_secrets_and_lucky.py --apply # Download & update public/data/*.json
-  ```
-- `apply_sonny_overrides.py` — Reproducible Sonny Angel Secret & Robby overrides (refined Regular Robbys with bases, base-less Unrefined Robbys & color-accurate SVGs, non-existent Unrefined Sweets Robby removal, Santa's Little Helper Secret/Robby, Dinosaur 2024 Secret/Robby).
-  ```bash
-  python3 scripts/apply_sonny_overrides.py          # Apply overrides using cached images
-  python3 scripts/apply_sonny_overrides.py --force  # Re-download all pinned photos
+  python3 scripts/fetch_sonny_angel.py                  # Full reproducible sync
+  python3 scripts/fetch_sonny_angel.py --skip-official  # Skip sonnyangel.com check
+  python3 scripts/fetch_sonny_angel.py --dry-run        # Preview without writing
   ```
 - `fetch_tinytiny.py` — Fetches all POP MART TinyTiny series (*Prologue*, *Act I: Sugar Therapy Room*, *Mixed Series*, and *Standalone Figures*) with studio photos and regenerates `src/data/tinytiny.ts`.
   ```bash

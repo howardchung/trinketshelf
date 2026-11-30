@@ -55,7 +55,7 @@ jobs:
           (github.event_name == 'workflow_dispatch' && inputs.refresh_data != false)
         run: |
           python3 scripts/discover_new_sets.py
-          python3 scripts/sync_sonny_angelvault.py
+          python3 scripts/fetch_sonny_angel.py --skip-official
           python3 scripts/apply_catalog_overrides.py
           python3 scripts/fetch_pokemon_tcg.py
           python3 scripts/fetch_pokemon_csv4c.py
