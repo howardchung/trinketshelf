@@ -1,0 +1,341 @@
+#!/usr/bin/env python3
+"""Sync missing vintage/limited Sonny Angel series and secret variants from Angel Vault Tracker.
+
+Data source:
+  - https://angelvaulttracker.com/app/data/sonnies.js
+  - https://angelvaulttracker.com/app/data/sonny_image_map.js
+  - Official transparent PNGs (/sonny_png_library/...) and 20th Anniversary Book pages
+    (/app/assets/pages/page-XXX.png) when an item has no standalone PNG or a broken PNG.
+
+Idempotent and additive:
+  - Never removes or re-IDs existing TrinketShelf items (preserves user collection state).
+  - Backfills missing secret/lucky variants in 6 matched series.
+  - Adds 27 classic vintage & limited blind-box series to sonny-vintage.json and sonny-limited.json.
+"""
+
+from __future__ import annotations
+
+import io
+import json
+import re
+import ssl
+import urllib.parse
+import urllib.request
+from collections import defaultdict
+from pathlib import Path
+
+from PIL import Image
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PUBLIC_DATA_DIR = PROJECT_ROOT / "public" / "data"
+PUBLIC_IMG_DIR = PROJECT_ROOT / "public" / "images"
+
+AV_ORIGIN = "https://angelvaulttracker.com"
+AV_SONNIES_URL = f"{AV_ORIGIN}/app/data/sonnies.js"
+AV_IMGMAP_URL = f"{AV_ORIGIN}/app/data/sonny_image_map.js"
+TOYSEZ_FALLBACK = "https://toysez.com/collections/sonny-angel"
+
+CTX = ssl.create_default_context()
+HEADERS = {"User-Agent": "Mozilla/5.0"}
+
+# (av_series_name, target_json_filename, collection_id, display_name, release_date, accent, accent_soft, accent_text, emoji)
+NEW_SERIES_SPECS: list[tuple[str, str, str, str, str, str, str, str, str]] = [
+    # --- Early Holiday Vintage -> sonny-vintage.json ---
+    ("Christmas Series 2006", "sonny-vintage.json", "sonny-vin-christmas-series-2006", "Sonny Angel · Christmas Series (2006)", "2006-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
+    ("Christmas Series 2007", "sonny-vintage.json", "sonny-vin-christmas-series-2007", "Sonny Angel · Christmas Series (2007)", "2007-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
+    ("Christmas Series 2008", "sonny-vintage.json", "sonny-vin-christmas-series-2008", "Sonny Angel · Christmas Series (2008)", "2008-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
+    ("Christmas Series 2009", "sonny-vintage.json", "sonny-vin-christmas-series-2009", "Sonny Angel · Christmas Series (2009)", "2009-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
+    ("Christmas Series 2010", "sonny-vintage.json", "sonny-vin-christmas-series-2010", "Sonny Angel · Christmas Series (2010)", "2010-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
+    ("Christmas Ornament Laduree Patisseries Collection", "sonny-vintage.json", "sonny-vin-christmas-ornament-laduree-2015", "Sonny Angel · Christmas Ornament Ladurée (2015)", "2015-10", "#D16B8A", "#FDEEF3", "#8E3150", "🎀"),
+    ("Halloween Series 2007", "sonny-vintage.json", "sonny-vin-halloween-series-2007", "Sonny Angel · Halloween Series (2007)", "2007-09", "#D97724", "#FEF2E6", "#8F470E", "🎃"),
+    ("Easter Series 2012", "sonny-vintage.json", "sonny-vin-easter-series-2012", "Sonny Angel · Easter Series (2012)", "2012-03", "#7FA858", "#F1F7EB", "#4B6B2E", "🐣"),
+    ("Easter Series 2014", "sonny-vintage.json", "sonny-vin-easter-series-2014", "Sonny Angel · Easter Series (2014)", "2014-03", "#7FA858", "#F1F7EB", "#4B6B2E", "🐣"),
+    ("Valentine's Day Series 2009", "sonny-vintage.json", "sonny-vin-valentines-day-2009", "Sonny Angel · Valentine's Day Series (2009)", "2009-01", "#E05A7A", "#FDECEF", "#962945", "💝"),
+    ("Valentine's Day Series 2013/ Chocolate Series", "sonny-vintage.json", "sonny-vin-valentines-day-2013", "Sonny Angel · Valentine's Day / Chocolate (2013)", "2013-01", "#8C5239", "#F6ECE8", "#5A301F", "🍫"),
+    ("Valentine's Day Series 2015", "sonny-vintage.json", "sonny-vin-valentines-day-2015", "Sonny Angel · Valentine's Day Series (2015)", "2015-01", "#E05A7A", "#FDECEF", "#962945", "💝"),
+    # --- Anniversary & Major Limited Sets -> sonny-limited.json ---
+    ("11th Anniversary Series", "sonny-limited.json", "sonny-lim-11th-anniversary", "Sonny Angel · 11th Anniversary Series", "2015-05", "#E86A7D", "#FDECEF", "#A83247", "🎂"),
+    ("12th Anniversary Series", "sonny-limited.json", "sonny-lim-12th-anniversary", "Sonny Angel · 12th Anniversary Series", "2016-05", "#E86A7D", "#FDECEF", "#A83247", "🎂"),
+    ("15th Anniversary Robby Angel", "sonny-limited.json", "sonny-lim-15th-anniversary-robby", "Sonny Angel · 15th Anniversary Robby Angel", "2019-05", "#E86A7D", "#FDECEF", "#A83247", "🎉"),
+    ("Crown Series", "sonny-limited.json", "sonny-lim-crown-series", "Sonny Angel · Crown Series", "2012-05", "#D49B38", "#FDF6E7", "#8A6015", "👑"),
+    ("T-Shirt Series", "sonny-limited.json", "sonny-lim-t-shirt-series", "Sonny Angel · T-Shirt Series", "2014-05", "#5B8EC9", "#ECF3FA", "#2D598A", "👕"),
+    ("Chinoiserie Series", "sonny-limited.json", "sonny-lim-chinoiserie-series", "Sonny Angel · Chinoiserie Series", "2018-01", "#C64545", "#FDECEC", "#8F2222", "🏮"),
+    ("Summer Series Huntington Beach Version 2014", "sonny-limited.json", "sonny-lim-summer-huntington-beach-2014", "Sonny Angel · Summer Huntington Beach (2014)", "2014-07", "#3D9BB5", "#E8F6FA", "#1F6478", "🏄"),
+    ("Sonny Angel Cafe Series", "sonny-limited.json", "sonny-lim-sonny-angel-cafe", "Sonny Angel · Sonny Angel Cafe Series", "2014-04", "#9E6B47", "#F7EFEA", "#633F26", "☕"),
+    ("Strong Current Series", "sonny-limited.json", "sonny-lim-strong-current", "Sonny Angel · Strong Current Series", "2013-07", "#3D9BB5", "#E8F6FA", "#1F6478", "🌊"),
+    ("H Family Series", "sonny-limited.json", "sonny-lim-h-family", "Sonny Angel · H Family Series", "2017-01", "#E86A7D", "#FDECEF", "#A83247", "🏠"),
+    ("Chinese Festival", "sonny-limited.json", "sonny-lim-chinese-festival", "Sonny Angel · Chinese Festival", "2019-01", "#C64545", "#FDECEC", "#8F2222", "🧧"),
+    ("Lucky Meow Meow Series", "sonny-limited.json", "sonny-lim-lucky-meow-meow", "Sonny Angel · Lucky Meow Meow Series", "2019-08", "#E07A5F", "#FDEFE9", "#94422B", "🐱"),
+    ("Happy New Year Series 2021", "sonny-limited.json", "sonny-lim-happy-new-year-2021", "Sonny Angel · Happy New Year (2021)", "2020-12", "#C64545", "#FDECEC", "#8F2222", "🎍"),
+    ("Happy New Year Series 2023", "sonny-limited.json", "sonny-lim-happy-new-year-2023", "Sonny Angel · Happy New Year (2023)", "2022-12", "#C64545", "#FDECEC", "#8F2222", "🎍"),
+]
+
+# Backfill specific missing secret/lucky figures in 6 matched series
+# (target_json, collection_id, series_label, av_series, list of (av_name_match, display_name, rarity))
+BACKFILL_SPECS: list[tuple[str, str, str, str, list[tuple[str, str, str]]]] = [
+    (
+        "sonny-limited.json",
+        "sonny-lim-japanese-good-luck-2021",
+        "Japanese Good Luck(2021)",
+        "Japanese Good Luck(2021)",
+        [
+            ("Lucky Daruma Victory", "Lucky Daruma Victory", "Lucky"),
+            ("Lucky Daruma Great Blessing", "Lucky Daruma Great Blessing", "Lucky"),
+            ("Lucky Daruma Love", "Lucky Daruma Love", "Lucky"),
+            ("Lucky Daruma Good Luck", "Lucky Daruma Good Luck", "Lucky"),
+        ],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-gifts-of-love-2024",
+        "Gifts of Love(2024)",
+        "Gifts of Love Series",
+        [
+            ("Love Red Rabbit", "Love Red Rabbit", "Secret"),
+            ("Love Pink Rabbit", "Love Pink Rabbit", "Secret"),
+        ],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-christmas-ornament-2022",
+        "Christmas Ornament(2022)",
+        "Sonny Angel Christmas Ornament(2022)",
+        [
+            ("Blue Bear", "Blue Bear (Secret)", "Secret"),
+            ("Rabbit", "Rabbit (Secret)", "Secret"),
+        ],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-winter-wonderland-2023",
+        "Winter Wonderland(2023)",
+        "Winter Wonderland Series",
+        [
+            ("Snow Fairy Lop Ear Rabbit", "Snow Fairy Lop Ear Rabbit", "Secret"),
+            ("Snow Fairy Mouse", "Snow Fairy Mouse", "Secret"),
+        ],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-easter-series-2016",
+        "Easter Series (2016)",
+        "Easter Series 2016",
+        [
+            ("Egg Hat", "Egg Hat (Secret)", "Secret"),
+            ("Easter Egg", "Easter Egg (Secret)", "Secret"),
+        ],
+    ),
+    (
+        "sonny-limited.json",
+        "sonny-lim-advent-calendar-2025",
+        "Advent Calendar(2025)",
+        "Advent Calendar(2025)",
+        [
+            ("Red Bear", "Red Bear (Secret)", "Secret"),
+            ("Red Robby Angel", "Red Robby Angel", "Secret"),
+        ],
+    ),
+]
+
+
+def slugify(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def fetch_bytes(url: str) -> bytes:
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=15, context=CTX) as resp:
+        return resp.read()
+
+
+def fetch_js_json(url: str):
+    txt = fetch_bytes(url).decode("utf-8")
+    return json.loads(txt.split("=", 1)[1].strip().rstrip(";"))
+
+
+def ink_ratio(im: Image.Image) -> float:
+    rgba = im.convert("RGBA")
+    w, h = rgba.size
+    if w == 0 or h == 0:
+        return 0.0
+    px = rgba.getdata()
+    ink = sum(1 for r, g, b, a in px if a > 20 and not (r > 245 and g > 245 and b > 245))
+    return 100.0 * ink / (w * h)
+
+
+_PAGE_CACHE: dict[str, Image.Image] = {}
+
+
+def get_book_page(rel_page: str) -> tuple[Image.Image, str]:
+    clean = rel_page.lstrip("./")
+    url = f"{AV_ORIGIN}/app/{clean}"
+    if url not in _PAGE_CACHE:
+        _PAGE_CACHE[url] = Image.open(io.BytesIO(fetch_bytes(url))).convert("RGBA")
+    return _PAGE_CACHE[url], url
+
+
+def download_av_image(av_item: dict, imgmap: dict, out_path: Path) -> str | None:
+    """Download standalone PNG if valid (ink >= 4%), else crop cleanly from 20th Anniversary Book page."""
+    av_id = av_item["id"]
+    if av_id in imgmap and imgmap[av_id].get("path"):
+        rel = imgmap[av_id]["path"].lstrip("./")
+        url = f"{AV_ORIGIN}/{urllib.parse.quote(rel, safe='/')}"
+        try:
+            im = Image.open(io.BytesIO(fetch_bytes(url))).convert("RGBA")
+            if ink_ratio(im) >= 4.0:
+                im.thumbnail((480, 480), Image.Resampling.LANCZOS)
+                im.save(out_path, "WEBP", quality=86)
+                return url
+        except Exception:
+            pass
+
+    img_meta = av_item.get("image") or {}
+    if isinstance(img_meta, dict) and img_meta.get("page"):
+        try:
+            pg, pg_url = get_book_page(img_meta["page"])
+            pw, ph = pg.size
+            x = int(img_meta.get("x", 0))
+            y = int(img_meta.get("y", 0))
+            # Book grid cells are ~155x230px around (x, y)
+            left = max(0, x)
+            top = max(0, y)
+            right = min(pw, x + 155)
+            bottom = min(ph, y + 235)
+            crop = pg.crop((left, top, right, bottom))
+            cw, ch = crop.size
+            side = max(cw, ch) + 20
+            sq = Image.new("RGBA", (side, side), (255, 255, 255, 255))
+            sq.paste(crop, ((side - cw) // 2, (side - ch) // 2), crop)
+            sq.thumbnail((480, 480), Image.Resampling.LANCZOS)
+            sq.save(out_path, "WEBP", quality=86)
+            return pg_url
+        except Exception:
+            pass
+    return None
+
+
+def infer_rarity(name: str, av_item: dict, is_dup_name: bool) -> str:
+    nl = name.lower()
+    if "robby" in nl or "secret" in nl or av_item.get("isSecret") or is_dup_name:
+        return "Secret"
+    if "lucky" in nl and "lucky cat" not in nl and "lucky meow" not in nl:
+        return "Lucky"
+    return "Special"
+
+
+def main() -> None:
+    print("Fetching Angel Vault Tracker catalog and image map...")
+    av_items = fetch_js_json(AV_SONNIES_URL)
+    imgmap = fetch_js_json(AV_IMGMAP_URL)
+    av_by_ser: dict[str, list[dict]] = defaultdict(list)
+    for x in av_items:
+        av_by_ser[x.get("series", "")].append(x)
+
+    # Load target catalog files
+    files: dict[str, dict] = {}
+    for fn in ("sonny-vintage.json", "sonny-limited.json"):
+        files[fn] = json.loads((PUBLIC_DATA_DIR / fn).read_text(encoding="utf-8"))
+
+    # --- Part A: Backfill 6 matched series ---
+    backfilled = 0
+    for fn, col_id, ser_label, av_ser, targets in BACKFILL_SPECS:
+        data = files[fn]
+        existing_ids = {it["id"] for it in data["items"]}
+        av_list = av_by_ser.get(av_ser, [])
+        for av_name_match, disp_name, rarity in targets:
+            new_id = f"{col_id}-{slugify(disp_name)}"
+            if new_id in existing_ids:
+                continue
+            # Prefer last matching entry in av_list (secrets appear after regulars)
+            matches = [x for x in av_list if x.get("name", "").lower() == av_name_match.lower()]
+            if not matches:
+                continue
+            av_it = matches[-1]
+            out_img = PUBLIC_IMG_DIR / f"{new_id}.webp"
+            src_img_url = download_av_image(av_it, imgmap, out_img)
+            if not src_img_url:
+                continue
+            data["items"].append({
+                "id": new_id,
+                "collectionId": col_id,
+                "name": disp_name,
+                "series": ser_label,
+                "rarity": rarity,
+                "image": f"/images/{new_id}.webp",
+                "sourceUrl": f"{AV_ORIGIN}/",
+                "imageSourceUrl": src_img_url,
+                "priceSourceUrl": TOYSEZ_FALLBACK,
+            })
+            existing_ids.add(new_id)
+            backfilled += 1
+            print(f"  [BACKFILL] {col_id}: +{disp_name}")
+
+    # --- Part B: Add 27 missing vintage & limited series ---
+    added_cols = 0
+    added_items = 0
+    for av_ser, fn, col_id, col_name, rel_date, accent, accent_soft, accent_text, emoji in NEW_SERIES_SPECS:
+        data = files[fn]
+        existing_col_ids = {c["id"] for c in data["collections"]}
+        existing_item_ids = {it["id"] for it in data["items"]}
+        av_list = av_by_ser.get(av_ser, [])
+        if not av_list:
+            print(f"  [SKIP] No items found in Angel Vault for {av_ser}")
+            continue
+
+        if col_id not in existing_col_ids:
+            data["collections"].append({
+                "id": col_id,
+                "name": col_name,
+                "subtitle": f"Sonny Angel · {av_ser}",
+                "maker": "Dreams Inc.",
+                "accent": accent,
+                "accentSoft": accent_soft,
+                "accentText": accent_text,
+                "emoji": emoji,
+                "releaseDate": rel_date,
+            })
+            added_cols += 1
+
+        seen_names: dict[str, int] = defaultdict(int)
+        ser_short = col_name.replace("Sonny Angel · ", "")
+        for av_it in av_list:
+            raw_name = (av_it.get("name") or "").strip()
+            if not raw_name:
+                continue
+            seen_names[raw_name.lower()] += 1
+            is_dup = seen_names[raw_name.lower()] > 1
+            disp_name = f"{raw_name} (Secret)" if is_dup else raw_name
+            iid = f"{col_id}-{slugify(disp_name)}"
+            if iid in existing_item_ids:
+                continue
+            out_img = PUBLIC_IMG_DIR / f"{iid}.webp"
+            src_img_url = download_av_image(av_it, imgmap, out_img)
+            if not src_img_url:
+                print(f"  [WARN] No image for {iid}")
+                continue
+            rarity = infer_rarity(disp_name, av_it, is_dup)
+            data["items"].append({
+                "id": iid,
+                "collectionId": col_id,
+                "name": disp_name,
+                "series": ser_short,
+                "rarity": rarity,
+                "image": f"/images/{iid}.webp",
+                "sourceUrl": f"{AV_ORIGIN}/",
+                "imageSourceUrl": src_img_url,
+                "priceSourceUrl": TOYSEZ_FALLBACK,
+            })
+            existing_item_ids.add(iid)
+            added_items += 1
+        print(f"  [SERIES  ] {col_name}: synced ({len(av_list)} in AV)")
+
+    for fn, data in files.items():
+        (PUBLIC_DATA_DIR / fn).write_text(
+            json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+    print(f"\nDone: backfilled {backfilled} figures, added {added_cols} new series ({added_items} figures).")
+
+
+if __name__ == "__main__":
+    main()
