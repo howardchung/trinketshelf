@@ -43,7 +43,15 @@ from pathlib import Path
 
 from PIL import Image
 
-from common import PROJECT_ROOT, scrape_sonnyangel_tabs
+from common import (
+    IMAGES_DIR,
+    PROJECT_ROOT,
+    download_and_normalize_image,
+    fetch_shopify_products,
+    is_existing_series,
+    scrape_sonnyangel_tabs,
+    series_tokens,
+)
 
 PUBLIC_DATA_DIR = PROJECT_ROOT / "public" / "data"
 PUBLIC_IMG_DIR = PROJECT_ROOT / "public" / "images"
@@ -493,6 +501,95 @@ def infer_rarity(name: str, av_item: dict, is_dup_name: bool) -> str:
     return "Special"
 
 
+# Already-covered / alias series to skip during Toysez new-set discovery
+SKIP_TOYSEZ_SERIES = (
+    "h family",
+    "summer vacation",
+    "valentine",
+    "cherry blossom",
+    "cat christmas",
+    "strawberry love",
+    "shu uemura",
+    "makeup angel",
+)
+
+
+def discover_toysez_new_sets(data: dict, dry_run: bool = False) -> int:
+    """Discover newly released Limited Sonny Angel series on Toysez."""
+    existing_token_sets = [series_tokens(c.get("shortName") or c["name"]) for c in data["collections"]]
+    used_ids = {it["id"] for it in data["items"]}
+    prods = fetch_shopify_products("https://toysez.com/collections/sonny-angel/products.json?limit=250&page=1")
+    grouped: dict[str, list[dict]] = {}
+    for p in prods:
+        t = p.get("title", "")
+        tl = t.lower()
+        if "complete set" in tl or "confirmed style" not in tl:
+            continue
+        m = re.match(r"^Sonny Angel\s+(.+?):\s+(.+?)(?:\s*\(.*\))?$", t, flags=re.I)
+        if not m:
+            continue
+        series_raw = re.sub(r"\s*Blind Box\s*", " ", m.group(1), flags=re.I).strip()
+        series_raw = re.sub(r"\s+", " ", series_raw)
+        if any(skip in series_raw.lower() for skip in SKIP_TOYSEZ_SERIES):
+            continue
+        fig_name = m.group(2).strip()
+        if not (p.get("images") or [{}])[0].get("src"):
+            continue
+        handle = p.get("handle", "")
+        grouped.setdefault(series_raw, []).append({
+            "name": fig_name,
+            "img": p["images"][0]["src"],
+            "source_url": f"https://toysez.com/products/{handle}" if handle else TOYSEZ_FALLBACK,
+            "created_at": p.get("created_at", ""),
+            "price": p["variants"][0].get("price") if p.get("variants") else None,
+            "secret": "secret" in tl or "robby" in fig_name.lower(),
+        })
+
+    added = 0
+    for series_name, figs in grouped.items():
+        if len(figs) < 5 or is_existing_series(series_name, existing_token_sets):
+            continue
+        existing_token_sets.append(series_tokens(series_name))
+        cid = f"sonny-lim-{slugify(series_name)}"
+        data["collections"].insert(0, {
+            "id": cid,
+            "name": f"Sonny Angel · {series_name}",
+            "shortName": series_name,
+            "parentShelf": "sonny-angel",
+            "sonnyCategory": "limited",
+            "subtitle": f"Limited Series ({len(figs)} figures)",
+            "releaseDate": (figs[0].get("created_at") or "")[:10] or None,
+            "maker": "Dreams Inc.",
+            "accent": "#E86A7D",
+            "accentSoft": "#FDECEF",
+            "accentText": "#A83247",
+            "emoji": "✨",
+        })
+        for f in figs:
+            iid = f"{cid}-{slugify(f['name'])}"
+            if iid in used_ids:
+                continue
+            used_ids.add(iid)
+            if not dry_run:
+                try:
+                    download_and_normalize_image(f["img"], IMAGES_DIR / f"{iid}.webp", overwrite=True)
+                except Exception as exc:
+                    print(f"  WARN Toysez {iid}: {exc}")
+            data["items"].append({
+                "id": iid,
+                "collectionId": cid,
+                "name": f["name"],
+                "series": series_name,
+                "rarity": "Secret" if f["secret"] else "Regular",
+                "image": f"/images/{iid}.webp",
+                "sourceUrl": f["source_url"],
+                "imageSourceUrl": f["img"],
+                **({"priceSourceUrl": f["source_url"]} if f["price"] else {}),
+            })
+            added += 1
+    return added
+
+
 def check_official_site() -> None:
     print("Stage 1: Checking official sonnyangel.com sections...")
     for sec, url in OFFICIAL_SOURCES.items():
@@ -720,6 +817,9 @@ def main() -> None:
             existing_by_id[new_it["id"]] = new_it
             extra_items += 1
 
+    # --- Part D: Discover newly released Limited series on Toysez ---
+    toysez_added = discover_toysez_new_sets(data, dry_run=args.dry_run)
+
     # --- Stage 3: Upgrade remaining non-official images to Angel Vault PNGs + enforce curated removals ---
     print("\nStage 3: Upgrading non-official images & enforcing catalog hygiene...")
     av_records = []
@@ -865,7 +965,7 @@ def main() -> None:
     print(
         f"\nSummary: {tot_cols} Sonny Angel series, {tot_items} figures "
         f"(backfilled={backfilled}, added_curated={added_cols}/{added_items}, "
-        f"added_archive={extra_cols}/{extra_items}, upgraded_overrides={upgraded_overrides}, "
+        f"added_archive={extra_cols}/{extra_items}, toysez_new={toysez_added}, upgraded_overrides={upgraded_overrides}, "
         f"switched_nonofficial={switched_nonofficial}, removed={removed_cnt}, repaired={repaired_imgs})"
     )
 
