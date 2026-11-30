@@ -2132,6 +2132,17 @@
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/halloween-2018-user-sources/witch-secret.png",
       "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-vin-easter-series-2018-egg-paint-easter-robby-angel-2018",
+      "collectionId": "sonny-vin-easter-series-2018-egg-paint",
+      "name": "Easter Robby Angel (2018)",
+      "series": "Easter Series (2018) · Egg Paint",
+      "rarity": "Secret",
+      "image": "/images/sonny-vin-easter-series-2018-egg-paint-easter-robby-angel-2018.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/easter-user-sources/2018-paint-robby-angel.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-easter-series-2018-secret-robby"
     }
   ]
 }

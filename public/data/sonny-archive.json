@@ -2963,6 +2963,17 @@
       "accentText": "#874532",
       "emoji": "✨",
       "releaseDate": "2019"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Sonny Angel · Decoppin Animal Series Ver. 1",
+      "subtitle": "Sonny Angel · Decoppin Animal Series Ver. 1",
+      "maker": "Dreams Inc.",
+      "accent": "#E86A7D",
+      "accentSoft": "#FDECEF",
+      "accentText": "#A83247",
+      "emoji": "🐾",
+      "releaseDate": "2006"
     }
   ],
   "specialItems": [
@@ -6606,6 +6617,149 @@
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/user-photo-candidates/nylon-15th-anniversary/nylon-monkey-candidate.png",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-12th-anniversary-series-8th-monkey"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-rabbit",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Rabbit",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-rabbit.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-01-rabbit.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-rabbit"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-frog",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Frog",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-frog.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-02-frog.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-frog"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-cockerel",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Cockerel",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-cockerel.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-03-cockerel.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-1-refine-series-cockerel"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-panda",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Panda",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-panda.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-04-panda.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-panda"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-koala",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Koala",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-koala.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-05-koala.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-koala"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-tiger",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Tiger",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-tiger.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-06-tiger.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-tiger"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-elephant",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Elephant",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-elephant.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-07-elephant.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-elephant"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-dalmatian",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Dalmatian",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-dalmatian.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-08-dalmation.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-dalmatian"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-monkey",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Monkey",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-monkey.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-09-monkey.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-1-refine-series-monkey"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-cheetah",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Cheetah",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-cheetah.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-10-cheetah.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-4-cheetah"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-crocodile",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Crocodile",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-crocodile.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-11-crocodile.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-ver-3refine-series-crocodile"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-lion",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Lion",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-lion.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-12-lion.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-animal-series-4-lion"
+    },
+    {
+      "id": "sonny-spc-av-decoppin-animal-series-ver-1-chipmunk",
+      "collectionId": "sonny-spc-av-decoppin-animal-series-ver-1",
+      "name": "Chipmunk",
+      "series": "Decoppin Animal Series Ver. 1",
+      "rarity": "Special",
+      "image": "/images/sonny-spc-av-decoppin-animal-series-ver-1-chipmunk.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/workshop-accessories-user-sources/page-92-13-chipmunk.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
     }
   ]
 }

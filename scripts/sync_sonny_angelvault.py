@@ -79,6 +79,7 @@ NEW_SERIES_SPECS: list[tuple[str, str, str, str, str, str, str, str, str]] = [
     ("Francfranc Christmas Series 2007", "sonny-archive.json", "sonny-spc-av-francfranc-christmas-series-2007", "Sonny Angel · Francfranc Christmas Series 2007", "2007-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
     ("Christmas Series 2008 Sample", "sonny-archive.json", "sonny-spc-av-christmas-series-2008-sample", "Sonny Angel · Christmas Series 2008 Sample", "2008-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
     ("NYLON 15th Anniversary Series", "sonny-archive.json", "sonny-spc-av-nylon-15th-anniversary-series", "Sonny Angel · NYLON 15th Anniversary Series", "2019", "#C97B63", "#FAF0EC", "#874532", "✨"),
+    ("Decoppin Animal Series Ver. 1", "sonny-archive.json", "sonny-spc-av-decoppin-animal-series-ver-1", "Sonny Angel · Decoppin Animal Series Ver. 1", "2006", "#E86A7D", "#FDECEF", "#A83247", "🐾"),
 ]
 
 # Backfill specific missing secret/lucky figures in 6 matched series
@@ -271,6 +272,13 @@ BACKFILL_SPECS: list[tuple[str, str, str, str, list[tuple[str, str, str]]]] = [
         "Ladurée Pâtisserie Collection",
         "Ladurée Pâtisserie Collection",
         [("Mini Marie-Antoinette", "Mini Marie-Antoinette", "Secret")],
+    ),
+    (
+        "sonny-vintage.json",
+        "sonny-vin-easter-series-2018-egg-paint",
+        "Easter Series (2018) · Egg Paint",
+        "Easter Series",
+        [("Robhy Hot Angel", "Easter Robby Angel (2018)", "Secret")],
     ),
 ]
 
