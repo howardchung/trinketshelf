@@ -19,8 +19,8 @@ export interface TopLevelShelfMeta {
   collectionIds: CollectionId[];
 }
 
-interface ShelfJson {
-  collections: CollectionMeta[];
+interface ShelfJson<C = CollectionMeta> {
+  collections: C[];
   items: CatalogItem[];
 }
 
@@ -70,8 +70,7 @@ export function loadAllCatalogData(): Promise<void> {
       sylvanian,
       zsiga,
       jellycat,
-      pokemonSets,
-      pokemonCards,
+      pokemonTcg,
       prices,
       estimatedPriceIds,
     ] = await Promise.all([
@@ -81,13 +80,12 @@ export function loadAllCatalogData(): Promise<void> {
       fetchJson<ShelfJson>('/data/sylvanian-families.json'),
       fetchJson<ShelfJson>('/data/zsiga.json'),
       fetchJson<ShelfJson>('/data/jellycat.json'),
-      fetchJson<PokemonSetMeta[]>('/data/pokemon-sets.json'),
-      fetchJson<CatalogItem[]>('/data/pokemon-cards.json'),
+      fetchJson<ShelfJson<PokemonSetMeta>>('/data/pokemon-tcg.json'),
       fetchJson<Record<string, number>>('/data/prices.json'),
       fetchJson<string[]>('/data/prices-estimated.json').catch(() => [] as string[]),
     ]);
 
-    setPokemonSets(pokemonSets);
+    setPokemonSets(pokemonTcg.collections);
     setItemPrices(prices);
     setEstimatedPriceIds(estimatedPriceIds);
 
@@ -207,7 +205,7 @@ export function loadAllCatalogData(): Promise<void> {
       ...sylvanian.items,
       ...zsiga.items,
       ...jellycat.items,
-      ...pokemonCards,
+      ...pokemonTcg.items,
     ]);
   })();
 

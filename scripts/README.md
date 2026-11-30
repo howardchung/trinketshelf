@@ -40,16 +40,16 @@ Python utilities used to fetch official product catalogs, download and normalize
   ```bash
   python3 scripts/build_calico_surprise_packs.py
   ```
-- `fetch_prices.py` — Unified pricing workflow: fetches live USD pricing from collector & retail Shopify feeds for all collectible shelves (`src/data/prices.ts`) **and** real TCGplayer Market Prices via `tcgcsv.com` for all English Pokémon TCG sets (`public/data/pokemon/*.json` + `src/data/pokemonSets.ts`).
+- `fetch_prices.py` — Unified pricing workflow: fetches live USD pricing from collector & retail Shopify feeds for all collectible shelves (`public/data/prices.json` + `prices-estimated.json`) **and** invokes `fetch_pokemon_tcg.refresh_prices()` for Pokémon TCG market prices (`public/data/pokemon-tcg.json`).
   ```bash
-  python3 scripts/fetch_prices.py                # All shelves + Pokémon TCGplayer prices
-  python3 scripts/fetch_prices.py --pokemon-only # Pokémon TCGplayer prices only
+  python3 scripts/fetch_prices.py                # All shelves + Pokémon TCG prices
+  python3 scripts/fetch_prices.py --pokemon-only # Pokémon TCG prices only
   python3 scripts/fetch_prices.py --skip-pokemon # Non-Pokémon shelves only
   ```
-- `fetch_pokemon_prices.py` — Standalone TCGplayer Market Price fetcher (invoked automatically by `fetch_prices.py`).
-- `fetch_pokemon_tcg.py` — Clones `PokemonTCG/pokemon-tcg-data` (English sets only), expands Grand Master card variants (1st Edition / Reverse Holo / Master Ball), writes `src/data/pokemonSets.ts`, and outputs lazy-loaded per-set JSONs into `public/data/pokemon/`.
+- `fetch_pokemon_tcg.py` — Unified Pokémon TCG catalog & price fetcher: clones `PokemonTCG/pokemon-tcg-data` (English sets + Grand Master variants), merges Simplified Chinese `Reward Round (CSV4C)` from PriceCharting, applies real TCGplayer Market Prices via `tcgcsv.com`, and writes `public/data/pokemon-tcg.json`.
   ```bash
-  python3 scripts/fetch_pokemon_tcg.py
+  python3 scripts/fetch_pokemon_tcg.py               # Full rebuild + prices
+  python3 scripts/fetch_pokemon_tcg.py --prices-only # Refresh prices in-place
   ```
 - `verify_catalog.py` — Verifies that every image path referenced in `src/data/*.ts` exists in `public/images/` and is non-empty.
   ```bash

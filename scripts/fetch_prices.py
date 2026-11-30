@@ -24,8 +24,7 @@ import re
 import urllib.parse
 
 from common import PROJECT_ROOT, fetch_json
-import fetch_pokemon_csv4c
-import fetch_pokemon_prices
+import fetch_pokemon_tcg
 from fetch_sylvanian_families import SYLVANIAN_YEARS
 
 PUBLIC_DATA_DIR = PROJECT_ROOT / "public" / "data"
@@ -535,10 +534,8 @@ def cli() -> None:
     if not args.pokemon_only:
         main()
     if not args.skip_pokemon:
-        print("\n--- Refreshing Pokémon TCGplayer Market Prices ---")
-        fetch_pokemon_prices.main()
-        print("\n--- Refreshing Simplified Chinese Reward Round (CSV4C) Prices ---")
-        fetch_pokemon_csv4c.main()
+        print("\n--- Refreshing Pokémon TCG Market Prices (TCGplayer + CSV4C) ---")
+        fetch_pokemon_tcg.refresh_prices()
 
 
 if __name__ == "__main__":
