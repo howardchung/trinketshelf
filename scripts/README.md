@@ -13,7 +13,6 @@ Python utilities used to fetch official product catalogs, download and normalize
 - `fetch_sonny_angel.py` — Unified, reproducible Sonny Angel fetcher combining `sonnyangel.com`, `angelvaulttracker.com`, and `toysez.com` new-set discovery to maintain `public/data/sonny-angel.json`.
   ```bash
   python3 scripts/fetch_sonny_angel.py                  # Full reproducible sync
-  python3 scripts/fetch_sonny_angel.py --skip-official  # Skip sonnyangel.com check
   python3 scripts/fetch_sonny_angel.py --dry-run        # Preview without writing
   ```
 - `fetch_tinytiny.py` — Syncs `public/data/tinytiny.json` & studio photos from Art Toy Familia.

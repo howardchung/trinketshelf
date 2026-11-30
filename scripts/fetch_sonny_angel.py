@@ -23,7 +23,6 @@ Idempotent & additive:
 
 Usage:
   python3 scripts/fetch_sonny_angel.py                 # Full reproducible sync
-  python3 scripts/fetch_sonny_angel.py --skip-official # Skip sonnyangel.com check
   python3 scripts/fetch_sonny_angel.py --refresh-images # Re-download local WebPs
   python3 scripts/fetch_sonny_angel.py --dry-run       # Preview without writing
 """
@@ -49,7 +48,6 @@ from common import (
     download_and_normalize_image,
     fetch_shopify_products,
     is_existing_series,
-    scrape_sonnyangel_tabs,
     series_tokens,
 )
 
@@ -61,15 +59,6 @@ AV_SONNIES_URL = f"{AV_ORIGIN}/app/data/sonnies.js"
 AV_IMGMAP_URL = f"{AV_ORIGIN}/app/data/sonny_image_map.js"
 AV_MANUAL_URL = f"{AV_ORIGIN}/app/data/manual_overrides.js"
 TOYSEZ_FALLBACK = "https://toysez.com/collections/sonny-angel"
-
-OFFICIAL_SOURCES = {
-    "regular": "https://www.sonnyangel.com/en/products/",
-    "gift": "https://www.sonnyangel.com/en/products/mini-figure-gift/",
-    "hippers": "https://www.sonnyangel.com/en/products/mini-figure-hippers/",
-    "limited": "https://www.sonnyangel.com/en/products/mini-figure-limited/",
-    "artist": "https://www.sonnyangel.com/en/products/artist-collection/",
-    "others": "https://www.sonnyangel.com/en/products/others/",
-}
 
 SONNY_DATA_FILE = PUBLIC_DATA_DIR / "sonny-angel.json"
 
@@ -590,28 +579,13 @@ def discover_toysez_new_sets(data: dict, dry_run: bool = False) -> int:
     return added
 
 
-def check_official_site() -> None:
-    print("Stage 1: Checking official sonnyangel.com sections...")
-    for sec, url in OFFICIAL_SOURCES.items():
-        try:
-            tabs = scrape_sonnyangel_tabs(url)
-            total = sum(len(v) for v in tabs.values())
-            print(f"  [official:{sec:8s}] {len(tabs):2d} series, {total:3d} figures")
-        except Exception as exc:
-            print(f"  [official:{sec:8s}] skipped ({exc})")
-
-
 def main() -> None:
     parser = argparse.ArgumentParser(description="Unified reproducible Sonny Angel catalog & image fetcher.")
-    parser.add_argument("--skip-official", action="store_true", help="Skip checking sonnyangel.com sections.")
     parser.add_argument("--refresh-images", action="store_true", help="Re-download missing/outdated local WebPs.")
     parser.add_argument("--dry-run", action="store_true", help="Preview changes without modifying files.")
     args = parser.parse_args()
 
-    if not args.skip_official:
-        check_official_site()
-
-    print("\nStage 2: Syncing Angel Vault Tracker catalog, image map, and manual overrides...")
+    print("Stage 1: Syncing Angel Vault Tracker catalog, image map, and manual overrides...")
     av_items = fetch_js_json(AV_SONNIES_URL)
     imgmap = fetch_js_json(AV_IMGMAP_URL)
     manual_overrides = fetch_manual_overrides()

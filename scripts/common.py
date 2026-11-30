@@ -66,36 +66,6 @@ def download_and_normalize_image(
     return dest_path
 
 
-def scrape_sonnyangel_tabs(url: str) -> dict[str, list[tuple[str, str]]]:
-    """Parse FooGallery tab sections from an official sonnyangel.com products page."""
-    html = fetch_text(url)
-    body = html[html.find("<body") :]
-    parts = re.split(r'(<h2[^>]*class="tabtitle"[^>]*>.*?</h2>)', body, flags=re.S | re.I)
-
-    result: dict[str, list[tuple[str, str]]] = {}
-    current_tab: str | None = None
-    for part in parts:
-        hm = re.match(r'<h2[^>]*class="tabtitle"[^>]*>(.*?)</h2>', part, re.S | re.I)
-        if hm:
-            current_tab = unescape(re.sub(r"<[^>]+>", "", hm.group(1))).strip()
-            result[current_tab] = []
-            continue
-        if current_tab is None:
-            continue
-        for m in re.finditer(
-            r'<a[^>]+href="(https://www\.sonnyangel\.com/[^"]+\.(?:jpg|jpeg|png|webp))"[^>]*>',
-            part,
-            re.I,
-        ):
-            tag = m.group(0)
-            img_url = m.group(1)
-            tm = re.search(r'data-caption-title="([^"]+)"|title="([^"]+)"', tag)
-            name = unescape((tm.group(1) or tm.group(2)).strip()) if tm else ""
-            if img_url not in [u for _, u in result[current_tab]]:
-                result[current_tab].append((name, img_url))
-    return result
-
-
 SKIP_VARIANT_WORDS = (
     "blind box",
     "blindbox",
