@@ -326,6 +326,17 @@
       "accentText": "#962945",
       "emoji": "💝",
       "releaseDate": "2015-01"
+    },
+    {
+      "id": "sonny-vin-christmas-ornament-series-2014",
+      "name": "Sonny Angel · Christmas Ornament Series (2014)",
+      "subtitle": "Sonny Angel · Christmas Ornament Series 2014",
+      "maker": "Dreams Inc.",
+      "accent": "#C64545",
+      "accentSoft": "#FDECEC",
+      "accentText": "#8F2222",
+      "emoji": "🎄",
+      "releaseDate": "2014-11"
     }
   ],
   "items": [
@@ -2132,6 +2143,72 @@
       "sourceUrl": "https://angelvaulttracker.com/",
       "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/easter-user-sources/2018-paint-robby-angel.png",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-easter-series-2018-secret-robby"
+    },
+    {
+      "id": "sonny-vin-christmas-ornament-series-2014-pink-reindeer",
+      "collectionId": "sonny-vin-christmas-ornament-series-2014",
+      "name": "Pink Reindeer",
+      "series": "Christmas Ornament Series (2014)",
+      "rarity": "Special",
+      "image": "/images/sonny-vin-christmas-ornament-series-2014-pink-reindeer.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/pink-reindeer.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-vin-christmas-ornament-series-2014-pink-santa-claus",
+      "collectionId": "sonny-vin-christmas-ornament-series-2014",
+      "name": "Pink Santa Claus",
+      "series": "Christmas Ornament Series (2014)",
+      "rarity": "Special",
+      "image": "/images/sonny-vin-christmas-ornament-series-2014-pink-santa-claus.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/pink-santa.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2014-santa-claus-confirmed-style"
+    },
+    {
+      "id": "sonny-vin-christmas-ornament-series-2014-pink-snowman",
+      "collectionId": "sonny-vin-christmas-ornament-series-2014",
+      "name": "Pink Snowman",
+      "series": "Christmas Ornament Series (2014)",
+      "rarity": "Special",
+      "image": "/images/sonny-vin-christmas-ornament-series-2014-pink-snowman.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/pink-snowman.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-vin-christmas-ornament-series-2014-silver-reindeer",
+      "collectionId": "sonny-vin-christmas-ornament-series-2014",
+      "name": "Silver Reindeer",
+      "series": "Christmas Ornament Series (2014)",
+      "rarity": "Special",
+      "image": "/images/sonny-vin-christmas-ornament-series-2014-silver-reindeer.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/silver-reindeer.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
+    },
+    {
+      "id": "sonny-vin-christmas-ornament-series-2014-silver-santa-claus",
+      "collectionId": "sonny-vin-christmas-ornament-series-2014",
+      "name": "Silver Santa Claus",
+      "series": "Christmas Ornament Series (2014)",
+      "rarity": "Special",
+      "image": "/images/sonny-vin-christmas-ornament-series-2014-silver-santa-claus.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/silver-santa.png",
+      "priceSourceUrl": "https://toysez.com/products/sonny-angel-christmas-series-2014-santa-claus-confirmed-style"
+    },
+    {
+      "id": "sonny-vin-christmas-ornament-series-2014-silver-snowman",
+      "collectionId": "sonny-vin-christmas-ornament-series-2014",
+      "name": "Silver Snowman",
+      "series": "Christmas Ornament Series (2014)",
+      "rarity": "Special",
+      "image": "/images/sonny-vin-christmas-ornament-series-2014-silver-snowman.webp",
+      "sourceUrl": "https://angelvaulttracker.com/",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/christmas-ornament-mixed-user-sources/silver-snowman.png",
+      "priceSourceUrl": "https://toysez.com/collections/sonny-angel"
     }
   ]
 }

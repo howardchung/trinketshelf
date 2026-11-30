@@ -48,6 +48,7 @@ NEW_SERIES_SPECS: list[tuple[str, str, str, str, str, str, str, str, str]] = [
     ("Christmas Series 2008", "sonny-vintage.json", "sonny-vin-christmas-series-2008", "Sonny Angel · Christmas Series (2008)", "2008-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
     ("Christmas Series 2009", "sonny-vintage.json", "sonny-vin-christmas-series-2009", "Sonny Angel · Christmas Series (2009)", "2009-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
     ("Christmas Series 2010", "sonny-vintage.json", "sonny-vin-christmas-series-2010", "Sonny Angel · Christmas Series (2010)", "2010-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
+    ("Christmas Ornament Series 2014", "sonny-vintage.json", "sonny-vin-christmas-ornament-series-2014", "Sonny Angel · Christmas Ornament Series (2014)", "2014-11", "#C64545", "#FDECEC", "#8F2222", "🎄"),
     ("Christmas Ornament Laduree Patisseries Collection", "sonny-vintage.json", "sonny-vin-christmas-ornament-laduree-2015", "Sonny Angel · Christmas Ornament Ladurée (2015)", "2015-10", "#D16B8A", "#FDEEF3", "#8E3150", "🎀"),
     ("Halloween Series 2007", "sonny-vintage.json", "sonny-vin-halloween-series-2007", "Sonny Angel · Halloween Series (2007)", "2007-09", "#D97724", "#FEF2E6", "#8F470E", "🎃"),
     ("Easter Series 2012", "sonny-vintage.json", "sonny-vin-easter-series-2012", "Sonny Angel · Easter Series (2012)", "2012-03", "#7FA858", "#F1F7EB", "#4B6B2E", "🐣"),
