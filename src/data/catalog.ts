@@ -24,15 +24,6 @@ interface ShelfJson {
   items: CatalogItem[];
 }
 
-interface SonnyArchiveJson {
-  unrefinedCollections: CollectionMeta[];
-  unrefinedItems: CatalogItem[];
-  artistCollections: CollectionMeta[];
-  artistItems: CatalogItem[];
-  specialCollections: CollectionMeta[];
-  specialItems: CatalogItem[];
-}
-
 export const SONNY_REGULAR_IDS: CollectionId[] = [];
 export const SONNY_LIMITED_IDS: CollectionId[] = [];
 export const SONNY_HIPPERS_IDS: CollectionId[] = [];
@@ -73,11 +64,7 @@ export function loadAllCatalogData(): Promise<void> {
 
   loadedPromise = (async () => {
     const [
-      sonnyReg,
-      sonnyHippers,
-      sonnyLimited,
-      sonnyVintage,
-      sonnyArchive,
+      sonnyAngel,
       skullpanda,
       tinytiny,
       sylvanian,
@@ -88,11 +75,7 @@ export function loadAllCatalogData(): Promise<void> {
       prices,
       estimatedPriceIds,
     ] = await Promise.all([
-      fetchJson<ShelfJson>('/data/sonny-regular.json'),
-      fetchJson<ShelfJson>('/data/sonny-hippers.json'),
-      fetchJson<ShelfJson>('/data/sonny-limited.json'),
-      fetchJson<ShelfJson>('/data/sonny-vintage.json'),
-      fetchJson<SonnyArchiveJson>('/data/sonny-archive.json'),
+      fetchJson<ShelfJson>('/data/sonny-angel.json'),
       fetchJson<ShelfJson>('/data/skullpanda.json'),
       fetchJson<ShelfJson>('/data/tinytiny.json'),
       fetchJson<ShelfJson>('/data/sylvanian-families.json'),
@@ -108,22 +91,17 @@ export function loadAllCatalogData(): Promise<void> {
     setItemPrices(prices);
     setEstimatedPriceIds(estimatedPriceIds);
 
-    replaceArray(SONNY_REGULAR_IDS, sonnyReg.collections.map((c) => c.id));
-    replaceArray(SONNY_HIPPERS_IDS, sonnyHippers.collections.map((c) => c.id));
-    replaceArray(SONNY_LIMITED_IDS, sonnyLimited.collections.map((c) => c.id));
-    replaceArray(SONNY_VINTAGE_IDS, sonnyVintage.collections.map((c) => c.id));
-    replaceArray(SONNY_UNREFINED_IDS, sonnyArchive.unrefinedCollections.map((c) => c.id));
-    replaceArray(SONNY_ARTIST_IDS, sonnyArchive.artistCollections.map((c) => c.id));
-    replaceArray(SONNY_SPECIAL_IDS, sonnyArchive.specialCollections.map((c) => c.id));
-    replaceArray(SONNY_SERIES_IDS, [
-      ...SONNY_REGULAR_IDS,
-      ...SONNY_HIPPERS_IDS,
-      ...SONNY_LIMITED_IDS,
-      ...SONNY_VINTAGE_IDS,
-      ...SONNY_UNREFINED_IDS,
-      ...SONNY_ARTIST_IDS,
-      ...SONNY_SPECIAL_IDS,
-    ]);
+    const sonnyByCategory = (cat: NonNullable<CollectionMeta['sonnyCategory']>) =>
+      sonnyAngel.collections.filter((c) => c.sonnyCategory === cat).map((c) => c.id);
+
+    replaceArray(SONNY_REGULAR_IDS, sonnyByCategory('regular'));
+    replaceArray(SONNY_HIPPERS_IDS, sonnyByCategory('hippers'));
+    replaceArray(SONNY_LIMITED_IDS, sonnyByCategory('limited'));
+    replaceArray(SONNY_VINTAGE_IDS, sonnyByCategory('vintage'));
+    replaceArray(SONNY_UNREFINED_IDS, sonnyByCategory('unrefined'));
+    replaceArray(SONNY_ARTIST_IDS, sonnyByCategory('artist'));
+    replaceArray(SONNY_SPECIAL_IDS, sonnyByCategory('special'));
+    replaceArray(SONNY_SERIES_IDS, sonnyAngel.collections.map((c) => c.id));
 
     replaceArray(SKULLPANDA_SERIES_IDS, skullpanda.collections.map((c) => c.id));
     replaceArray(TINYTINY_SERIES_IDS, tinytiny.collections.map((c) => c.id));
@@ -213,13 +191,7 @@ export function loadAllCatalogData(): Promise<void> {
     ]);
 
     replaceArray(COLLECTIONS, [
-      ...sonnyReg.collections,
-      ...sonnyHippers.collections,
-      ...sonnyLimited.collections,
-      ...sonnyVintage.collections,
-      ...sonnyArchive.unrefinedCollections,
-      ...sonnyArchive.artistCollections,
-      ...sonnyArchive.specialCollections,
+      ...sonnyAngel.collections,
       ...skullpanda.collections,
       ...tinytiny.collections,
       ...sylvanian.collections,
@@ -229,13 +201,7 @@ export function loadAllCatalogData(): Promise<void> {
     ]);
 
     replaceArray(DEFAULT_ITEMS, [
-      ...sonnyReg.items,
-      ...sonnyHippers.items,
-      ...sonnyLimited.items,
-      ...sonnyVintage.items,
-      ...sonnyArchive.unrefinedItems,
-      ...sonnyArchive.artistItems,
-      ...sonnyArchive.specialItems,
+      ...sonnyAngel.items,
       ...skullpanda.items,
       ...tinytiny.items,
       ...sylvanian.items,

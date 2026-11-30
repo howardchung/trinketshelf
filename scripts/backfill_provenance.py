@@ -215,7 +215,7 @@ def backfill_sonny() -> tuple[int, int]:
 
     exact = 0
     total = 0
-    for fn in ("sonny-regular.json", "sonny-hippers.json", "sonny-limited.json", "sonny-vintage.json", "sonny-archive.json"):
+    for fn in ("sonny-angel.json",):
         path = DATA_DIR / fn
         data = json.loads(path.read_text(encoding="utf-8"))
         item_lists = [v for k, v in data.items() if k.lower().endswith("items") and isinstance(v, list)]
@@ -270,11 +270,7 @@ def main() -> None:
         "zsiga.json",
         "tinytiny.json",
         "sylvanian-families.json",
-        "sonny-regular.json",
-        "sonny-hippers.json",
-        "sonny-limited.json",
-        "sonny-vintage.json",
-        "sonny-archive.json",
+        "sonny-angel.json",
     ):
         p = DATA_DIR / fn
         d = json.loads(p.read_text(encoding="utf-8"))

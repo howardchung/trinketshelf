@@ -218,7 +218,7 @@ def backfill_popmart(filename: str, slug: str) -> tuple[int, int]:
 def backfill_sonny() -> tuple[int, int]:
     total = 0
     done = 0
-    for fn in ("sonny-regular.json", "sonny-hippers.json", "sonny-limited.json", "sonny-vintage.json", "sonny-archive.json"):
+    for fn in ("sonny-angel.json",):
         path = DATA_DIR / fn
         data = json.loads(path.read_text(encoding="utf-8"))
         for k, v in data.items():

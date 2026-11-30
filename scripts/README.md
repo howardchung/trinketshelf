@@ -10,7 +10,7 @@ Python utilities used to fetch official product catalogs, download and normalize
 ## Scripts
 
 - `common.py` — Shared HTTP fetching, FooGallery HTML parsing (`sonnyangel.com`), and Pillow image normalization helpers.
-- `fetch_sonny_angel.py` — Unified, reproducible Sonny Angel fetcher combining `sonnyangel.com` official sections and `angelvaulttracker.com` (`sonnies.js`, `sonny_image_map.js`, `manual_overrides.js`) to maintain all 5 Sonny Angel JSON catalogs (`sonny-regular`, `sonny-hippers`, `sonny-limited`, `sonny-vintage`, `sonny-archive`).
+- `fetch_sonny_angel.py` — Unified, reproducible Sonny Angel fetcher combining `sonnyangel.com` official sections and `angelvaulttracker.com` (`sonnies.js`, `sonny_image_map.js`, `manual_overrides.js`) to maintain the unified Sonny Angel JSON catalog (`public/data/sonny-angel.json`).
   ```bash
   python3 scripts/fetch_sonny_angel.py                  # Full reproducible sync
   python3 scripts/fetch_sonny_angel.py --skip-official  # Skip sonnyangel.com check

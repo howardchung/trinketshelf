@@ -203,13 +203,12 @@ def extract_atf_variants(p: dict) -> list[tuple[str, str, float | None]]:
 
 
 def discover_sonny_angel(prices: dict[str, float], tasks: list[tuple[str, str]]) -> int:
-    sl_path = DATA_DIR / "sonny-limited.json"
+    sl_path = DATA_DIR / "sonny-angel.json"
     sa = json.loads(sl_path.read_text(encoding="utf-8"))
-    existing_token_sets: list[set[str]] = []
-    for fn in ("sonny-regular.json", "sonny-hippers.json", "sonny-limited.json", "sonny-vintage.json"):
-        d = json.loads((DATA_DIR / fn).read_text(encoding="utf-8"))
-        for c in d["collections"]:
-            existing_token_sets.append(series_tokens(c.get("shortName") or c["name"]))
+    existing_token_sets: list[set[str]] = [
+        series_tokens(c.get("shortName") or c["name"])
+        for c in sa["collections"]
+    ]
 
     prods = fetch_products("https://toysez.com/collections/sonny-angel/products.json?limit=250&page=1")
     grouped: dict[str, list[dict]] = {}

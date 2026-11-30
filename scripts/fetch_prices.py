@@ -30,11 +30,7 @@ import fetch_pokemon_prices
 PUBLIC_DATA_DIR = PROJECT_ROOT / "public" / "data"
 
 CATALOG_FILES = [
-    PUBLIC_DATA_DIR / "sonny-regular.json",
-    PUBLIC_DATA_DIR / "sonny-hippers.json",
-    PUBLIC_DATA_DIR / "sonny-limited.json",
-    PUBLIC_DATA_DIR / "sonny-vintage.json",
-    PUBLIC_DATA_DIR / "sonny-archive.json",
+    PUBLIC_DATA_DIR / "sonny-angel.json",
     PUBLIC_DATA_DIR / "tinytiny.json",
     PUBLIC_DATA_DIR / "skullpanda.json",
     PUBLIC_DATA_DIR / "zsiga.json",
