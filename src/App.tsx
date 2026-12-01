@@ -76,6 +76,23 @@ function matchesPokemonEra(s: PokemonSetMeta, tab: PokemonEraTab): boolean {
 }
 
 const SONNY_ID_SET = new Set<CollectionId>(SONNY_SERIES_IDS);
+function releaseDateSortKey(date?: string): string {
+  if (!date) return '';
+  const norm = date.trim().replace(/\//g, '-');
+  const m = norm.match(/^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?/);
+  if (!m) return '';
+  return `${m[1]}-${m[2] ?? '00'}-${m[3] ?? '00'}`;
+}
+
+function compareByReleaseDateDesc(a: { releaseDate?: string }, b: { releaseDate?: string }): number {
+  const ka = releaseDateSortKey(a.releaseDate);
+  const kb = releaseDateSortKey(b.releaseDate);
+  if (ka === kb) return 0;
+  if (!ka) return 1;
+  if (!kb) return -1;
+  return kb.localeCompare(ka);
+}
+
 const SONNY_REGULAR_SET = new Set<CollectionId>(SONNY_REGULAR_IDS);
 const SONNY_HIPPERS_SET = new Set<CollectionId>(SONNY_HIPPERS_IDS);
 const SONNY_LIMITED_SET = new Set<CollectionId>(SONNY_LIMITED_IDS);
@@ -142,7 +159,10 @@ export default function App() {
   }, [allItems, getTracking]);
 
   const pokemonSetsInEra = useMemo(
-    () => POKEMON_SETS.filter((s) => matchesPokemonEra(s, pokemonEraTab)),
+    () =>
+      POKEMON_SETS.filter((s) => matchesPokemonEra(s, pokemonEraTab)).sort(
+        compareByReleaseDateDesc
+      ),
     [pokemonEraTab]
   );
 
@@ -190,31 +210,27 @@ export default function App() {
       emoji: c.emoji,
       collectionIds: [c.id],
     });
+    let groups: OverviewCardGroup<CollectionId>[] = [];
     if (activeShelf === 'skullpanda') {
-      return COLLECTIONS.filter((c) => {
+      groups = COLLECTIONS.filter((c) => {
         if (!SKULLPANDA_ID_SET.has(c.id)) return false;
         if (skullpandaTab === 'all') return true;
         return c.skullpandaCategory === skullpandaTab;
       }).map((c) => toCardGroup(c, /^Skullpanda · /));
-    }
-    if (activeShelf === 'sylvanian-families') {
-      return COLLECTIONS.filter((c) => {
+    } else if (activeShelf === 'sylvanian-families') {
+      groups = COLLECTIONS.filter((c) => {
         if (!SYLVANIAN_ID_SET.has(c.id)) return false;
         if (sylvanianTab === 'all') return true;
         return c.sylvanianCategory === sylvanianTab;
       }).map((c) => toCardGroup(c, /^Sylvanian Families · /));
-    }
-    if (activeShelf === 'zsiga') {
-      return COLLECTIONS.filter((c) => ZSIGA_ID_SET.has(c.id)).map((c) => toCardGroup(c, /^Zsiga · /));
-    }
-    if (activeShelf === 'jellycat') {
-      return COLLECTIONS.filter((c) => JELLYCAT_ID_SET.has(c.id)).map((c) => toCardGroup(c, /^Jellycat · /));
-    }
-    if (activeShelf === 'tinytiny') {
-      return COLLECTIONS.filter((c) => TINYTINY_ID_SET.has(c.id)).map((c) => toCardGroup(c, /^Tinytiny · /));
-    }
-    if (activeShelf === 'sonny-angel') {
-      return COLLECTIONS.filter((c) => {
+    } else if (activeShelf === 'zsiga') {
+      groups = COLLECTIONS.filter((c) => ZSIGA_ID_SET.has(c.id)).map((c) => toCardGroup(c, /^Zsiga · /));
+    } else if (activeShelf === 'jellycat') {
+      groups = COLLECTIONS.filter((c) => JELLYCAT_ID_SET.has(c.id)).map((c) => toCardGroup(c, /^Jellycat · /));
+    } else if (activeShelf === 'tinytiny') {
+      groups = COLLECTIONS.filter((c) => TINYTINY_ID_SET.has(c.id)).map((c) => toCardGroup(c, /^Tinytiny · /));
+    } else if (activeShelf === 'sonny-angel') {
+      groups = COLLECTIONS.filter((c) => {
         if (!SONNY_ID_SET.has(c.id)) return false;
         if (sonnySeriesTab === 'regular') return SONNY_REGULAR_SET.has(c.id);
         if (sonnySeriesTab === 'hippers') return SONNY_HIPPERS_SET.has(c.id);
@@ -229,7 +245,7 @@ export default function App() {
         name: c.name.replace(/^(?:Sonny Angel|Artist Collection) · /, ''),
       }));
     }
-    return [];
+    return groups.sort(compareByReleaseDateDesc);
   }, [activeShelf, sonnySeriesTab, skullpandaTab, sylvanianTab]);
 
   const scopedCollectionIds = useMemo<Set<CollectionId> | null>(() => {
