@@ -1,32 +1,81 @@
-# React + TypeScript + Vite
+# TrinketShelf
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An offline-first **React + TypeScript + Vite PWA** for tracking collectible figures, plushies, and Pokémon TCG Grand Master sets with live market pricing, wishlist cost-to-complete summaries, and local persistent storage.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **7 Collectible Shelves** — each backed by a single `{ collections, items }` JSON catalog in `public/data/`:
 
-## React Compiler
+| Shelf | Catalog File | Sets | Items |
+| :--- | :--- | ---: | ---: |
+| **Sonny Angel** | `public/data/sonny-angel.json` | 231 | 1,594 |
+| **Skullpanda** | `public/data/skullpanda.json` | 33 | 411 |
+| **Tinytiny** | `public/data/tinytiny.json` | 5 | 91 |
+| **Sylvanian Families** | `public/data/sylvanian-families.json` | 43 | 295 |
+| **Zsiga** | `public/data/zsiga.json` | 18 | 201 |
+| **Jellycat** | `public/data/jellycat.json` | 9 | 3,765 |
+| **Pokémon TCG** | `public/data/pokemon-tcg.json` | 178 | 35,602 |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Tracking & Valuation**: Mark items as **Unowned**, **Owned**, **Wishlist**, or **Duplicate** with quantities, notes, acquired dates, custom prices, and custom items. Tracks **Owned Value** and **Cost to Complete** (wishlisted items), distinguishing live market prices from baseline estimates (`est.`).
+- **Navigation & Filtering**: Shelf overview cards, chronological descending set ordering (`releaseDate`), sub-category tabs (e.g. Sonny Angel Regular / Hippers / Limited / Vintage / Unrefined / Artist / Special; Pokémon eras), rarity/status filters, search, and per-view scroll position restoration.
+- **Offline-First Persistence**: Stores user state (`trinketshelf_store_v1`) in both `localStorage` and the Origin Private File System (OPFS), with full JSON backup export/import and a Service Worker (`public/sw.js`).
+- **Provenance Links**: Every item links back to its catalog, image, and pricing sources in the detail modal.
 
-## Expanding the Oxlint configuration
+## Codebase Structure
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+├── public/
+│   ├── data/                  # One { collections, items } JSON per shelf + prices.json & prices-estimated.json
+│   ├── images/                # Normalized 512×512 WebP photos & SVG fallback portraits
+│   ├── icons/                 # PWA app icons
+│   ├── manifest.webmanifest   # PWA manifest
+│   └── sw.js                  # Cache-versioned Service Worker
+├── src/
+│   ├── main.tsx               # App bootstrap, catalog preload, Service Worker registration
+│   ├── App.tsx                # Main shell, shelf/set routing, filters, chronological sorting, scroll restore
+│   ├── types.ts               # Core TypeScript types (CollectionMeta, CatalogItem, PersistedStore)
+│   ├── index.css              # Global styling and responsive layout
+│   ├── components/
+│   │   ├── CollectionOverview.tsx   # Top-level shelf & sub-series overview grid
+│   │   ├── PokemonSetsOverview.tsx  # Era-grouped Pokémon TCG set cards
+│   │   ├── ItemCard.tsx             # Individual collectible card with status & price badge
+│   │   ├── ItemDetailModal.tsx      # Item editor (status, qty, notes, custom price, provenance links)
+│   │   └── AddItemModal.tsx         # Add custom item modal
+│   ├── data/
+│   │   ├── catalog.ts         # Parallel JSON loader populating COLLECTIONS, DEFAULT_ITEMS & shelf lists
+│   │   ├── pokemonSets.ts     # Pokémon TCG set metadata store & Grand Master totals
+│   │   ├── prices.ts          # Price lookup helpers (live, estimated, custom)
+│   │   └── sources.ts         # Human-readable source labels & URL resolvers
+│   ├── hooks/
+│   │   ├── useCollectionStore.ts    # Collection state, mutations, JSON import/export, OPFS sync
+│   │   └── usePwaInstall.ts         # PWA install prompt & standalone detection
+│   └── utils/
+│       └── opfsStorage.ts     # Origin Private File System read/write helpers
+├── scripts/                   # Python 3.10+ catalog, image & price sync scripts (see scripts/README.md)
+└── .github/workflows/
+    └── refresh-and-build.yml  # Weekly Monday catalog/price refresh, SW bump, verification & build CI
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Development
+
+```bash
+npm install
+npm run dev       # Start Vite dev server
+npm run lint      # Run Oxlint
+npm run build     # Type-check (tsc -b) and build production bundle into dist/
+npm run preview   # Preview production build
+```
+
+## Data & Pricing Scripts
+
+Each shelf has a single self-contained Python sync script in `scripts/` (requiring Python 3.10+ and `pillow`):
+
+- `scripts/fetch_sonny_angel.py` — Syncs `angelvaulttracker.com` + Toysez/Ri-Son/Art Toy Familia/Gurashies prices into `public/data/sonny-angel.json`.
+- `scripts/fetch_skullpanda.py`, `scripts/fetch_zsiga.py`, `scripts/fetch_tinytiny.py` — Sync POP MART series, photos, and prices from Art Toy Familia & Toysez.
+- `scripts/fetch_jellycat.py` — Upgrades `.svg` placeholders and refreshes prices from authorized Jellycat stockists.
+- `scripts/fetch_sylvanian_families.py` — Maintains the 43-set catalog, release years, SVG fallbacks, and Kobee Japan prices.
+- `scripts/fetch_pokemon_tcg.py` — Clones `PokemonTCG/pokemon-tcg-data`, merges Simplified Chinese `CSV4C` (PriceCharting), and applies TCGplayer market prices (`tcgcsv.com`) into `public/data/pokemon-tcg.json`.
+- `scripts/apply_catalog_overrides.py` — Applies curated manual fixes after refreshes.
+- `scripts/verify_catalog.py` — Verifies every local `/images/*` reference exists and is non-empty.
+
+See [scripts/README.md](scripts/README.md) for CLI flags (`--dry-run`, `--skip-prices`, `--refresh-images`, `--prices-only`).
