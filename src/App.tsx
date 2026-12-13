@@ -1,16 +1,13 @@
-import { type ChangeEvent, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
-  CloudDownload,
-  Download,
   LayoutGrid,
   Plus,
   RefreshCw,
   Search,
+  Settings,
   Sparkles,
-  Upload,
   WifiOff,
-  Smartphone,
 } from 'lucide-react';
 import {
   COLLECTIONS,
@@ -110,20 +107,6 @@ const JELLYCAT_ID_SET = new Set<CollectionId>(JELLYCAT_SERIES_IDS);
 const ZSIGA_ID_SET = new Set<CollectionId>(ZSIGA_SERIES_IDS);
 const SYLVANIAN_ID_SET = new Set<CollectionId>(SYLVANIAN_SERIES_IDS);
 
-function GitHubMark() {
-  return (
-    <svg
-      width="16"
-      height="16"
-      viewBox="0 0 24 24"
-      fill="currentColor"
-      aria-hidden="true"
-    >
-      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
-    </svg>
-  );
-}
-
 export default function App() {
   const {
     store,
@@ -156,7 +139,7 @@ export default function App() {
     onRestoreStore: replaceStoreFromRemote,
   });
 
-  const { canInstall, isOnline, promptInstall } = usePwaInstall();
+  const { isOnline } = usePwaInstall();
 
   const [activeShelf, setActiveShelf] = useState<ActiveShelf>('overview');
   const [activeSubSeries, setActiveSubSeries] = useState<ActiveSubSeries>('all');
@@ -172,7 +155,6 @@ export default function App() {
   const [showGitHubModal, setShowGitHubModal] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
   const toastTimerRef = useRef<number | null>(null);
-  const fileInputRef = useRef<HTMLInputElement>(null);
   const scrollPositionsRef = useRef<Record<string, number>>({});
   const pendingScrollYRef = useRef<number | null>(null);
 
@@ -219,21 +201,6 @@ export default function App() {
       window.clearTimeout(toastTimerRef.current);
     }
     toastTimerRef.current = window.setTimeout(() => setToast(null), 3000);
-  };
-
-  const handleQuickRestoreFromGitHub = async () => {
-    if (!isGitHubConfigured || hasUnsyncedChanges) {
-      setShowGitHubModal(true);
-      if (!isGitHubConfigured) {
-        showToast('Enter your GitHub access token to restore state');
-      }
-      return;
-    }
-    const res = await restoreFromGitHub();
-    showToast(res.message);
-    if (!res.ok) {
-      setShowGitHubModal(true);
-    }
   };
 
   const activeTopShelf = useMemo(
@@ -469,18 +436,6 @@ export default function App() {
     [allItems, selectedItemId]
   );
 
-  const handleImportFile = (e: ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const ok = importJson(String(reader.result ?? ''));
-      showToast(ok ? 'Collection backup restored!' : 'Invalid backup file.');
-    };
-    reader.readAsText(file);
-    e.target.value = '';
-  };
-
   const selectTopShelf = (shelf: ActiveShelf) => {
     scrollPositionsRef.current[viewKey] = window.scrollY;
     const nextKey = `${shelf}::all`;
@@ -546,74 +501,28 @@ export default function App() {
                 <WifiOff size={13} /> Offline
               </span>
             )}
-            {canInstall && (
-              <button type="button" className="btn" onClick={promptInstall}>
-                <Smartphone size={15} />
-                <span className="hide-mobile">Install App</span>
-              </button>
-            )}
             <button
               type="button"
-              className="btn gh-header-btn"
+              className="btn btn-icon-only settings-header-btn"
               onClick={() => setShowGitHubModal(true)}
               title={
                 githubError
-                  ? `GitHub sync error: ${githubError}`
+                  ? `Settings — GitHub sync error: ${githubError}`
                   : isGitHubConfigured
-                  ? `GitHub backup (${githubConfig.repo || 'howardchung/data'})`
-                  : 'Configure GitHub backup (howardchung/data)'
+                  ? `Settings & backup (${githubConfig.repo || 'howardchung/data'})`
+                  : 'Settings & backup'
               }
-              aria-label="GitHub backup settings"
+              aria-label="Settings and backup"
             >
               {githubStatus === 'backing-up' || githubStatus === 'restoring' ? (
-                <RefreshCw size={15} className="spin-icon" />
+                <RefreshCw size={16} className="spin-icon" />
               ) : (
-                <GitHubMark />
+                <Settings size={16} />
               )}
-              <span className="hide-mobile">GitHub</span>
               {isGitHubConfigured && (
                 <span className={`gh-dot gh-dot-${githubStatus}`} aria-hidden="true" />
               )}
             </button>
-            <button
-              type="button"
-              className="btn gh-header-btn"
-              disabled={githubStatus === 'backing-up' || githubStatus === 'restoring'}
-              onClick={() => void handleQuickRestoreFromGitHub()}
-              title={`Restore state from GitHub (${githubConfig.repo || 'howardchung/data'})`}
-              aria-label="Restore state from GitHub"
-            >
-              <CloudDownload size={16} />
-              <span className="hide-mobile">Restore</span>
-            </button>
-            <button
-              type="button"
-              className="btn btn-icon-only"
-              onClick={() => {
-                exportJson();
-                showToast('Backup exported as JSON');
-              }}
-              title="Export collection backup"
-              aria-label="Export collection backup"
-            >
-              <Download size={16} />
-            </button>
-            <button
-              type="button"
-              className="btn btn-icon-only"
-              onClick={() => fileInputRef.current?.click()}
-              title="Import collection backup"
-              aria-label="Import collection backup"
-            >
-              <Upload size={16} />
-            </button>
-            <input
-              ref={fileInputRef}
-              type="file"
-              accept="application/json"
-              onChange={handleImportFile}
-              hidden
-            />
             <button
               type="button"
               className="btn btn-primary"
@@ -1190,6 +1099,14 @@ export default function App() {
           onRestoreNow={async () => {
             const res = await restoreFromGitHub();
             showToast(res.message);
+          }}
+          onExportJson={() => {
+            exportJson();
+            showToast('Backup exported as JSON');
+          }}
+          onImportJson={(rawText) => {
+            const ok = importJson(rawText);
+            showToast(ok ? 'Collection backup restored!' : 'Invalid backup file.');
           }}
           onClose={() => setShowGitHubModal(false)}
         />

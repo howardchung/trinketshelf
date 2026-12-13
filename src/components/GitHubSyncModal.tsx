@@ -1,13 +1,15 @@
-import { useState } from 'react';
+import { type ChangeEvent, useRef, useState } from 'react';
 import {
   AlertCircle,
   Check,
   CloudDownload,
   CloudUpload,
+  Download,
   ExternalLink,
   Eye,
   EyeOff,
   RefreshCw,
+  Upload,
   X,
 } from 'lucide-react';
 import type { GitHubSyncStatus } from '../hooks/useGitHubSync';
@@ -29,6 +31,8 @@ interface GitHubSyncModalProps {
   onUpdateConfig: (patch: Partial<GitHubSyncConfig>) => void;
   onBackupNow: () => Promise<void>;
   onRestoreNow: () => Promise<void>;
+  onExportJson: () => void;
+  onImportJson: (rawText: string) => void;
   onClose: () => void;
 }
 
@@ -53,10 +57,13 @@ export function GitHubSyncModal({
   onUpdateConfig,
   onBackupNow,
   onRestoreNow,
+  onExportJson,
+  onImportJson,
   onClose,
 }: GitHubSyncModalProps) {
   const [showToken, setShowToken] = useState(false);
   const [confirmingRestore, setConfirmingRestore] = useState(false);
+  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const isBusy = status === 'backing-up' || status === 'restoring';
   const hasToken = config.token.trim().length > 0;
@@ -76,14 +83,25 @@ export function GitHubSyncModal({
     await onRestoreNow();
   };
 
+  const handleImportFile = (e: ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      onImportJson(String(reader.result ?? ''));
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  };
+
   return (
     <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true">
       <div className="modal-card" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
           <div>
-            <h3>GitHub Backup & Restore</h3>
+            <h3>Settings & Backup</h3>
             <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
-              {effectiveRepo}/{effectivePath}
+              GitHub Sync ({effectiveRepo}/{effectivePath}) & Local JSON
             </span>
           </div>
           <button
@@ -295,6 +313,38 @@ export function GitHubSyncModal({
                   : 'Restore from GitHub'}
               </span>
             </button>
+          </div>
+
+          <div className="gh-section-divider" />
+
+          <div className="field-group">
+            <span className="field-label">Local JSON Backup</span>
+            <div className="gh-actions-row">
+              <button
+                type="button"
+                className="btn"
+                onClick={onExportJson}
+              >
+                <Download size={16} />
+                <span>Export JSON</span>
+              </button>
+
+              <button
+                type="button"
+                className="btn"
+                onClick={() => fileInputRef.current?.click()}
+              >
+                <Upload size={16} />
+                <span>Import JSON</span>
+              </button>
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept="application/json"
+                onChange={handleImportFile}
+                hidden
+              />
+            </div>
           </div>
         </div>
       </div>

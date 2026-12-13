@@ -1050,12 +1050,19 @@ button, input, select, textarea {
   animation: spin 0.9s linear infinite;
 }
 
+.settings-header-btn {
+  position: relative;
+}
+
 .gh-dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
   width: 7px;
   height: 7px;
   border-radius: 50%;
   background: var(--border-strong);
-  flex-shrink: 0;
+  box-shadow: 0 0 0 1.5px var(--surface);
 }
 
 .gh-dot-synced {
@@ -1192,6 +1199,12 @@ button, input, select, textarea {
   margin-top: 2px;
 }
 
+.gh-section-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 2px 0;
+}
+
 @media (max-width: 720px) {
   .stats-strip {
     grid-template-columns: repeat(2, 1fr);
@@ -1205,9 +1218,6 @@ button, input, select, textarea {
   }
   .header-actions {
     gap: 6px;
-  }
-  .gh-header-btn {
-    padding: 8px 10px;
   }
   .gh-actions-row {
     grid-template-columns: 1fr;
