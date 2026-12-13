@@ -6,6 +6,7 @@ import {
   requestPersistentStorage,
   writeStoreToOpfs,
 } from '../utils/opfsStorage';
+import { parsePersistedStore } from '../utils/githubBackup';
 
 const STORAGE_KEY = 'trinketshelf_store_v1';
 
@@ -36,6 +37,7 @@ function hasStoreData(store: PersistedStore): boolean {
 
 export function useCollectionStore() {
   const [store, setStore] = useState<PersistedStore>(loadStore);
+  const [mutationVersion, setMutationVersion] = useState(0);
   const hydratedRef = useRef(false);
 
   // Request persistent storage & recover from OPFS if localStorage was evicted
@@ -44,7 +46,7 @@ export function useCollectionStore() {
     void requestPersistentStorage();
 
     void readStoreFromOpfs().then((opfsStore) => {
-      if (cancelled) return;
+      if (cancelled || hydratedRef.current) return;
       hydratedRef.current = true;
       setStore((current) => {
         if (!hasStoreData(current) && opfsStore && hasStoreData(opfsStore)) {
@@ -114,6 +116,7 @@ export function useCollectionStore() {
           },
         };
       });
+      setMutationVersion((v) => v + 1);
     },
     []
   );
@@ -148,6 +151,7 @@ export function useCollectionStore() {
         },
       },
     }));
+    setMutationVersion((v) => v + 1);
   }, []);
 
   const deleteCustomItem = useCallback((itemId: string) => {
@@ -160,6 +164,7 @@ export function useCollectionStore() {
         tracking: nextTracking,
       };
     });
+    setMutationVersion((v) => v + 1);
   }, []);
 
   const exportJson = useCallback(() => {
@@ -173,21 +178,22 @@ export function useCollectionStore() {
   }, [store]);
 
   const importJson = useCallback((rawText: string): boolean => {
-    try {
-      const parsed = JSON.parse(rawText) as Partial<PersistedStore>;
-      if (!parsed || typeof parsed !== 'object') return false;
-      setStore({
-        version: 1,
-        tracking: parsed.tracking ?? {},
-        customItems: Array.isArray(parsed.customItems) ? parsed.customItems : [],
-      });
-      return true;
-    } catch {
-      return false;
-    }
+    const parsed = parsePersistedStore(rawText);
+    if (!parsed) return false;
+    hydratedRef.current = true;
+    setStore(parsed);
+    setMutationVersion((v) => v + 1);
+    return true;
+  }, []);
+
+  const replaceStoreFromRemote = useCallback((nextStore: PersistedStore) => {
+    hydratedRef.current = true;
+    setStore(nextStore);
   }, []);
 
   return {
+    store,
+    mutationVersion,
     allItems,
     trackingMap: store.tracking,
     getTracking,
@@ -197,5 +203,6 @@ export function useCollectionStore() {
     deleteCustomItem,
     exportJson,
     importJson,
+    replaceStoreFromRemote,
   };
 }

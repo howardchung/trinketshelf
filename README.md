@@ -18,7 +18,7 @@ An offline-first **React + TypeScript + Vite PWA** for tracking collectible figu
 
 - **Tracking & Valuation**: Mark items as **Unowned**, **Owned**, **Wishlist**, or **Duplicate** with quantities, notes, acquired dates, custom prices, and custom items. Tracks **Owned Value** and **Cost to Complete** (wishlisted items), distinguishing live market prices from baseline estimates (`est.`).
 - **Navigation & Filtering**: Shelf overview cards, chronological descending set ordering (`releaseDate`), sub-category tabs (e.g. Sonny Angel Regular / Hippers / Limited / Vintage / Unrefined / Artist / Special; Pokémon eras), rarity/status filters, search, and per-view scroll position restoration.
-- **Offline-First Persistence**: Stores user state (`trinketshelf_store_v1`) in both `localStorage` and the Origin Private File System (OPFS), with full JSON backup export/import and a Service Worker (`public/sw.js`).
+- **Offline-First Persistence & GitHub Sync**: Stores user state (`trinketshelf_store_v1`) in both `localStorage` and the Origin Private File System (OPFS), with automatic/manual backup and one-click restore via GitHub (`howardchung/data` by default, using a user-supplied Personal Access Token), full JSON export/import, and a Service Worker (`public/sw.js`).
 - **Provenance Links**: Every item links back to its catalog, image, and pricing sources in the detail modal.
 
 ## Codebase Structure
@@ -40,7 +40,8 @@ An offline-first **React + TypeScript + Vite PWA** for tracking collectible figu
 │   │   ├── PokemonSetsOverview.tsx  # Era-grouped Pokémon TCG set cards
 │   │   ├── ItemCard.tsx             # Individual collectible card with status & price badge
 │   │   ├── ItemDetailModal.tsx      # Item editor (status, qty, notes, custom price, provenance links)
-│   │   └── AddItemModal.tsx         # Add custom item modal
+│   │   ├── AddItemModal.tsx         # Add custom item modal
+│   │   └── GitHubSyncModal.tsx      # GitHub token/repo settings, manual backup & restore modal
 │   ├── data/
 │   │   ├── catalog.ts         # Parallel JSON loader populating COLLECTIONS, DEFAULT_ITEMS & shelf lists
 │   │   ├── pokemonSets.ts     # Pokémon TCG set metadata store & Grand Master totals
@@ -48,8 +49,10 @@ An offline-first **React + TypeScript + Vite PWA** for tracking collectible figu
 │   │   └── sources.ts         # Human-readable source labels & URL resolvers
 │   ├── hooks/
 │   │   ├── useCollectionStore.ts    # Collection state, mutations, JSON import/export, OPFS sync
+│   │   ├── useGitHubSync.ts         # Debounced auto-backup & state restore against GitHub Contents API
 │   │   └── usePwaInstall.ts         # PWA install prompt & standalone detection
 │   └── utils/
+│       ├── githubBackup.ts    # GitHub Contents/Blobs REST API client & UTF-8 base64 helpers
 │       └── opfsStorage.ts     # Origin Private File System read/write helpers
 ├── scripts/                   # Python 3.10+ catalog, image & price sync scripts (see scripts/README.md)
 └── .github/workflows/
