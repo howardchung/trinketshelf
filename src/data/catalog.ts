@@ -34,6 +34,7 @@ export const SONNY_VINTAGE_IDS: CollectionId[] = [];
 export const SONNY_SERIES_IDS: CollectionId[] = [];
 
 export const SKULLPANDA_SERIES_IDS: CollectionId[] = [];
+export const SMISKI_SERIES_IDS: CollectionId[] = [];
 export const TINYTINY_SERIES_IDS: CollectionId[] = [];
 export const JELLYCAT_SERIES_IDS: CollectionId[] = [];
 export const ZSIGA_SERIES_IDS: CollectionId[] = [];
@@ -65,6 +66,7 @@ export function loadAllCatalogData(): Promise<void> {
   loadedPromise = (async () => {
     const [
       sonnyAngel,
+      smiski,
       skullpanda,
       tinytiny,
       sylvanian,
@@ -75,6 +77,7 @@ export function loadAllCatalogData(): Promise<void> {
       estimatedPriceIds,
     ] = await Promise.all([
       fetchJson<ShelfJson>('/data/sonny-angel.json'),
+      fetchJson<ShelfJson>('/data/smiski.json'),
       fetchJson<ShelfJson>('/data/skullpanda.json'),
       fetchJson<ShelfJson>('/data/tinytiny.json'),
       fetchJson<ShelfJson>('/data/sylvanian-families.json'),
@@ -101,6 +104,7 @@ export function loadAllCatalogData(): Promise<void> {
     replaceArray(SONNY_SPECIAL_IDS, sonnyByCategory('special'));
     replaceArray(SONNY_SERIES_IDS, sonnyAngel.collections.map((c) => c.id));
 
+    replaceArray(SMISKI_SERIES_IDS, smiski.collections.map((c) => c.id));
     replaceArray(SKULLPANDA_SERIES_IDS, skullpanda.collections.map((c) => c.id));
     replaceArray(TINYTINY_SERIES_IDS, tinytiny.collections.map((c) => c.id));
     replaceArray(SYLVANIAN_SERIES_IDS, sylvanian.collections.map((c) => c.id));
@@ -119,6 +123,17 @@ export function loadAllCatalogData(): Promise<void> {
         accentText: '#A83247',
         emoji: '🍓',
         collectionIds: SONNY_SERIES_IDS,
+      },
+      {
+        id: 'smiski',
+        name: 'Smiski',
+        subtitle: `${SMISKI_SERIES_IDS.length} Series · Glow-in-the-Dark Mini Figures, HIPPERS & Accessories`,
+        maker: 'Dreams Inc.',
+        accent: '#7CB342',
+        accentSoft: '#F0F8E6',
+        accentText: '#466B1F',
+        emoji: '💚',
+        collectionIds: SMISKI_SERIES_IDS,
       },
       {
         id: 'skullpanda',
@@ -190,6 +205,7 @@ export function loadAllCatalogData(): Promise<void> {
 
     replaceArray(COLLECTIONS, [
       ...sonnyAngel.collections,
+      ...smiski.collections,
       ...skullpanda.collections,
       ...tinytiny.collections,
       ...sylvanian.collections,
@@ -200,6 +216,7 @@ export function loadAllCatalogData(): Promise<void> {
 
     replaceArray(DEFAULT_ITEMS, [
       ...sonnyAngel.items,
+      ...smiski.items,
       ...skullpanda.items,
       ...tinytiny.items,
       ...sylvanian.items,

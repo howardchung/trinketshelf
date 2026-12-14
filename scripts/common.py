@@ -140,7 +140,7 @@ def fetch_shopify_products(url: str, timeout: int = 15) -> list[dict]:
 def series_tokens(name: str) -> set[str]:
     s = re.sub(r"[^a-z0-9]+", " ", name.lower())
     stop = {
-        "sonny", "angel", "skullpanda", "zsiga", "tinytiny", "series", "edition",
+        "sonny", "angel", "skullpanda", "zsiga", "tinytiny", "smiski", "series", "edition",
         "style", "blind", "box", "the", "of", "and", "mini", "action", "figure",
         "figures", "version", "ver",
     }
@@ -301,10 +301,10 @@ def sync_popmart_shelf(
 # ---------------------------------------------------------------------------
 
 PRICE_STOP = {
-    "sonny", "angel", "series", "blind", "box", "bag", "mini", "figure", "edition",
+    "sonny", "angel", "smiski", "series", "blind", "box", "bag", "mini", "figure", "edition",
     "confirmed", "style", "limited", "the", "of", "in", "and", "with", "plush",
     "toy", "by", "jellycat", "pop", "mart", "sylvanian", "families", "calico", "critters",
-    "secret", "hidden", "super",
+    "secret", "hidden", "super", "opened", "glow", "dark",
 }
 
 CITY_EXCLUSIVE_PRICES: dict[str, float] = {
@@ -443,6 +443,15 @@ def fetch_atf_tinytiny_prices() -> list[dict]:
 def baseline_price(col_id: str, name: str, series: str, rarity: str) -> float:
     nl = name.lower()
     sl = series.lower()
+
+    if col_id.startswith("smiski-"):
+        if rarity == "Secret":
+            return 85.0
+        if "hippers" in col_id:
+            return 16.5
+        if col_id.startswith("smiski-acc-"):
+            return 14.0
+        return 13.5
 
     if col_id.startswith("sonny-"):
         if "robby" in nl:
@@ -634,6 +643,8 @@ def refresh_shelf_prices(
                     it["sourceUrl"] = "https://arttoyfamilia.com/collections/zsiga"
                 elif col_id.startswith("tinytiny-"):
                     it["sourceUrl"] = "https://arttoyfamilia.com/collections/tinytiny"
+                elif col_id.startswith("smiski-"):
+                    it["sourceUrl"] = "https://smiski.com/e/products/"
                 if it.get("sourceUrl"):
                     f_url_updated += 1
             if not it.get("priceSourceUrl"):
@@ -649,6 +660,8 @@ def refresh_shelf_prices(
                     it["priceSourceUrl"] = "https://arttoyfamilia.com/collections/zsiga"
                 elif col_id.startswith("tinytiny-"):
                     it["priceSourceUrl"] = "https://arttoyfamilia.com/collections/tinytiny"
+                elif col_id.startswith("smiski-"):
+                    it["priceSourceUrl"] = "https://ri-son.com/collections/smiki-blind-box"
                 if it.get("priceSourceUrl"):
                     f_url_updated += 1
 

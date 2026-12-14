@@ -15,6 +15,11 @@ Python utilities used to fetch official product catalogs, download and normalize
   python3 scripts/fetch_sonny_angel.py                  # Full sync + prices
   python3 scripts/fetch_sonny_angel.py --dry-run        # Preview without writing
   ```
+- `fetch_smiski.py` — Unified, reproducible Smiski catalog, image & price sync (`smiski.com` + Ri-Son/Gurashies/Art Toy Familia → `public/data/smiski.json`).
+  ```bash
+  python3 scripts/fetch_smiski.py                  # Full sync + prices
+  python3 scripts/fetch_smiski.py --dry-run        # Preview without writing
+  ```
 - `fetch_tinytiny.py` — Syncs `public/data/tinytiny.json`, photos & prices from Art Toy Familia + Toysez.
   ```bash
   python3 scripts/fetch_tinytiny.py

@@ -26,6 +26,7 @@ export type CollectionId =
   | `sf-${string}`
   | `zs-${string}`
   | `jc-${string}`
+  | `smiski-${string}`
   | `pkmn-${string}`;
 
 export type ItemStatus = 'unowned' | 'owned' | 'wishlist' | 'duplicate';
@@ -34,6 +35,7 @@ export type ItemRarity = 'Regular' | 'Special' | 'Lucky' | 'Secret';
 
 export type TopLevelShelfId =
   | 'sonny-angel'
+  | 'smiski'
   | 'skullpanda'
   | 'tinytiny'
   | 'sylvanian-families'
@@ -49,6 +51,7 @@ export interface CollectionMeta {
   sonnyCategory?: 'regular' | 'limited' | 'hippers' | 'unrefined' | 'artist' | 'special' | 'vintage';
   skullpandaCategory?: 'blind-box' | 'plush' | 'mixed';
   sylvanianCategory?: 'blind-bag' | 'blind-box';
+  smiskiCategory?: 'series' | 'accessories';
   subtitle: string;
   releaseDate?: string;
   maker: string;

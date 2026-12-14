@@ -55,6 +55,7 @@ jobs:
           (github.event_name == 'workflow_dispatch' && inputs.refresh_data != false)
         run: |
           python3 scripts/fetch_sonny_angel.py
+          python3 scripts/fetch_smiski.py
           python3 scripts/fetch_skullpanda.py
           python3 scripts/fetch_zsiga.py
           python3 scripts/fetch_tinytiny.py

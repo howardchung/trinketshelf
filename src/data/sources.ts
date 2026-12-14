@@ -14,6 +14,7 @@ const HOST_LABELS: Record<string, string> = {
   'funfindsncollectibles.com': 'Fun Finds & Collectibles',
   'angelvaulttracker.com': 'Angel Vault Archive',
   'sonnyangel.com': 'Sonny Angel Official',
+  'smiski.com': 'Smiski Official',
   'store.kobeejapan.net': 'Kobee Japan',
   'babycubby.com': 'Baby Cubby',
   'pacifierkids.com': 'Pacifier Kids',

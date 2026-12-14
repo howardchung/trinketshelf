@@ -4,11 +4,12 @@ An offline-first **React + TypeScript + Vite PWA** for tracking collectible figu
 
 ## Features
 
-- **7 Collectible Shelves** — each backed by a single `{ collections, items }` JSON catalog in `public/data/`:
+- **8 Collectible Shelves** — each backed by a single `{ collections, items }` JSON catalog in `public/data/`:
 
 | Shelf | Catalog File | Sets | Items |
 | :--- | :--- | ---: | ---: |
 | **Sonny Angel** | `public/data/sonny-angel.json` | 231 | 1,594 |
+| **Smiski** | `public/data/smiski.json` | 31 | 184 |
 | **Skullpanda** | `public/data/skullpanda.json` | 33 | 411 |
 | **Tinytiny** | `public/data/tinytiny.json` | 5 | 91 |
 | **Sylvanian Families** | `public/data/sylvanian-families.json` | 43 | 295 |
@@ -74,6 +75,7 @@ npm run preview   # Preview production build
 Each shelf has a single self-contained Python sync script in `scripts/` (requiring Python 3.10+ and `pillow`):
 
 - `scripts/fetch_sonny_angel.py` — Syncs `angelvaulttracker.com` + Toysez/Ri-Son/Art Toy Familia/Gurashies prices into `public/data/sonny-angel.json`.
+- `scripts/fetch_smiski.py` — Syncs `smiski.com` official series + Ri-Son/Gurashies/Art Toy Familia secrets, accessories, and prices into `public/data/smiski.json`.
 - `scripts/fetch_skullpanda.py`, `scripts/fetch_zsiga.py`, `scripts/fetch_tinytiny.py` — Sync POP MART series, photos, and prices from Art Toy Familia & Toysez.
 - `scripts/fetch_jellycat.py` — Upgrades `.svg` placeholders and refreshes prices from authorized Jellycat stockists.
 - `scripts/fetch_sylvanian_families.py` — Maintains the 43-set catalog, release years, SVG fallbacks, and Kobee Japan prices.

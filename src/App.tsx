@@ -13,6 +13,7 @@ import {
   COLLECTIONS,
   JELLYCAT_SERIES_IDS,
   SKULLPANDA_SERIES_IDS,
+  SMISKI_SERIES_IDS,
   SONNY_ARTIST_IDS,
   SONNY_HIPPERS_IDS,
   SONNY_LIMITED_IDS,
@@ -44,6 +45,7 @@ type ActiveSubSeries = 'all' | CollectionId;
 type SonnySeriesTab = 'all' | 'regular' | 'hippers' | 'limited' | 'vintage' | 'unrefined' | 'artist' | 'special';
 type SkullpandaTab = 'all' | 'blind-box' | 'plush' | 'mixed';
 type SylvanianTab = 'all' | 'blind-bag' | 'blind-box';
+type SmiskiTab = 'all' | 'series' | 'accessories';
 type PokemonEraTab =
   | 'all'
   | 'Simplified Chinese'
@@ -102,6 +104,7 @@ const SONNY_UNREFINED_SET = new Set<CollectionId>(SONNY_UNREFINED_IDS);
 const SONNY_ARTIST_SET = new Set<CollectionId>(SONNY_ARTIST_IDS);
 const SONNY_SPECIAL_SET = new Set<CollectionId>(SONNY_SPECIAL_IDS);
 const SKULLPANDA_ID_SET = new Set<CollectionId>(SKULLPANDA_SERIES_IDS);
+const SMISKI_ID_SET = new Set<CollectionId>(SMISKI_SERIES_IDS);
 const TINYTINY_ID_SET = new Set<CollectionId>(TINYTINY_SERIES_IDS);
 const JELLYCAT_ID_SET = new Set<CollectionId>(JELLYCAT_SERIES_IDS);
 const ZSIGA_ID_SET = new Set<CollectionId>(ZSIGA_SERIES_IDS);
@@ -146,6 +149,7 @@ export default function App() {
   const [sonnySeriesTab, setSonnySeriesTab] = useState<SonnySeriesTab>('all');
   const [skullpandaTab, setSkullpandaTab] = useState<SkullpandaTab>('all');
   const [sylvanianTab, setSylvanianTab] = useState<SylvanianTab>('all');
+  const [smiskiTab, setSmiskiTab] = useState<SmiskiTab>('all');
   const [pokemonEraTab, setPokemonEraTab] = useState<PokemonEraTab>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
@@ -247,6 +251,12 @@ export default function App() {
         if (sylvanianTab === 'all') return true;
         return c.sylvanianCategory === sylvanianTab;
       }).map((c) => toCardGroup(c, /^Sylvanian Families · /));
+    } else if (activeShelf === 'smiski') {
+      groups = COLLECTIONS.filter((c) => {
+        if (!SMISKI_ID_SET.has(c.id)) return false;
+        if (smiskiTab === 'all') return true;
+        return c.smiskiCategory === smiskiTab;
+      }).map((c) => toCardGroup(c, /^Smiski · /));
     } else if (activeShelf === 'zsiga') {
       groups = COLLECTIONS.filter((c) => ZSIGA_ID_SET.has(c.id)).map((c) => toCardGroup(c, /^Zsiga · /));
     } else if (activeShelf === 'jellycat') {
@@ -270,7 +280,7 @@ export default function App() {
       }));
     }
     return groups.sort(compareByReleaseDateDesc);
-  }, [activeShelf, sonnySeriesTab, skullpandaTab, sylvanianTab]);
+  }, [activeShelf, sonnySeriesTab, skullpandaTab, sylvanianTab, smiskiTab]);
 
   const scopedCollectionIds = useMemo<Set<CollectionId> | null>(() => {
     if (activeShelf === 'overview') return null;
@@ -288,6 +298,15 @@ export default function App() {
       if (skullpandaTab === 'all') return SKULLPANDA_ID_SET;
       return new Set<CollectionId>(
         COLLECTIONS.filter((c) => SKULLPANDA_ID_SET.has(c.id) && c.skullpandaCategory === skullpandaTab).map(
+          (c) => c.id
+        )
+      );
+    }
+    if (activeShelf === 'smiski') {
+      if (activeSubSeries !== 'all') return new Set<CollectionId>([activeSubSeries]);
+      if (smiskiTab === 'all') return SMISKI_ID_SET;
+      return new Set<CollectionId>(
+        COLLECTIONS.filter((c) => SMISKI_ID_SET.has(c.id) && c.smiskiCategory === smiskiTab).map(
           (c) => c.id
         )
       );
@@ -326,7 +345,7 @@ export default function App() {
         : new Set<CollectionId>(pokemonSetsInEra.map((s) => s.id));
     }
     return new Set<CollectionId>([activeShelf as CollectionId]);
-  }, [activeShelf, activeSubSeries, sonnySeriesTab, skullpandaTab, sylvanianTab, pokemonSetsInEra]);
+  }, [activeShelf, activeSubSeries, sonnySeriesTab, skullpandaTab, sylvanianTab, smiskiTab, pokemonSetsInEra]);
 
   const stats = useMemo(() => {
     const scope = scopedCollectionIds
@@ -459,6 +478,8 @@ export default function App() {
     activeSubCollection?.id ??
     (activeShelf === 'skullpanda'
       ? SKULLPANDA_SERIES_IDS[0] ?? 'sonny-animal-1'
+      : activeShelf === 'smiski'
+      ? SMISKI_SERIES_IDS[0] ?? 'smiski-series-1'
       : activeShelf === 'tinytiny'
       ? 'tinytiny-prologue'
       : activeShelf === 'sylvanian-families'
@@ -805,6 +826,38 @@ export default function App() {
                     className={`sonny-mode-btn ${sylvanianTab === mode ? 'active' : ''}`}
                     onClick={() => {
                       setSylvanianTab(mode);
+                      setActiveSubSeries('all');
+                    }}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {activeShelf === 'smiski' && (
+              <div className="sonny-mode-bar" role="tablist" aria-label="Smiski Series Type">
+                {(
+                  [
+                    ['all', `All (${SMISKI_SERIES_IDS.length})`],
+                    [
+                      'series',
+                      `Mini Figures (${COLLECTIONS.filter((c) => c.smiskiCategory === 'series').length})`,
+                    ],
+                    [
+                      'accessories',
+                      `Accessories & Goods (${COLLECTIONS.filter((c) => c.smiskiCategory === 'accessories').length})`,
+                    ],
+                  ] as [SmiskiTab, string][]
+                ).map(([mode, label]) => (
+                  <button
+                    key={mode}
+                    type="button"
+                    role="tab"
+                    aria-selected={smiskiTab === mode}
+                    className={`sonny-mode-btn ${smiskiTab === mode ? 'active' : ''}`}
+                    onClick={() => {
+                      setSmiskiTab(mode);
                       setActiveSubSeries('all');
                     }}
                   >
