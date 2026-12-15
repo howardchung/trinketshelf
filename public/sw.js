@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trinketshelf-v127';
+const CACHE_NAME = 'trinketshelf-v128';
 const APP_SHELL = [
   '/',
   '/index.html',
