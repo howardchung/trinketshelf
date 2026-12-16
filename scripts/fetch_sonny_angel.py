@@ -245,8 +245,16 @@ EXPLICIT_AV_SERIES_MAP = {
     "sonny-hip-animal-2021": "Hippers Animal Series (2021)",
     "sonny-hip-harvest-2022": "Hippers Harvest Series (2022)",
     "sonny-hip-dreaming-2022": "Hippers Dreaming Series (2022)",
-    "sonny-hip-looking-back-2024": "HIPPERS Looking Back Series",
+    "sonny-hip-looking-back-2024": "Hippers Looking Back Series (2024)",
     "sonny-hip-mofusand-2024": "HIPPERS mofusand",
+    "sonny-lim-cactus-series-2020": "Cactus Series",
+    "sonny-lim-creatures-series-2022": "Creatures Series",
+    "sonny-lim-harvest-series-2021": "Harvest Series",
+    "sonny-lim-new-york-series": "NewYork Series",
+    "sonny-lim-circus-series": "Circus Series",
+    "sonny-lim-enjoy-the-moment-2022": "Enjoy the Moment (2022)",
+    "sonny-lim-cat-christmas-series": "Cat Christmas Series (2026)",
+    "sonny-lim-summer-vacation-series-sun-kissed-style": "Summer Vacation Series: Sun Kissed Style (2026)",
     "sonny-unr-animal-series-1-2018": "Unrefined Animal Series Ver. 1",
     "sonny-unr-animal-series-2-2018": "Unrefined Animal Series Ver. 2",
     "sonny-unr-animal-series-3-2018": "Unrefined Animal Series Ver. 3",
@@ -255,6 +263,48 @@ EXPLICIT_AV_SERIES_MAP = {
     "sonny-unr-fruit-series-2019": "Unrefined Fruit Series",
     "sonny-unr-marine-series-2019": "Unrefined Marine Series",
     "sonny-unr-vegetable-series-2019": "Unrefined Vegetable Series",
+}
+
+# Explicit item-ID -> Angel Vault item-ID mapping for non-official images whose
+# local names/variants differ from Angel Vault (e.g. generic "Secret" labels,
+# Sprout/Seed Leaf, Chef/Patissier, Cactus Lucky pink variants, multi-secret sets)
+EXPLICIT_AV_ITEM_MAP: dict[str, str] = {
+    "sonny-animal-2-kappa": "page-11-13-kappa",
+    "sonny-animal-4-dragon": "page-13-13-dragon",
+    "sonny-fruit-sprout": "page-105-13-seed-leaf",
+    "sonny-sweets-chef": "page-17-13-patissier",
+    "sonny-hip-looking-back-2024-secret": "page-25-11-chipmunk",
+    "sonny-hip-harvest-2022-secret": "page-27-13-seed-leaf",
+    "sonny-lim-cat-christmas-series-secret": "page-106-07-silver-tabby",
+    "sonny-lim-summer-vacation-series-sun-kissed-style-secret": "page-108-07-unicorn",
+    "sonny-lim-strawberry-love-series-secret": "page-96-07-strawberry-jam",
+    "sonny-lim-pumpkin-patch-series-secret": "page-100-07-ghost",
+    "sonny-lim-dinosaur-2024-secret": "page-52-11-dino-hatchling",
+    "sonny-lim-enjoy-the-moment-2022-secret": "page-59-10-friendship-work-with-sonny-angel",
+    "sonny-lim-creatures-series-2022-secret": "page-69-13-peanut",
+    "sonny-lim-harvest-series-2021-secret": "page-51-09-happiness",
+    "sonny-lim-in-wonderland-series-2020-secret": "page-55-07-humpty-dumpty",
+    "sonny-lim-cactus-series-2020-secret": "page-46-13-mexican-cactus",
+    "sonny-lim-cactus-series-2020-robby": "page-46-18-cactus-robby-angel",
+    "sonny-lim-cactus-series-2020-lucky-monkey": "page-46-15-pink-monkey",
+    "sonny-lim-cactus-series-2020-lucky-mouse": "page-46-16-pink-mouse",
+    "sonny-lim-cactus-series-2020-lucky-parrot": "page-46-17-pink-parrot",
+    "sonny-lim-cactus-series-2020-lucky-rabbit": "page-46-14-pink-rabbit",
+    "sonny-lim-valentine-series-2020-secret": "page-37-13-chocolate-toy-poodle",
+    "sonny-lim-christmas-series-2019-secret": "page-31-20-wool-snowman",
+    "sonny-lim-new-york-series-secret": "page-62-13-ny-bull",
+    "sonny-lim-new-york-series-robby": "page-62-14-big-apple-robby-angel",
+    "sonny-lim-circus-series-secret": "page-53-15-silk-hat-rabbit",
+    "sonny-lim-valentine-s-day-series-2017-secret": "page-38-13-sweet-kitty",
+    "sonny-lim-summer-vacation-series-2017-secret": "page-49-11-white-swimwear",
+    "sonny-lim-summer-series-2018-secret": "page-48-11-sailor",
+    "sonny-lim-christmas-series-2016-secret": "page-33-05-santa-claus",
+    "sonny-lim-christmas-series-2017-secret": "page-31-26-wood-doll-santa",
+    "sonny-lim-christmas-series-2018-secret": "page-31-13-classic-santa",
+    "sonny-vin-halloween-series-2015-glow-in-the-dark-vampire": "page-42-19-vampire",
+    "sonny-vin-easter-series-2018-egg-paint-hatched-egg": "page-39-22-hatched-egg",
+    "sonny-vin-easter-series-2018-egg-paint-easter-bunny-secret": "page-39-21-easter-bunny",
+    "sonny-vin-easter-series-2018-egg-paint-easter-egg-secret": "page-39-09-hoiched-eada",
 }
 
 YEAR_RE = re.compile(r"\b((?:19|20)\d\d)\b")
@@ -800,16 +850,18 @@ def main() -> None:
     # --- Stage 3: Upgrade remaining non-official images to Angel Vault PNGs + enforce curated removals ---
     print("\nStage 3: Upgrading non-official images & enforcing catalog hygiene...")
     av_records = []
+    av_url_by_id: dict[str, str] = {}
     for x in av_items:
         ov = manual_overrides.get(x["id"]) or {}
-        if ov.get("excludeFromCatalog") or x.get("series") == "Page 39 Review Queue":
+        ser = ov.get("displaySeries") or ov.get("series") or x.get("series", "")
+        if ov.get("excludeFromCatalog") or ser == "Page 39 Review Queue":
             continue
         url = resolve_manual_art_url(x["id"], manual_overrides)
         if not url and x["id"] in imgmap and imgmap[x["id"]].get("path"):
             url = f"{AV_ORIGIN}/{urllib.parse.quote(imgmap[x['id']]['path'].lstrip('./'), safe='/')}"
         if not url:
             continue
-        ser = ov.get("displaySeries") or ov.get("series") or x.get("series", "")
+        av_url_by_id[x["id"]] = url
         nm = ov.get("name") or x.get("name", "")
         is_robby = "robby" in nm.lower() or bool(ov.get("isRobby"))
         is_sec = is_robby or bool(ov.get("isSecret")) or ("secret" in nm.lower())
@@ -873,9 +925,21 @@ def main() -> None:
             except Exception:
                 pass
 
-        # Upgrade non-official / non-AV image to Angel Vault PNG if a strict match exists
+        # Upgrade non-official / non-AV image to Angel Vault PNG if a match exists
         if "sonnyangel.com" in src or "angelvaulttracker.com" in src:
             continue
+        explicit_av_id = EXPLICIT_AV_ITEM_MAP.get(it["id"])
+        if explicit_av_id and explicit_av_id in av_url_by_id:
+            target_url = av_url_by_id[explicit_av_id]
+            try:
+                out_p = PUBLIC_IMG_DIR / f"{it['id']}.webp"
+                if save_webp_from_url(target_url, out_p, dry_run=args.dry_run):
+                    it["image"] = f"/images/{it['id']}.webp"
+                    it["imageSourceUrl"] = target_url
+                    switched_nonofficial += 1
+                    continue
+            except Exception:
+                pass
         cid = it["collectionId"]
         nm = it["name"]
         ser = it["series"]
