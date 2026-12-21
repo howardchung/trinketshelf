@@ -1,6 +1,18 @@
 {
   "collections": [
     {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "Zsiga · Little Attitude Series Plush Doll Pendant",
+      "shortName": "Little Attitude Series Plush Doll Pendant",
+      "subtitle": "Blind Box Series (9 figures)",
+      "releaseDate": "2026-12-15",
+      "maker": "POP MART",
+      "accent": "#C97B63",
+      "accentSoft": "#FAF0EC",
+      "accentText": "#874532",
+      "emoji": "🦊"
+    },
+    {
       "id": "zs-series-just-a-little-courage",
       "name": "Zsiga · Just A Little Courage Series",
       "shortName": "Just A Little Courage Series",
@@ -2426,6 +2438,105 @@
       "sourceUrl": "https://arttoyfamilia.com/collections/zsiga",
       "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-romantic-greetings-figure?variant=53843625476414",
       "imageSourceUrl": "https://arttoyfamilia.com/collections/zsiga"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-uncontainable-affection",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "Uncontainable Affection",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Regular",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-uncontainable-affection.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_Uncontainable_Affection.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532476222"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-wild-bones",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "Wild Bones",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Regular",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-wild-bones.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_Wild_Bones.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532508990"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-bristled-eyes",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "Bristled Eyes",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Regular",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-bristled-eyes.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_Bristled_Eyes.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532541758"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-crowded-sorrow",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "Crowded Sorrow",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Regular",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-crowded-sorrow.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_Crowded_Sorrow.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532574526"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-inaudible-wound",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "Inaudible Wound",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Regular",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-inaudible-wound.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_Inaudible_Wound.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532607294"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-the-biased-apple",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "The Biased Apple",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Regular",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-the-biased-apple.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_The_Biased_Apple.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532640062"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-loaded-rage",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "Loaded Rage",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Regular",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-loaded-rage.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_Loaded_Rage.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532672830"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-heavy-wings",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "Heavy Wings",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Regular",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-heavy-wings.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_Heavy_Wings.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532705598"
+    },
+    {
+      "id": "zs-series-little-attitude-series-plush-doll-pendant-the-unfading-wild-secret",
+      "collectionId": "zs-series-little-attitude-series-plush-doll-pendant",
+      "name": "The Unfading Wild (Secret)",
+      "series": "Little Attitude Series Plush Doll Pendant",
+      "rarity": "Secret",
+      "image": "/images/zs-series-little-attitude-series-plush-doll-pendant-the-unfading-wild-secret.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Zsiga_Little_Attitude_Series_Plush_Doll_Pendant_The_Unfading_Wild_Secret.jpg?v=1797426438",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/zsiga-little-attitude-series-plush-doll-pendant?variant=55336532738366"
     }
   ]
 }

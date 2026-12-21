@@ -154,7 +154,7 @@
       "image": "/images/jc-bartholomew.webp",
       "sourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/BARM3BR.jpg?v=1683593175",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-musical-pull"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine"
     },
     {
       "id": "jc-espresso-cup",
@@ -176,7 +176,7 @@
       "image": "/images/jc-cloud.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-amusable-cloud",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/A1CL.jpg?v=1609917004",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-storm-cloud"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-musical-pull?variant=53757648896372"
     },
     {
       "id": "jc-timmy-turtle",
@@ -286,7 +286,7 @@
       "image": "/images/jc-animals-munro-scottie-dog.webp",
       "sourceUrl": "https://www.babycubby.com/products/jellycat-munro-scottie-dog",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/products/scottie.jpg?v=1643170251",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-munro-scottie-dog?variant=51975311098228"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-winter-warmer-munro-scottie-dog"
     },
     {
       "id": "jc-animals-birchly-moose",
@@ -561,7 +561,7 @@
       "image": "/images/jc-amuseables-amuseables-birthday-cake.webp",
       "sourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-birthday-cake",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/A2BC__35688.jpg?v=1743182986",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-birthday-cake-key-chain-bag-charm"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-birthday-cake"
     },
     {
       "id": "jc-bashful-animals-bashful-black-cream-puppy",
@@ -1122,7 +1122,7 @@
       "image": "/images/jc-amuseables-amuseables-peanut.webp",
       "sourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-peanut",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/products/A6PE.jpg?v=1682047254",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-peanut-star-student-outfit"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-peanut"
     },
     {
       "id": "jc-amuseables-amuseables-farfalle",
@@ -1155,7 +1155,7 @@
       "image": "/images/jc-animals-ricky-rain-frog.webp",
       "sourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/JellycatRickyRainFrog-Original.jpg?v=1703787718",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog-pouch"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog"
     },
     {
       "id": "jc-amuseables-amuseables-boiled-egg-geek",
@@ -1881,7 +1881,7 @@
       "image": "/images/jc-amuseables-amuseables-bagel.webp",
       "sourceUrl": "https://www.activebaby.ca/products/jellycat-amuseables-bagel",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0787/2387/5042/files/bagel-1.jpg?v=1769626776",
-      "priceSourceUrl": "https://pacifierkids.com/products/amuseable-bagel-by-jellycat"
+      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-amuseables-bagel"
     },
     {
       "id": "jc-amuseables-amuseables-brigitte-brioche",
@@ -1968,7 +1968,7 @@
       "rarity": "Regular",
       "image": "/images/jc-bag-charms-munro-scottie-dog-bag-charm.webp",
       "sourceUrl": "https://us.jellycat.com/",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-munro-scottie-dog?variant=51975311098228",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-winter-warmer-munro-scottie-dog",
       "imageSourceUrl": "https://us.jellycat.com/"
     },
     {
@@ -1991,7 +1991,7 @@
       "image": "/images/jc-smudge-smudge-elephant.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-smudge-elephant-toy",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/SMG2EL_-_Smudge_Elephant.jpg?v=1593527315",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-smudge-elephant-original"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-smudge-littlest-elephant-book"
     },
     {
       "id": "jc-bashful-animals-bashful-rufferty-black-cream-puppy",
@@ -2024,7 +2024,7 @@
       "image": "/images/jc-amuseables-amuseables-jellycat-soccer-ball.webp",
       "sourceUrl": "https://faoschwarz.com/products/amuseables-jellycat-football",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/2284/6393/files/Amuseables-Jellycat-Soccer-Ball-Plush-26845113352279.jpg?v=1778908040",
-      "priceSourceUrl": "https://faoschwarz.com/products/amuseables-jellycat-football"
+      "priceSourceUrl": "https://faoschwarz.com/products/amuseables-usa-soccer-ball-plush"
     },
     {
       "id": "jc-amuseables-amuseables-peach",
@@ -2046,7 +2046,7 @@
       "image": "/images/jc-amuseables-amuseables-sports-warni-yellow-card.webp",
       "sourceUrl": "https://faoschwarz.com/products/amuseables-sports-warni-yellow-card",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/2284/6393/files/Amuseables-Sports-Warni-Yellow-Card-Plush-Plush-27129970720855.png?v=1782276793",
-      "priceSourceUrl": "https://faoschwarz.com/products/amuseables-sports-warni-yellow-card"
+      "priceSourceUrl": "https://www.babesta.com/products/amuseables-sports-warni-yellow-card"
     },
     {
       "id": "jc-amuseables-amuseables-usa-soccer-ball",
@@ -2145,7 +2145,7 @@
       "image": "/images/jc-blossom-bunnies-blossom-petal-bunny.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-blossom-petal-bunny",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/BPM3BM.jpg?v=1753106127",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-blossom-petal-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354121076"
     },
     {
       "id": "jc-bashful-animals-bashful-giraffe",
@@ -2200,7 +2200,7 @@
       "image": "/images/jc-blossom-bunnies-blossom-bloom-bunny.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-blossom-bloom-bunny",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/BPM3BJ.jpg?v=1753105988",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-blossom-bloom-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354219380"
     },
     {
       "id": "jc-animals-percy-penguin",
@@ -2354,7 +2354,7 @@
       "image": "/images/jc-bashful-animals-bashful-lamb.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-bashful-lamb",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/Bashful_lamb.jpg?v=1609917088",
-      "priceSourceUrl": "https://southcoastbabyco.com/products/jellycat-bashful-lamb-comforter"
+      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-bashful-lamb"
     },
     {
       "id": "jc-animals-romi-reindeer",
@@ -2420,7 +2420,7 @@
       "image": "/images/jc-dragons-heart-dragon.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-heart-dragon",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/VAL2DD_ed437600-7a5d-4cca-b734-538c24f0c3f7.jpg?v=1765359578",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-heart-dragon"
+      "priceSourceUrl": "https://faoschwarz.com/products/heart-dragon-plush"
     },
     {
       "id": "jc-animals-otto-sausage-dog",
@@ -2563,7 +2563,7 @@
       "image": "/images/jc-animals-skipson-lamb.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-skipson-lamb-original",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/BAS3LAM_23147d57-4da9-4969-918d-188ce868ddb4.jpg?v=1768560068",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-skipson-lamb-original"
+      "priceSourceUrl": "https://pacifierkids.com/products/skipson-lamb-soother-by-jellycat"
     },
     {
       "id": "jc-smudge-smudge-hippo",
@@ -2772,7 +2772,7 @@
       "image": "/images/jc-animals-eldo-elf.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-eldo-elf",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/files/ELD2E.jpg?v=1758187354",
-      "priceSourceUrl": "https://southcoastbabyco.com/products/jellycat-eldo-elf"
+      "priceSourceUrl": "https://southcoastbabyco.com/products/jellycat-eldo-elf-and-the-patchwork-bashful-bunny-book"
     },
     {
       "id": "jc-dragons-sage-dragon",
@@ -3058,7 +3058,7 @@
       "image": "/images/jc-blossom-bunnies-blossom-blush-bunny-cherry.webp",
       "sourceUrl": "https://www.activebaby.ca/products/jellycat-blossom-blush-bunny-cherry",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0787/2387/5042/files/blossom-cherry.jpg?v=1769627667",
-      "priceSourceUrl": "https://fernandfaunaboutique.com/products/blossom-blush-bunny-cherry?variant=42029020479597"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354153844"
     },
     {
       "id": "jc-animals-odell-octopus-gift-set",
@@ -3322,7 +3322,7 @@
       "image": "/images/jc-bashful-bunnies-bashful-willow-luxe-bunny.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-bashful-willow-luxe-bunny",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/Bashful-Willow-Bunny-Medium-Front.jpg?v=1681890836",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-luxe-bunny-willow-blankie"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-original-bashful-luxe-bunny?variant=45937640505508"
     },
     {
       "id": "jc-animals-sugar-plum-fairy-mouse",
@@ -3399,7 +3399,7 @@
       "image": "/images/jc-blossom-bunnies-blossom-beige-bunny-petal.webp",
       "sourceUrl": "https://www.activebaby.ca/products/jellycat-blossom-beige-bunny-petal",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0787/2387/5042/files/Petal-Blossom.jpg?v=1769627686",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-blossom-beige-bunny-petal-little"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354121076"
     },
     {
       "id": "jc-bashful-bunnies-bashful-rosa-luxe-bunny",
@@ -3410,7 +3410,7 @@
       "image": "/images/jc-bashful-bunnies-bashful-rosa-luxe-bunny.webp",
       "sourceUrl": "https://www.kidly.co.uk/products/jellycat-bashful-rosa-luxe-bunny",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0672/6617/products/Bashful-Rosa-Bunny-Medium-Front.jpg?v=1681890801",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-luxe-bunny-rosa-blankie"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-original-bashful-luxe-bunny?variant=45937640472740"
     },
     {
       "id": "jc-amuseables-amuseables-pammie-palm-tree",
@@ -3531,7 +3531,7 @@
       "image": "/images/jc-bears-bartholomew-bear-fisherman.webp",
       "sourceUrl": "https://www.indigo.ca/products/bartholomew-bear-fisherman",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0655/8980/5233/files/1_5326adfb-cfe7-4feb-ba01-91e51e6267e2.jpg?v=1781305354",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-musical-pull"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine"
     },
     {
       "id": "jc-animals-koi-carp",
@@ -3673,7 +3673,7 @@
       "rarity": "Regular",
       "image": "/images/jc-bashful-animals-bashful-puppy.webp",
       "sourceUrl": "https://us.jellycat.com/",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-black-cream-puppy-original-medium",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-musical-pull?variant=51804016935284",
       "imageSourceUrl": "https://us.jellycat.com/"
     },
     {
@@ -4235,7 +4235,7 @@
       "image": "/images/jc-amuseables-amuseables-coffee-bean.webp",
       "sourceUrl": "https://kolkid.ca/products/amuseable-coffee-bean",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/2131/0515/files/Amuseable_Coffee_Bean.jpg?v=1713392058",
-      "priceSourceUrl": "https://kolkid.ca/products/amuseable-coffee-bean"
+      "priceSourceUrl": "https://fernandfaunaboutique.com/products/amuseables-coffee-bean"
     },
     {
       "id": "jc-amuseables-amuseables-coffee-to-go",
@@ -4245,7 +4245,7 @@
       "rarity": "Regular",
       "image": "/images/jc-amuseables-amuseables-coffee-to-go.webp",
       "sourceUrl": "https://us.jellycat.com/",
-      "priceSourceUrl": "https://kolkid.ca/products/amuseable-coffee-to-go-bag-charm",
+      "priceSourceUrl": "https://pacifierkids.com/products/amuseable-coffee-to-go-bag-charm-by-jellycat",
       "imageSourceUrl": "https://us.jellycat.com/"
     },
     {
@@ -4422,7 +4422,7 @@
       "image": "/images/jc-amuseables-amuseables-happy-boiled-egg.webp",
       "sourceUrl": "https://kolkid.ca/products/amuseable-happy-boiled-egg",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/2131/0515/files/Jellycat_Amuseable_Happy_Boiled_Egg.jpg?v=1736263128",
-      "priceSourceUrl": "https://pacifierkids.com/products/boiledemotiveegg-happybyjellycat"
+      "priceSourceUrl": "https://fernandfaunaboutique.com/products/amuseables-happy-boiled-egg"
     },
     {
       "id": "jc-amuseables-amuseables-holly",
@@ -4552,7 +4552,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Monstera_Plant_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A2RUB",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Monstera%20Plant",
+      "priceSourceUrl": "https://pacifierkids.com/products/amuseables-roses-potted-plant-by-jellycat",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Monstera_Plant_sm.webp"
     },
     {
@@ -4673,7 +4673,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Peanut_Reindeer_-_Large_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A1LPRD",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-peanut-star-student-outfit",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-peanut",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Peanut_Reindeer_-_Large_sm.webp"
     },
     {
@@ -4750,7 +4750,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Potted_Bamboo_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A2PB",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-amuseables-potted-rose",
+      "priceSourceUrl": "https://pacifierkids.com/products/amuseables-roses-potted-plant-by-jellycat",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Potted_Bamboo_sm.webp"
     },
     {
@@ -4915,7 +4915,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Football_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=AS2UKF",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-tennis-ball",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-walston",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Football_sm.webp"
     },
     {
@@ -4958,7 +4958,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Skateboarding_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=AS2SKB",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-tennis-ball",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-walston",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Skateboarding_sm.webp"
     },
     {
@@ -4980,7 +4980,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Strawberry_Original_-_Large_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A2S",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-amuseables-strawberry-roll",
+      "priceSourceUrl": "https://pacifierkids.com/products/amuseables-strawberry-smoothie-by-jellycat",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Strawberry_Original_-_Large_sm.webp"
     },
     {
@@ -5068,7 +5068,7 @@
       "rarity": "Regular",
       "image": "/images/jc-amuseables-amuseables-wedding-cake.webp",
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-birthday-cake-key-chain-bag-charm",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-birthday-cake",
       "imageSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-amuseable-wedding-cake"
     },
     {
@@ -5231,7 +5231,7 @@
       "rarity": "Regular",
       "image": "/images/jc-bears-bartholomew-bear-eggplant.svg",
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-musical-pull",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/MP4BAR__63867.webp?v=1778530098"
     },
     {
@@ -5275,7 +5275,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_Strawberry_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BARM2BST",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-musical-pull",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_Strawberry_sm.webp"
     },
     {
@@ -5561,7 +5561,7 @@
       "rarity": "Special",
       "image": "/images/jc-bashful-bunnies-bashful-luxe-amberley-bunny.svg",
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-luxe-bunny-rosa-blankie",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-original-bashful-luxe-bunny?variant=52032759595380",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/PERSBLNK4WIL_6__38073.jpg?v=1740088477"
     },
     {
@@ -5605,7 +5605,7 @@
       "rarity": "Special",
       "image": "/images/jc-bashful-bunnies-bashful-luxe-bunny-willow.webp",
       "sourceUrl": "https://us.jellycat.com/",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-luxe-bunny-willow-blankie",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-original-bashful-luxe-bunny?variant=45937640505508",
       "imageSourceUrl": "https://us.jellycat.com/"
     },
     {
@@ -5638,7 +5638,7 @@
       "rarity": "Regular",
       "image": "/images/jc-bashful-animals-bashful-navy-puppy.svg",
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-black-cream-puppy-original-medium",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-musical-pull?variant=51804016935284",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/BAH2PUP_4__95747.webp?v=1793290221"
     },
     {
@@ -5705,7 +5705,7 @@
       "image": "/images/jc-bashful-bunnies-bashful-pink-bunny.webp",
       "sourceUrl": "https://kolkid.ca/products/bashful-pink-bunny-original",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/2131/0515/files/htcxl1e3ulbsfqrxtu1b.jpg?v=1764880296",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-tulip-pink-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-soother?variant=51801732743540"
     },
     {
       "id": "jc-bashful-bunnies-bashful-pumpkin-bunny",
@@ -6022,7 +6022,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Blossom_Blush_Bunny_-_Large_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BL2BLU",
-      "priceSourceUrl": "https://fernandfaunaboutique.com/products/blossom-blush-bunny-cherry?variant=42029020479597",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354153844",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Blossom_Blush_Bunny_-_Large_sm.webp"
     },
     {
@@ -6044,7 +6044,7 @@
       "rarity": "Regular",
       "image": "https://jellyjournal.com/assets/images/jellycats/Blossom_Heart_Bunny_-_Blush_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BL6HBB",
-      "priceSourceUrl": "https://fernandfaunaboutique.com/products/blossom-blush-bunny-cherry?variant=42029020479597",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354153844",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Blossom_Heart_Bunny_-_Blush_sm.webp"
     },
     {
@@ -6089,7 +6089,7 @@
       "image": "/images/jc-blossom-bunnies-blossom-silver-bunny-bloom.webp",
       "sourceUrl": "https://www.activebaby.ca/products/jellycat-blossom-silver-bunny-bloom",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0787/2387/5042/files/BPM3BJ__80151.jpg?v=1769627677",
-      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-blossom-silver-bunny-bloom?variant=47381486502114"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354219380"
     },
     {
       "id": "jc-animals-blowzy-belle-sheep",
@@ -7279,7 +7279,7 @@
       "image": "/images/jc-animals-isobel-chihuahua.webp",
       "sourceUrl": "https://www.snugglebugz.ca/products/jellycat-isobel-chihuahua-plush-toy",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0693/0212/4823/files/JL-ISB3CH-Jellycat-Isobel-Chihuahua-WEB_58f3b8a5-70fd-485f-9366-04cd899d1181.png?v=1720113772",
-      "priceSourceUrl": "https://www.snugglebugz.ca/products/jellycat-isobel-chihuahua-plush-toy"
+      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-isobel-chihuahua"
     },
     {
       "id": "jc-animals-jackson-husky",
@@ -9126,7 +9126,7 @@
       "image": "/images/jc-bag-charms-amuseables-coffee-to-go-bag-charm.webp",
       "sourceUrl": "https://kolkid.ca/products/amuseable-coffee-to-go-bag-charm",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/2131/0515/files/Jellycat_Amuseable_Coffee-To-Go_Bag_Charm.jpg?v=1737241739",
-      "priceSourceUrl": "https://kolkid.ca/products/amuseable-coffee-to-go-bag-charm"
+      "priceSourceUrl": "https://pacifierkids.com/products/amuseable-coffee-to-go-bag-charm-by-jellycat"
     },
     {
       "id": "jc-bag-charms-amuseables-cream-heart-bag-charm",
@@ -9213,7 +9213,7 @@
       "rarity": "Regular",
       "image": "/images/jc-bag-charms-amuseables-sports-tennis-bag-charm.svg",
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-tennis-ball",
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-table-tennis",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/download-2024-12-31T140841.975.jpg?v=1735679504"
     },
     {
@@ -9817,7 +9817,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/BartholomewBearWithPresent.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BARM3PRE",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/BartholomewBearWithPresent.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-musical-pull"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine"
     },
     {
       "id": "jc-animals-edward-elephant-the-white-company-exclusive",
@@ -10202,7 +10202,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/BabyBlossomSilverBunny.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BLSB6BS",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/BabyBlossomSilverBunny.webp",
-      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-blossom-silver-bunny-bloom?variant=47381486502114"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354219380"
     },
     {
       "id": "jc-bashful-bunnies-bashful-lemon-bunny",
@@ -11423,7 +11423,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/FlowerBashfulLamb.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS6LAT",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/FlowerBashfulLamb.webp",
-      "priceSourceUrl": "https://southcoastbabyco.com/products/jellycat-bashful-lamb-comforter"
+      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-bashful-lamb"
     },
     {
       "id": "jc-animals-cordy-roy-elephant",
@@ -12281,7 +12281,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/GrowlstonGargoyle.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=GAR3GYL",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/GrowlstonGargoyle.webp",
-      "priceSourceUrl": "https://southcoastbabyco.com/products/jellycat-growlston-gargoyle"
+      "priceSourceUrl": "https://fernandfaunaboutique.com/products/growlston-gargoyle"
     },
     {
       "id": "jc-animals-rufferty-puppy-wizard",
@@ -14173,7 +14173,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Mediumblossomsilverbunny2014.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BL3BS",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Mediumblossomsilverbunny2014.webp",
-      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-blossom-silver-bunny-bloom?variant=47381486502114"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354219380"
     },
     {
       "id": "jc-animals-dainty-dog-cream",
@@ -15988,7 +15988,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/munro_scottie_dog_junior.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=MUN6JSD",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/munro_scottie_dog_junior.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-munro-scottie-dog?variant=51975311098228"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-winter-warmer-munro-scottie-dog"
     },
     {
       "id": "jc-amuseables-amuseables-codhi-californian-roll",
@@ -16098,7 +16098,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/BB_Dusty_pink_medium.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS3DUSTP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/BB_Dusty_pink_medium.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-tulip-pink-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-soother?variant=51801732743540"
     },
     {
       "id": "jc-amuseables-amuseables-football-canada",
@@ -17330,7 +17330,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Pink_Bashful_Mouse_Small.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASS6PM",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Pink_Bashful_Mouse_Small.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-tulip-pink-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-soother?variant=51801732743540"
     },
     {
       "id": "jc-animals-chi-chi-bunny-beige",
@@ -17880,7 +17880,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Smiling.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=RR3FCON",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Smiling.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog-pouch"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog"
     },
     {
       "id": "jc-bears-bartholomew-bear-bouffant",
@@ -17891,7 +17891,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_Bouffant.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAR3LH",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_Bouffant.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-musical-pull"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine"
     },
     {
       "id": "jc-bears-shaggy-baggy-bear",
@@ -20168,7 +20168,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Blossom_Beige_Bunny_-_Large_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BL2BB",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Blossom_Beige_Bunny_-_Large_sm.webp",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-blossom-bea-beige-bunny-1"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354121076"
     },
     {
       "id": "jc-animals-fancy-flamingo",
@@ -20520,7 +20520,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Chambray_Puppy_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAL2CHP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Chambray_Puppy_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-black-cream-puppy-original-medium"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-musical-pull?variant=51804016935284"
     },
     {
       "id": "jc-animals-puffles-panda",
@@ -21884,7 +21884,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Petal_Bunny_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=PEB4B",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Petal_Bunny_sm.webp",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-blossom-petal-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354121076"
     },
     {
       "id": "jc-animals-skandoodle-unicorn",
@@ -22566,7 +22566,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Tulip_Puppy_-_Medium_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BA3TUP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Tulip_Puppy_-_Medium_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-tulip-pink-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-musical-pull?variant=51804016935284"
     },
     {
       "id": "jc-animals-bobtail-bunny-pink",
@@ -23061,7 +23061,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_Cardholder_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAR2CARDH",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_Cardholder_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-musical-pull"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine"
     },
     {
       "id": "jc-animals-ricky-rain-frog-cardholder",
@@ -23072,7 +23072,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Cardholder_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=RRF1CARDH",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Cardholder_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog-pouch"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog"
     },
     {
       "id": "jc-bag-charms-bashful-luxe-amberley-bunny-keyring",
@@ -23094,7 +23094,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Keyring_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=RRF6K",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Keyring_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog-pouch"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog"
     },
     {
       "id": "jc-bag-charms-timmy-turtle-keyring",
@@ -23215,7 +23215,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Blossom_Bunny_-_Silver_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BLT6S",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Blossom_Bunny_-_Silver_sm.webp",
-      "priceSourceUrl": "https://www.activebaby.ca/products/jellycat-blossom-silver-bunny-bloom?variant=47381486502114"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354219380"
     },
     {
       "id": "jc-blossom-bunnies-blossom-bunny-beige",
@@ -23226,7 +23226,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Blossom_Bunny_-_Beige_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BLT6B",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Blossom_Bunny_-_Beige_sm.webp",
-      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-blossom-bea-beige-bunny-1"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354121076"
     },
     {
       "id": "jc-smudge-smudge-bunny-cream",
@@ -23501,7 +23501,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Pink_Bunny_Dummy_Holder_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=DH4BP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Pink_Bunny_Dummy_Holder_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-tulip-pink-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-soother?variant=51801732743540"
     },
     {
       "id": "jc-animals-stella-bunny",
@@ -24183,7 +24183,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Boing_Ball_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A6BB",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Boing_Ball_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-tennis-ball"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-disco-ball-key-chain-bag-charm"
     },
     {
       "id": "jc-bag-charms-amuseables-chilli-pepper-bag-charm",
@@ -25800,7 +25800,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Wintertime_Munro_Scottie_Dog_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=MUN3WSD",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Wintertime_Munro_Scottie_Dog_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-munro-scottie-dog?variant=51975311098228"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-winter-warmer-munro-scottie-dog"
     },
     {
       "id": "jc-animals-pompom-dazzle",
@@ -26702,7 +26702,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Hippo_-_Pink_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAS3HIPP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Hippo_-_Pink_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-tulip-pink-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-soother?variant=51801732743540"
     },
     {
       "id": "jc-bashful-animals-bashful-joey-kangaroo",
@@ -30937,7 +30937,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Greyface_Lamb_-_Baby_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAB6GFL",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Greyface_Lamb_-_Baby_sm.webp",
-      "priceSourceUrl": "https://southcoastbabyco.com/products/jellycat-bashful-lamb-comforter"
+      "priceSourceUrl": "https://www.kidly.co.uk/products/jellycat-bashful-lamb"
     },
     {
       "id": "jc-bashful-animals-bashful-phoebe",
@@ -31894,7 +31894,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Yummy_Bunny_-_Mint_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=YUM6MINB",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Yummy_Bunny_-_Mint_sm.webp",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-yummy-bunny-mint"
+      "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-yummy-bunny-plush-toy?variant=45900070912294"
     },
     {
       "id": "jc-bashful-bunnies-bashful-saffron-bunny",
@@ -34182,7 +34182,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Snake_Plant_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A2SP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Snake_Plant_sm.webp",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Snake%20Plant"
+      "priceSourceUrl": "https://pacifierkids.com/products/amuseables-roses-potted-plant-by-jellycat"
     },
     {
       "id": "jc-amuseables-amuseables-dragon-tree",
@@ -35139,7 +35139,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Macaron_Raspberry_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A6MP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseable_Macaron_Raspberry_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-mona-macaron"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-may-macaron"
     },
     {
       "id": "jc-animals-brigitte-rabbit",
@@ -35304,7 +35304,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Yellow_Chick_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=AC6Y",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Yellow_Chick_sm.webp",
-      "priceSourceUrl": "https://faoschwarz.com/products/amuseables-sports-warni-yellow-card"
+      "priceSourceUrl": "https://www.babesta.com/products/amuseables-sports-warni-yellow-card"
     },
     {
       "id": "jc-amuseables-amuseables-chick-cream",
@@ -35744,7 +35744,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_%27Cupcake%27_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BARM25CM",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_%27Cupcake%27_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-musical-pull"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine"
     },
     {
       "id": "jc-bears-liberty-bartholomew-bear-elysian-day",
@@ -36305,7 +36305,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_May_Macaron2_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A6MACL",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_May_Macaron2_sm.webp",
-      "priceSourceUrl": "https://fernandfaunaboutique.com/products/amuseables-may-macaron"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-may-macaron"
     },
     {
       "id": "jc-amuseables-amuseables-tulip",
@@ -36448,7 +36448,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Pistachio_Macaron_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A6MG",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Pistachio_Macaron_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-horatio-pistachio"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-may-macaron"
     },
     {
       "id": "jc-amuseables-amuseables-chocolate-macaron",
@@ -36459,7 +36459,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Chocolate_Macaron_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=A6MC",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Chocolate_Macaron_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-mona-macaron"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-may-macaron"
     },
     {
       "id": "jc-animals-flumpie-pig",
@@ -37713,7 +37713,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Yummy_Bunny_-_Pink_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=YUM6BTP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Yummy_Bunny_-_Pink_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-tulip-pink-bunny"
+      "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-yummy-bunny-plush-toy?variant=45900070977830"
     },
     {
       "id": "jc-animals-yummy-bunny-lavender",
@@ -39033,7 +39033,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Bag_Charm_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=RR4BCF",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Bag_Charm_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog-pouch"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-ricky-rain-frog"
     },
     {
       "id": "jc-amuseables-amuseables-boiled-egg-scuba-outfit",
@@ -39506,7 +39506,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Coffee_Bean_Bag_Charm_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=ACB4BC",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Coffee_Bean_Bag_Charm_sm.webp",
-      "priceSourceUrl": "https://kolkid.ca/products/amuseable-coffee-to-go-bag-charm"
+      "priceSourceUrl": "https://pacifierkids.com/products/amuseable-coffee-to-go-bag-charm-by-jellycat"
     },
     {
       "id": "jc-animals-lolly-sugar-glider",
@@ -39517,7 +39517,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Lolly_Sugar_Glider_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=SUG3G",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Lolly_Sugar_Glider_sm.webp",
-      "priceSourceUrl": "https://www.snugglebugz.ca/products/jellycat-lolly-sugar-glider-plush-toy"
+      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-lolly-sugar-glider"
     },
     {
       "id": "jc-animals-swinley-boar",
@@ -39528,7 +39528,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Swinley_Boar_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=W3BOR",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Swinley_Boar_sm.webp",
-      "priceSourceUrl": "https://www.snugglebugz.ca/products/jellycat-swinley-boar-plush-toy"
+      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-swinley-boar"
     },
     {
       "id": "jc-animals-allexi-alligator",
@@ -39781,7 +39781,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Personalised_Bashful_Pink_Bunny_Medium_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=PERSBAS4BP",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Personalised_Bashful_Pink_Bunny_Medium_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-tulip-pink-bunny"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-soother?variant=51801732743540"
     },
     {
       "id": "jc-bashful-bunnies-personalised-bashful-lilac-bunny",
@@ -39869,7 +39869,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Bashful_Luxe_Bunny_Rosa_-_Huge2_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BAH2ROS",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Luxe_Bunny_Rosa_-_Huge2_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bashful-luxe-bunny-rosa-blankie"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-original-bashful-luxe-bunny?variant=45937640472740"
     },
     {
       "id": "jc-animals-lottie-bunny-bedtime",
@@ -40881,7 +40881,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Surfboard_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=AS2SF",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Surfboard_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-tennis-ball"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-walston"
     },
     {
       "id": "jc-bashful-bunnies-bashful-luxe-bunny-juniper-with-personalised-cream-jumper",
@@ -41409,7 +41409,7 @@
       "image": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Kettlebell_sm.webp",
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=AS2KET",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Kettlebell_sm.webp",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-tennis-ball"
+      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-walston"
     },
     {
       "id": "jc-animals-jesse-snowman",

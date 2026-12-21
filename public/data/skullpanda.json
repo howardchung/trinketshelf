@@ -1,6 +1,30 @@
 {
   "collections": [
     {
+      "id": "sp-series-castle-reverie-series-blocks",
+      "name": "Skullpanda · Castle Reverie Series Blocks",
+      "shortName": "Castle Reverie Series Blocks",
+      "subtitle": "Blind Box Series (4 figures)",
+      "releaseDate": "2026-12-15",
+      "maker": "POP MART",
+      "accent": "#7C65B8",
+      "accentSoft": "#F1EEFA",
+      "accentText": "#4D3885",
+      "emoji": "🌙"
+    },
+    {
+      "id": "sp-series-hey-tea-series",
+      "name": "Skullpanda · × Hey Tea Series",
+      "shortName": "× Hey Tea Series",
+      "subtitle": "Blind Box Series (4 figures)",
+      "releaseDate": "2026-12-15",
+      "maker": "POP MART",
+      "accent": "#7C65B8",
+      "accentSoft": "#F1EEFA",
+      "accentText": "#4D3885",
+      "emoji": "🌙"
+    },
+    {
       "id": "sp-plush-l-impressionnisme-series-plush-pendant",
       "name": "Skullpanda · L'impressionnisme Series Plush Pendant",
       "shortName": "L'impressionnisme Series Plush Pendant",
@@ -4950,6 +4974,94 @@
       "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-sunlight-wanderer-plush-doll-pendant",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Sunlight_Wanderer_Plush_Doll_Pendant_1.jpg?v=1794051316",
       "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-sunlight-wanderer-plush-doll-pendant"
+    },
+    {
+      "id": "sp-series-hey-tea-series-ceramic-cup-cup-sleeve",
+      "collectionId": "sp-series-hey-tea-series",
+      "name": "Ceramic Cup & Cup Sleeve",
+      "series": "× Hey Tea Series",
+      "rarity": "Regular",
+      "image": "/images/sp-series-hey-tea-series-ceramic-cup-cup-sleeve.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-hey-tea-series",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Hey_Tea_Series_Ceramic_Cup_Cup_Sleeve.jpg?v=1797340808",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-hey-tea-series?variant=55329339146558"
+    },
+    {
+      "id": "sp-series-hey-tea-series-plush-fridge-magnet-brown",
+      "collectionId": "sp-series-hey-tea-series",
+      "name": "Plush Fridge Magnet Brown",
+      "series": "× Hey Tea Series",
+      "rarity": "Regular",
+      "image": "/images/sp-series-hey-tea-series-plush-fridge-magnet-brown.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-hey-tea-series",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Hey_Tea_Series_Plush_Fridge_Magnet_Brown.jpg?v=1797340808",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-hey-tea-series?variant=55329339179326"
+    },
+    {
+      "id": "sp-series-hey-tea-series-plush-fridge-magnet-black",
+      "collectionId": "sp-series-hey-tea-series",
+      "name": "Plush Fridge Magnet Black",
+      "series": "× Hey Tea Series",
+      "rarity": "Regular",
+      "image": "/images/sp-series-hey-tea-series-plush-fridge-magnet-black.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-hey-tea-series",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Hey_Tea_Series_Plush_Fridge_Magnet_Black.jpg?v=1797340808",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-hey-tea-series?variant=55329339212094"
+    },
+    {
+      "id": "sp-series-hey-tea-series-sticker",
+      "collectionId": "sp-series-hey-tea-series",
+      "name": "Sticker",
+      "series": "× Hey Tea Series",
+      "rarity": "Regular",
+      "image": "/images/sp-series-hey-tea-series-sticker.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-hey-tea-series",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Hey_Tea_Series_Sticker.jpg?v=1797340808",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-hey-tea-series?variant=55329339244862"
+    },
+    {
+      "id": "sp-series-castle-reverie-series-blocks-moonveil-castle",
+      "collectionId": "sp-series-castle-reverie-series-blocks",
+      "name": "Moonveil Castle",
+      "series": "Castle Reverie Series Blocks",
+      "rarity": "Regular",
+      "image": "/images/sp-series-castle-reverie-series-blocks-moonveil-castle.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-castle-reverie-series-blocks",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Castle_Reverie_Series_Blocks_Moonveil_Castle.jpg?v=1797425641",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-castle-reverie-series-blocks?variant=55336509702462"
+    },
+    {
+      "id": "sp-series-castle-reverie-series-blocks-moonshadow-rift",
+      "collectionId": "sp-series-castle-reverie-series-blocks",
+      "name": "Moonshadow Rift",
+      "series": "Castle Reverie Series Blocks",
+      "rarity": "Regular",
+      "image": "/images/sp-series-castle-reverie-series-blocks-moonshadow-rift.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-castle-reverie-series-blocks",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Castle_Reverie_Series_Blocks_Moonshadow_Rift.jpg?v=1797425641",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-castle-reverie-series-blocks?variant=55336509735230"
+    },
+    {
+      "id": "sp-series-castle-reverie-series-blocks-roseheart-garden",
+      "collectionId": "sp-series-castle-reverie-series-blocks",
+      "name": "Roseheart Garden",
+      "series": "Castle Reverie Series Blocks",
+      "rarity": "Regular",
+      "image": "/images/sp-series-castle-reverie-series-blocks-roseheart-garden.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-castle-reverie-series-blocks",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Castle_Reverie_Series_Blocks_Roseheart_Garden.jpg?v=1797425641",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-castle-reverie-series-blocks?variant=55336509767998"
+    },
+    {
+      "id": "sp-series-castle-reverie-series-blocks-moonveil-castle-secret",
+      "collectionId": "sp-series-castle-reverie-series-blocks",
+      "name": "Moonveil Castle (Secret)",
+      "series": "Castle Reverie Series Blocks",
+      "rarity": "Secret",
+      "image": "/images/sp-series-castle-reverie-series-blocks-moonveil-castle-secret.webp",
+      "sourceUrl": "https://arttoyfamilia.com/products/skullpanda-castle-reverie-series-blocks",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0866/2535/4046/files/Popmart_Skullpanda_Castle_Reverie_Series_Blocks.jpg?v=1797425666",
+      "priceSourceUrl": "https://arttoyfamilia.com/products/skullpanda-castle-reverie-series-blocks?variant=55351482908990"
     }
   ]
 }
