@@ -107,7 +107,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add public/data/ public/images/ public/sw.js
-            git commit -m "chore: weekly catalog & price refresh [skip ci]"
+            git commit -m "chore: weekly catalog & price refresh"
             git push origin HEAD:main
           else
             echo "No catalog or price changes to commit."
