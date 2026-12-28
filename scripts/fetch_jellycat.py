@@ -106,11 +106,12 @@ def main() -> None:
                             pass
                 upgraded += 1
 
+    queued_ids = {iid for iid, _ in tasks}
     repaired = 0
     for it in jc["items"]:
         img_rel = it.get("image", "")
         src = it.get("imageSourceUrl", "")
-        if img_rel.startswith("/images/") and img_rel.endswith(".webp") and src.startswith("http"):
+        if it["id"] not in queued_ids and img_rel.startswith("/images/") and img_rel.endswith(".webp") and src.startswith("http"):
             img_path = PROJECT_ROOT / "public" / img_rel.lstrip("/")
             if not img_path.is_file() or args.refresh_images:
                 tasks.append((it["id"], src))

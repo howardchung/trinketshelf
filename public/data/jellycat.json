@@ -4502,16 +4502,6 @@
       "imageSourceUrl": "https://us.jellycat.com/"
     },
     {
-      "id": "jc-amuseables-amuseables-marin-chocolate-milkshake",
-      "collectionId": "jc-amuseables",
-      "name": "Amuseables Marin Chocolate Milkshake",
-      "series": "Amuseables",
-      "rarity": "Regular",
-      "image": "/images/jc-amuseables-amuseables-marin-chocolate-milkshake.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Marin%20Chocolate%20Milkshake"
-    },
-    {
       "id": "jc-amuseables-amuseables-mia-macaron",
       "collectionId": "jc-amuseables",
       "name": "Amuseables Mia Macaron",
@@ -4935,9 +4925,10 @@
       "name": "Amuseables Sports Ice Hockey Puck",
       "series": "Amuseables",
       "rarity": "Regular",
-      "image": "/images/jc-amuseables-amuseables-sports-ice-hockey-puck.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Sports%20Ice%20Hockey%20Puck"
+      "image": "/images/jc-amuseables-amuseables-sports-ice-hockey-puck.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Sports%20Ice%20Hockey%20Puck",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Ice_Hockey_Puck_sm.webp"
     },
     {
       "id": "jc-amuseables-amuseables-sports-rugby-ball",
@@ -5044,10 +5035,10 @@
       "name": "Amuseables Tomato",
       "series": "Amuseables",
       "rarity": "Regular",
-      "image": "/images/jc-amuseables-amuseables-tomato.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-amuseables-amuseables-tomato.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Tomato",
-      "imageSourceUrl": null
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Tomato_sm.webp"
     },
     {
       "id": "jc-amuseables-amuseables-tulip-pot",
@@ -5077,9 +5068,10 @@
       "name": "Amuseables Yule Log",
       "series": "Amuseables",
       "rarity": "Regular",
-      "image": "/images/jc-amuseables-amuseables-yule-log.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Yule%20Log"
+      "image": "/images/jc-amuseables-amuseables-yule-log.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Amuseables%20Yule%20Log",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Yule_Log_sm.webp"
     },
     {
       "id": "jc-animals-andie-axolotl",
@@ -5098,9 +5090,10 @@
       "name": "Anoraknid Black Spider",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-anoraknid-black-spider.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Anoraknid%20Black%20Spider"
+      "image": "/images/jc-animals-anoraknid-black-spider.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Anoraknid%20Black%20Spider",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Anoraknid_Black_Spider_sm.webp"
     },
     {
       "id": "jc-animals-archibald-elephant",
@@ -5229,10 +5222,10 @@
       "name": "Bartholomew Bear Eggplant",
       "series": "Bears & Bartholomew",
       "rarity": "Regular",
-      "image": "/images/jc-bears-bartholomew-bear-eggplant.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-bears-bartholomew-bear-eggplant.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-alpine",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/MP4BAR__63867.webp?v=1778530098"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_Aubergine_sm.webp"
     },
     {
       "id": "jc-bears-bartholomew-bear-heartthrob",
@@ -5262,10 +5255,10 @@
       "name": "Bartholomew Bear Winter Pyjamas",
       "series": "Bears & Bartholomew",
       "rarity": "Regular",
-      "image": "/images/jc-bears-bartholomew-bear-winter-pyjamas.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-bears-bartholomew-bear-winter-pyjamas.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-bartholomew-bear-jr-winter-warmer-decoration",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/BARS6DE_4__02283.webp?v=1793134321"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bartholomew_Bear_Winter_Pyjamas_sm.webp"
     },
     {
       "id": "jc-bears-bartholomew-bear-strawberry",
@@ -5559,10 +5552,10 @@
       "name": "Bashful Luxe Amberley Bunny",
       "series": "Bashful Bunnies",
       "rarity": "Special",
-      "image": "/images/jc-bashful-bunnies-bashful-luxe-amberley-bunny.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-bashful-bunnies-bashful-luxe-amberley-bunny.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-original-bashful-luxe-bunny?variant=52032759595380",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/PERSBLNK4WIL_6__38073.jpg?v=1740088477"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Luxe_Amberley_Bunny_sm.webp"
     },
     {
       "id": "jc-bashful-bunnies-bashful-luxe-bunny-azure",
@@ -5581,10 +5574,10 @@
       "name": "Bashful Luxe Bunny Juniper",
       "series": "Bashful Bunnies",
       "rarity": "Special",
-      "image": "/images/jc-bashful-bunnies-bashful-luxe-bunny-juniper.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-bashful-bunnies-bashful-luxe-bunny-juniper.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-original-bashful-luxe-bunny?variant=45924401152164",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/BAS3JUN__13464.jpg?v=1765210202"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Luxe_Bunny_Juniper2_sm.webp"
     },
     {
       "id": "jc-bashful-bunnies-bashful-luxe-bunny-luna",
@@ -5629,17 +5622,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BASS6MOSS",
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-bashful-bunny?variant=45021825269924",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Bashful_Moss_Bunny_-_Tiny_sm.webp"
-    },
-    {
-      "id": "jc-bashful-animals-bashful-navy-puppy",
-      "collectionId": "jc-bashful-animals",
-      "name": "Bashful Navy Puppy",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "/images/jc-bashful-animals-bashful-navy-puppy.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-musical-pull?variant=51804016935284",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/BAH2PUP_4__95747.webp?v=1793290221"
     },
     {
       "id": "jc-bashful-bunnies-bashful-nutmeg-bunny",
@@ -5944,9 +5926,10 @@
       "name": "Birdling Goldfinch",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-birdling-goldfinch.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Birdling%20Goldfinch"
+      "image": "/images/jc-animals-birdling-goldfinch.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Birdling%20Goldfinch",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Birdling_Goldfinch_sm.webp"
     },
     {
       "id": "jc-animals-birdling-hummingbird",
@@ -6026,17 +6009,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Blossom_Blush_Bunny_-_Large_sm.webp"
     },
     {
-      "id": "jc-blossom-bunnies-blossom-heart-bunny",
-      "collectionId": "jc-blossom-bunnies",
-      "name": "Blossom Heart Bunny",
-      "series": "Blossom Bunnies",
-      "rarity": "Regular",
-      "image": "/images/jc-blossom-bunnies-blossom-heart-bunny.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.babycubby.com/products/jellycat-original-bashful-bunny?variant=45021825368228",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/BL3CHE-Bashful-Cherry-Blossom-Bu.jpg?v=1724117355"
-    },
-    {
       "id": "jc-blossom-bunnies-blossom-heart-blush-bunny",
       "collectionId": "jc-blossom-bunnies",
       "name": "Blossom Heart Blush Bunny",
@@ -6046,17 +6018,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=BL6HBB",
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-seasonal-original-blossom-bunny?variant=51726354153844",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Blossom_Heart_Bunny_-_Blush_sm.webp"
-    },
-    {
-      "id": "jc-blossom-bunnies-blossom-heart-tulip-bunny",
-      "collectionId": "jc-blossom-bunnies",
-      "name": "Blossom Heart Tulip Bunny",
-      "series": "Blossom Bunnies",
-      "rarity": "Regular",
-      "image": "/images/jc-blossom-bunnies-blossom-heart-tulip-bunny.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-bashful-tulip-bunny-medium",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0733/5785/files/jellycat-bashful-blossom-tulip-bunny-medium-soft-toy-jellycat-926526.jpg?v=1707718139"
     },
     {
       "id": "jc-blossom-bunnies-blossom-jasmine-bunny",
@@ -6295,9 +6256,10 @@
       "name": "Christmas Grizzo",
       "series": "Animals & Friends",
       "rarity": "Special",
-      "image": "/images/jc-animals-christmas-grizzo.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Christmas%20Grizzo"
+      "image": "/images/jc-animals-christmas-grizzo.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Christmas%20Grizzo",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Christmas_Grizzo_sm.webp"
     },
     {
       "id": "jc-animals-christmas-jellycat-jack",
@@ -6327,9 +6289,10 @@
       "name": "Cizi Snake",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-cizi-snake.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Cizi%20Snake"
+      "image": "/images/jc-animals-cizi-snake.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Cizi%20Snake",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Cizi_Snake_sm.webp"
     },
     {
       "id": "jc-animals-clemmie-clam",
@@ -6486,16 +6449,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Cuddlebud_Morgan_Mole_sm.webp"
     },
     {
-      "id": "jc-animals-curvie-pig-curvie-sheep-dog",
-      "collectionId": "jc-animals",
-      "name": "Curvie Pig Curvie Sheep Dog",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-curvie-pig-curvie-sheep-dog.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Curvie%20Pig%20Curvie%20Sheep%20Dog"
-    },
-    {
       "id": "jc-animals-cyril-sloth",
       "collectionId": "jc-animals",
       "name": "Cyril Sloth",
@@ -6589,9 +6542,10 @@
       "name": "Delano Dorado FIsh",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-delano-dorado-fish.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Delano%20Dorado%20FIsh"
+      "image": "/images/jc-animals-delano-dorado-fish.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Delano%20Dorado%20FIsh",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Delano_Dorado_Fish_sm.webp"
     },
     {
       "id": "jc-animals-delia-duck",
@@ -6647,26 +6601,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=EBS3BR",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Edward%20Bear",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Edward_Bear_-_Small_sm.webp"
-    },
-    {
-      "id": "jc-animals-escargot-pink",
-      "collectionId": "jc-animals",
-      "name": "Escargot Pink",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-escargot-pink.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Escargot%20Pink"
-    },
-    {
-      "id": "jc-animals-escargot-purple",
-      "collectionId": "jc-animals",
-      "name": "Escargot Purple",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-escargot-purple.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Escargot%20Purple"
     },
     {
       "id": "jc-animals-evelyn-swan",
@@ -6845,24 +6779,15 @@
       "priceSourceUrl": "https://kolkid.ca/products/fluffy-whale"
     },
     {
-      "id": "jc-animals-flumpy-frog",
-      "collectionId": "jc-animals",
-      "name": "Flumpy Frog",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-flumpy-frog.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Flumpy%20Frog"
-    },
-    {
       "id": "jc-bears-forest-fauna-bear",
       "collectionId": "jc-bears",
       "name": "Forest Fauna Bear",
       "series": "Bears & Bartholomew",
       "rarity": "Regular",
-      "image": "/images/jc-bears-forest-fauna-bear.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Forest%20Fauna%20Bear"
+      "image": "/images/jc-bears-forest-fauna-bear.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Forest%20Fauna%20Bear",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Forest_Fauna_Bear_sm.webp"
     },
     {
       "id": "jc-animals-forest-fauna-frog",
@@ -7096,16 +7021,6 @@
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Harper_Pup_sm.webp"
     },
     {
-      "id": "jc-animals-harley-hammerhead",
-      "collectionId": "jc-animals",
-      "name": "Harley Hammerhead",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-harley-hammerhead.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Harley%20Hammerhead"
-    },
-    {
       "id": "jc-bears-harvey-bear",
       "collectionId": "jc-bears",
       "name": "Harvey Bear",
@@ -7287,9 +7202,10 @@
       "name": "Jackson Husky",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-jackson-husky.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Jackson%20Husky"
+      "image": "/images/jc-animals-jackson-husky.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Jackson%20Husky",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Jackson_Husky_sm.webp"
     },
     {
       "id": "jc-animals-jellycat-head-giant",
@@ -7319,9 +7235,10 @@
       "name": "Jollipop Panda",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-jollipop-panda.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Jollipop%20Panda"
+      "image": "/images/jc-animals-jollipop-panda.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Jollipop%20Panda",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Jollipop_Panda_sm.webp"
     },
     {
       "id": "jc-animals-jollipop-puppy",
@@ -7329,9 +7246,10 @@
       "name": "Jollipop Puppy",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-jollipop-puppy.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Jollipop%20Puppy"
+      "image": "/images/jc-animals-jollipop-puppy.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Jollipop%20Puppy",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Jollipop_Puppy_sm.webp"
     },
     {
       "id": "jc-animals-junglie-monkey",
@@ -7354,16 +7272,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=KAR4K",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-kara-kangaroo",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Kara_Kangaroo_-_Small_sm.webp"
-    },
-    {
-      "id": "jc-animals-kitten-caboodle",
-      "collectionId": "jc-animals",
-      "name": "Kitten Caboodle",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-kitten-caboodle.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Kitten%20Caboodle"
     },
     {
       "id": "jc-animals-lachlan-sad-rat",
@@ -7745,9 +7653,10 @@
       "name": "Merrick Moose",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-merrick-moose.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Merrick%20Moose"
+      "image": "/images/jc-animals-merrick-moose.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Merrick%20Moose",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Merrick_Moose_sm.webp"
     },
     {
       "id": "jc-animals-merry-mouse",
@@ -7843,10 +7752,10 @@
       "name": "Munro Scottie Dog 'Love You'",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-munro-scottie-dog-love-you.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-animals-munro-scottie-dog-love-you.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-munro-dog-holding-rose",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0733/5785/files/jellycat-munro-dog-holding-rose-soft-toy-jellycat-171248.jpg?v=1732863359"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Munro_Scottie_Dog_%27Love_You%27_sm.webp"
     },
     {
       "id": "jc-animals-myrtle-hippopotamus",
@@ -7854,9 +7763,10 @@
       "name": "Myrtle Hippopotamus",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-myrtle-hippopotamus.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Myrtle%20Hippopotamus"
+      "image": "/images/jc-animals-myrtle-hippopotamus.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Myrtle%20Hippopotamus",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Myrtle_Hippopotamus_sm.webp"
     },
     {
       "id": "jc-animals-napping-nipper-cat",
@@ -8062,10 +7972,10 @@
       "name": "Pippa Black Labrador",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-pippa-black-labrador.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-animals-pippa-black-labrador.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-winter-warmer-pippa-black-labrador",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0733/5785/products/preorder-jellycat-winter-warmer-pippa-black-labrador-soft-toy-jellycat-295705.jpg?v=1693496569"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Pippa_Black_Labrador_sm.webp"
     },
     {
       "id": "jc-animals-pongo-orangutan",
@@ -8084,9 +7994,10 @@
       "name": "Quaxy Elephant",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-quaxy-elephant.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Quaxy%20Elephant"
+      "image": "/images/jc-animals-quaxy-elephant.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Quaxy%20Elephant",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Quaxy_Elephant_sm.webp"
     },
     {
       "id": "jc-animals-quaxy-pig",
@@ -8149,9 +8060,10 @@
       "name": "Ricky Rainfrog Headphones",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-ricky-rainfrog-headphones.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Ricky%20Rainfrog%20Headphones"
+      "image": "/images/jc-animals-ricky-rainfrog-headphones.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Ricky%20Rainfrog%20Headphones",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Headphones_sm.webp"
     },
     {
       "id": "jc-animals-ricky-rain-frog-rubber-ring",
@@ -8163,16 +8075,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=RR3FR",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-ricky-rain-frog-rubber-ring",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Rubber_Ring_sm.webp"
-    },
-    {
-      "id": "jc-animals-ricky-rainfrog-vampire",
-      "collectionId": "jc-animals",
-      "name": "Ricky Rainfrog Vampire",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-ricky-rainfrog-vampire.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Ricky%20Rainfrog%20Vampire"
     },
     {
       "id": "jc-animals-riley-razor-fish",
@@ -8433,9 +8335,10 @@
       "name": "Sheldon Shrimp",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-sheldon-shrimp.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Sheldon%20Shrimp"
+      "image": "/images/jc-animals-sheldon-shrimp.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Sheldon%20Shrimp",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Sheldon_Shrimp_sm.webp"
     },
     {
       "id": "jc-animals-sigmund-seal",
@@ -8597,9 +8500,10 @@
       "name": "Spindleshanks Spider",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-spindleshanks-spider.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Spindleshanks%20Spider"
+      "image": "/images/jc-animals-spindleshanks-spider.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Spindleshanks%20Spider",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Spindleshanks_Spider_sm.webp"
     },
     {
       "id": "jc-animals-spooky-greta-gremlin",
@@ -8607,9 +8511,10 @@
       "name": "Spooky Greta Gremlin",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-spooky-greta-gremlin.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Spooky%20Greta%20Gremlin"
+      "image": "/images/jc-animals-spooky-greta-gremlin.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Spooky%20Greta%20Gremlin",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Spooky_Greta_Gremlin_sm.webp"
     },
     {
       "id": "jc-animals-spookipaws-cat",
@@ -8617,9 +8522,10 @@
       "name": "Spookipaws Cat",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-spookipaws-cat.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Spookipaws%20Cat"
+      "image": "/images/jc-animals-spookipaws-cat.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Spookipaws%20Cat",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Spookipaws_Cat_sm.webp"
     },
     {
       "id": "jc-animals-stanley-stick-insect",
@@ -8649,9 +8555,10 @@
       "name": "Stevie Snake",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-stevie-snake.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Stevie%20Snake"
+      "image": "/images/jc-animals-stevie-snake.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Stevie%20Snake",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Stevie_Snake_sm.webp"
     },
     {
       "id": "jc-animals-sweater-french-bulldog-purple",
@@ -8663,16 +8570,6 @@
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-sweater-french-bulldog-purple",
       "imageSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-sweater-french-bulldog-purple"
-    },
-    {
-      "id": "jc-animals-sweater-sausage-dog",
-      "collectionId": "jc-animals",
-      "name": "Sweater Sausage Dog",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-sweater-sausage-dog.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Sweater%20Sausage%20Dog"
     },
     {
       "id": "jc-animals-sweetsicle-bunny",
@@ -8752,16 +8649,6 @@
       "imageSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-tumbletuft-mouse"
     },
     {
-      "id": "jc-animals-tumbletuft-sheep-dog",
-      "collectionId": "jc-animals",
-      "name": "Tumbletuft Sheep Dog",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-tumbletuft-sheep-dog.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Tumbletuft%20Sheep%20Dog"
-    },
-    {
       "id": "jc-animals-tumblie-duck",
       "collectionId": "jc-animals",
       "name": "Tumblie Duck",
@@ -8782,26 +8669,6 @@
       "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/tumbletuft-fox",
       "imageSourceUrl": "https://www.cherriebaby.com.au/products/tumbletuft-fox"
-    },
-    {
-      "id": "jc-animals-under-the-sea-fish",
-      "collectionId": "jc-animals",
-      "name": "Under The Sea Fish",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-under-the-sea-fish.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Under%20The%20Sea%20Fish"
-    },
-    {
-      "id": "jc-animals-valentino-hammerhead",
-      "collectionId": "jc-animals",
-      "name": "Valentino Hammerhead",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-valentino-hammerhead.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Valentino%20Hammerhead"
     },
     {
       "id": "jc-animals-viggo-mammoth",
@@ -8853,9 +8720,10 @@
       "name": "Wanderlust Elly",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-wanderlust-elly.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Wanderlust%20Elly"
+      "image": "/images/jc-animals-wanderlust-elly.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Wanderlust%20Elly",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Wanderlust_Elly_sm.webp"
     },
     {
       "id": "jc-animals-wanderlust-puppy",
@@ -8869,35 +8737,15 @@
       "imageSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-wanderlust-puppy"
     },
     {
-      "id": "jc-animals-wavelly-whale",
-      "collectionId": "jc-animals",
-      "name": "Wavelly Whale",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-wavelly-whale.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-wavelly-whale-blue",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0733/5785/files/jellycat-wavelly-whale-blue-soft-toy-jellycat-909700.jpg?v=1705531861"
-    },
-    {
-      "id": "jc-bears-whisper-bear",
-      "collectionId": "jc-bears",
-      "name": "Whisper Bear",
-      "series": "Bears & Bartholomew",
-      "rarity": "Regular",
-      "image": "/images/jc-bears-whisper-bear.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Whisper%20Bear"
-    },
-    {
       "id": "jc-animals-wilf-wolf",
       "collectionId": "jc-animals",
       "name": "Wilf Wolf",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-wilf-wolf.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Wilf%20Wolf"
+      "image": "/images/jc-animals-wilf-wolf.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Wilf%20Wolf",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Wilf_Wolf_sm.webp"
     },
     {
       "id": "jc-animals-wiley-whale",
@@ -8905,9 +8753,10 @@
       "name": "Wiley Whale",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-wiley-whale.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Wiley%20Whale"
+      "image": "/images/jc-animals-wiley-whale.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Wiley%20Whale",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Wiley_Whale_sm.webp"
     },
     {
       "id": "jc-animals-willow-hedgehog",
@@ -8948,10 +8797,10 @@
       "name": "Winter Warmer Pippa Labrador",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-winter-warmer-pippa-labrador.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-animals-winter-warmer-pippa-labrador.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.cherriebaby.com.au/products/jellycat-winter-warmer-pippa-black-labrador",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0733/5785/products/preorder-jellycat-winter-warmer-pippa-black-labrador-soft-toy-jellycat-295705.jpg?v=1693496569"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Winter_Warmer_Pippa_Labrador_sm.webp"
     },
     {
       "id": "jc-bears-wistful-polar-bear",
@@ -9007,16 +8856,6 @@
       "sourceUrl": "https://jellyjournal.com/jellycat.php?sku=WRIG3C",
       "priceSourceUrl": "https://us.jellycat.com/search?q=Wriggidig%20Caterpillar",
       "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Wriggidig_Caterpillar_sm.webp"
-    },
-    {
-      "id": "jc-bashful-animals-xmas-bashful-elly",
-      "collectionId": "jc-bashful-animals",
-      "name": "Xmas Bashful Elly",
-      "series": "Bashful Animals",
-      "rarity": "Regular",
-      "image": "/images/jc-bashful-animals-xmas-bashful-elly.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Xmas%20Bashful%20Elly"
     },
     {
       "id": "jc-bears-yummy-bear",
@@ -9167,10 +9006,10 @@
       "name": "Amuseables Heart Bag Charm",
       "series": "Bag Charms",
       "rarity": "Regular",
-      "image": "/images/jc-bag-charms-amuseables-heart-bag-charm.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-bag-charms-amuseables-heart-bag-charm.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-amuseables-bag-charm?variant=52049004429681",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0766/1420/5734/files/93008_main.jpg?v=1734624711"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Heart_Bag_Charm_sm.webp"
     },
     {
       "id": "jc-bag-charms-amuseables-sports-baseball-bag-charm",
@@ -9178,10 +9017,10 @@
       "name": "Amuseables Sports Baseball Bag Charm",
       "series": "Bag Charms",
       "rarity": "Regular",
-      "image": "/images/jc-bag-charms-amuseables-sports-baseball-bag-charm.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-bag-charms-amuseables-sports-baseball-bag-charm.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-amuseables-bag-charm?variant=52013615448433",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0766/1420/5734/files/92486_main.jpg?v=1732742358"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Baseball_Bag_Charm_sm.webp"
     },
     {
       "id": "jc-bag-charms-amuseables-sports-football-bag-charm",
@@ -9200,10 +9039,10 @@
       "name": "Amuseables Sports Golf Bag Charm",
       "series": "Bag Charms",
       "rarity": "Regular",
-      "image": "/images/jc-bag-charms-amuseables-sports-golf-bag-charm.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-bag-charms-amuseables-sports-golf-bag-charm.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.dearbornbaby.com/products/jellycat-amuseables-bag-charm?variant=51660972851569",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0766/1420/5734/files/92103_main.jpg?v=1730210034"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Golf_Bag_Charm_sm.webp"
     },
     {
       "id": "jc-bag-charms-amuseables-sports-tennis-bag-charm",
@@ -9211,10 +9050,10 @@
       "name": "Amuseables Sports Tennis Bag Charm",
       "series": "Bag Charms",
       "rarity": "Regular",
-      "image": "/images/jc-bag-charms-amuseables-sports-tennis-bag-charm.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
+      "image": "/images/jc-bag-charms-amuseables-sports-tennis-bag-charm.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
       "priceSourceUrl": "https://www.babycubby.com/products/jellycat-amuseables-sports-table-tennis",
-      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0467/0649/1556/files/download-2024-12-31T140841.975.jpg?v=1735679504"
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Amuseables_Sports_Tennis_Bag_Charm_sm.webp"
     },
     {
       "id": "jc-bag-charms-amuseables-sun-bag-charm",
@@ -9288,19 +9127,10 @@
       "name": "Ricky Rainfrog Decoration",
       "series": "Animals & Friends",
       "rarity": "Regular",
-      "image": "/images/jc-animals-ricky-rainfrog-decoration.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Ricky%20Rainfrog%20Decoration"
-    },
-    {
-      "id": "jc-animals-jointed-limbs-pink-bunny",
-      "collectionId": "jc-animals",
-      "name": "Jointed Limbs Pink Bunny",
-      "series": "Animals & Friends",
-      "rarity": "Regular",
-      "image": "/images/jc-animals-jointed-limbs-pink-bunny.svg",
-      "sourceUrl": "https://jellycat-crew.fandom.com/wiki/Master_List",
-      "priceSourceUrl": "https://us.jellycat.com/search?q=Jointed%20Limbs%20Pink%20Bunny"
+      "image": "/images/jc-animals-ricky-rainfrog-decoration.webp",
+      "sourceUrl": "https://jellyjournal.com/jellycat-library.php",
+      "priceSourceUrl": "https://us.jellycat.com/search?q=Ricky%20Rainfrog%20Decoration",
+      "imageSourceUrl": "https://jellyjournal.com/assets/images/jellycats/Ricky_Rain_Frog_Decoration_sm.webp"
     },
     {
       "id": "jc-animals-puffball-reindeer",
