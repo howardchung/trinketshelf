@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Unified, reproducible Sylvanian Families catalog & image sync for TrinketShelf.
 
-Maintains the authoritative 43-set Sylvanian Families catalog
-(`public/data/sylvanian-families.json`, 43 series / 295 figures):
-  - Main Series (sf-01 .. sf-16 + sf-16b Baby Magical Wizard Friends)
-  - Kuji Lottery Japan Only (sf-17 .. sf-21)
+Maintains the authoritative 50-set Sylvanian Families catalog
+(`public/data/sylvanian-families.json`, 50 series / 339 figures):
+  - Main Series (sf-01 .. sf-16 + sf-16a Baby Adventure + sf-16b Baby Magical Wizard Friends)
+  - Kuji Lottery Japan Only (sf-17 .. sf-21 + sf-21b Kuji 2026 Starry Sky Pajama Party)
   - JP Store Lotteries (sf-22 .. sf-25)
-  - Official Store 6-Figure Bags / Doki Doki Collection (sf-26 .. sf-31)
-  - Boxes (sf-32 .. sf-35)
+  - Official Store 6-Figure Bags / Doki Doki Collection (sf-26 .. sf-31 + sf-31b Baby Space Costume)
+  - Boxes (sf-32 .. sf-35 + sf-34b Hamburger Shop Children + sf-34c Space Costume Children)
   - Calico Critters (sf-36 .. sf-39)
-  - Others / Newborns (sf-40 .. sf-42)
+  - Others / Newborns (sf-40 .. sf-44)
 
 Idempotent & safe:
   - Preserves all existing item IDs, WebP photos, and curated rosters.
@@ -245,6 +245,9 @@ CURATED_PHOTO_SOURCES: dict[str, tuple[str, str, str | None]] = {
 _SHEET_VERY_BERRY = "https://static.wikia.nocookie.net/sylvanian/images/b/be/Very_Berry_Babies.jpg/revision/latest?cb=20240417064059"
 _SHEET_MINI_PARTY = "https://static.wikia.nocookie.net/sylvanian/images/4/40/Mini_Party_Babies_Series.jpg/revision/latest?cb=20260309070907"
 _SHEET_MINI_FAIRY = "https://static.wikia.nocookie.net/sylvanian/images/6/6f/Mini_Fairytale_Babies_Series.jpg/revision/latest?cb=20260413061809"
+_SHEET_MINI_BLOOMING = "https://www.toys-shop.gr/400740-thickbox_default/the-sylvanian-families-mini-blooming-baby-series.jpg"
+_SHEET_MINI_FOREST = "https://www.toys-shop.gr/380051-thickbox_default/sylvanian-families-mini-forest-costume-babies-series.jpg"
+_SHEET_AQUA_BEAR_CRAB = "https://teenyweenyclub.com/wp-content/uploads/2022/08/aqua15.jpg"
 _SHEET_SHOPPING_6 = "https://static.wikia.nocookie.net/sylvanian/images/6/6b/Baby_Shopping_Series_5794.jpg/revision/latest?cb=20260415061303"
 
 CURATED_GROUP_CROPS: dict[
@@ -345,6 +348,100 @@ CURATED_GROUP_CROPS: dict[
         [],
         None,
     ),
+    # sf-43-mini-blooming-babies (Epoch 5882, 6 figures)
+    "sf-43-mini-blooming-babies-husky-baby-with-mushroom-hat": (
+        _SHEET_MINI_BLOOMING,
+        "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+        (0.195, 0.240, 0.365, 0.456),
+        [],
+        None,
+    ),
+    "sf-43-mini-blooming-babies-splashy-otter-baby-in-tree-costume": (
+        _SHEET_MINI_BLOOMING,
+        "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+        (0.390, 0.220, 0.602, 0.476),
+        [(0.86, 0.985, 1.00, 1.00)],
+        None,
+    ),
+    "sf-43-mini-blooming-babies-sleeping-chocolate-rabbit-baby-in-tulip": (
+        _SHEET_MINI_BLOOMING,
+        "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+        (0.648, 0.235, 0.785, 0.505),
+        [],
+        None,
+    ),
+    "sf-43-mini-blooming-babies-persian-cat-baby-with-wings-on-cloud": (
+        _SHEET_MINI_BLOOMING,
+        "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+        (0.172, 0.456, 0.390, 0.770),
+        [],
+        None,
+    ),
+    "sf-43-mini-blooming-babies-fennec-fox-baby-on-cloud-with-flower": (
+        _SHEET_MINI_BLOOMING,
+        "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+        (0.400, 0.476, 0.646, 0.765),
+        [(0.71, 0.60, 1.00, 0.745), (0.80, 0.745, 1.00, 1.00)],
+        None,
+    ),
+    "sf-43-mini-blooming-babies-latte-cat-baby-with-watering-can": (
+        _SHEET_MINI_BLOOMING,
+        "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+        (0.575, 0.545, 0.815, 0.755),
+        [(0.00, 0.00, 0.30, 0.32), (0.00, 0.65, 0.10, 1.00)],
+        None,
+    ),
+    # sf-44-mini-forest-costume-babies (Epoch 5881, 6 figures)
+    "sf-44-mini-forest-costume-babies-drake-husky-with-acorn-hat": (
+        _SHEET_MINI_FOREST,
+        "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+        (0.200, 0.228, 0.340, 0.486),
+        [],
+        None,
+    ),
+    "sf-44-mini-forest-costume-babies-flora-chocolate-with-lily-of-the-valley": (
+        _SHEET_MINI_FOREST,
+        "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+        (0.415, 0.228, 0.627, 0.486),
+        [],
+        None,
+    ),
+    "sf-44-mini-forest-costume-babies-baby-in-mushroom-costume": (
+        _SHEET_MINI_FOREST,
+        "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+        (0.627, 0.228, 0.830, 0.486),
+        [],
+        None,
+    ),
+    "sf-44-mini-forest-costume-babies-owen-periwinkle-with-leaf-raft": (
+        _SHEET_MINI_FOREST,
+        "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+        (0.155, 0.486, 0.415, 0.770),
+        [],
+        None,
+    ),
+    "sf-44-mini-forest-costume-babies-kangaroo-baby-in-apple-costume": (
+        _SHEET_MINI_FOREST,
+        "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+        (0.435, 0.486, 0.585, 0.770),
+        [],
+        None,
+    ),
+    "sf-44-mini-forest-costume-babies-brianna-persian-with-green-leaf": (
+        _SHEET_MINI_FOREST,
+        "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+        (0.625, 0.486, 0.845, 0.770),
+        [],
+        None,
+    ),
+    # sf-26-aqua-parade (6th figure: Baby Bear With Light Blue Crab Hat, cropped to exclude watermark)
+    "sf-26-aqua-parade-baby-bear-with-light-blue-crab-hat": (
+        _SHEET_AQUA_BEAR_CRAB,
+        "https://teenyweenyclub.com/dokidoki_aquaparade/",
+        (0.20, 0.06, 0.82, 0.82),
+        [],
+        None,
+    ),
     # sf-42-6-figure-baby-shopping (Epoch 5794, 6 figures)
     "sf-42-6-figure-baby-shopping-walnut-squirrel-baby-with-shopping-cart": (
         _SHEET_SHOPPING_6,
@@ -407,12 +504,14 @@ SYLVANIAN_YEARS: dict[str, str] = {
     "sf-14-blooming-baby-friends": "2024",
     "sf-15-baby-builder": "2025",
     "sf-16-baby-woodland-fairy": "2025",
+    "sf-16a-baby-adventure": "2026",
     "sf-16b-baby-magical-wizard-friends": "2026",
     "sf-17-kuji-2021-shopping": "2021",
     "sf-18-kuji-2022-undersea": "2022",
     "sf-19-kuji-2023-forest": "2023",
     "sf-20-kuji-2024-delicious-parade": "2024",
     "sf-21-kuji-2025-happy-sweets": "2025",
+    "sf-21b-kuji-2026-starry-sky-pajama-party": "2026",
     "sf-22-40th-anniversary-rabbits": "2025",
     "sf-23-pushchairs": "2025",
     "sf-24-flower-beds": "2025",
@@ -423,9 +522,12 @@ SYLVANIAN_YEARS: dict[str, str] = {
     "sf-29-ocean-babies": "2024",
     "sf-30-milky-way": "2025",
     "sf-31-tea-party": "2025",
+    "sf-31b-space-costume": "2026",
     "sf-32-seaside-friends-children": "2024",
     "sf-33-milky-way-children": "2025",
     "sf-34-tea-party-children": "2025",
+    "sf-34b-hamburger-shop-children": "2026",
+    "sf-34c-space-costume-children": "2026",
     "sf-35-mermaid-baby-furniture": "2023",
     "sf-36-fruits-3": "2025",
     "sf-37-fruits-4": "2025",
@@ -433,6 +535,8 @@ SYLVANIAN_YEARS: dict[str, str] = {
     "sf-39-bistro-babies": "2025",
     "sf-40-mini-party-babies": "2025",
     "sf-41-mini-fairytale-babies": "2025",
+    "sf-43-mini-blooming-babies": "2025",
+    "sf-44-mini-forest-costume-babies": "2025",
     "sf-42-6-figure-baby-shopping": "2023",
 }
 

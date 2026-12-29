@@ -12,7 +12,7 @@ An offline-first **React + TypeScript + Vite PWA** for tracking collectible figu
 | **Smiski** | `public/data/smiski.json` | 31 | 184 |
 | **Skullpanda** | `public/data/skullpanda.json` | 33 | 411 |
 | **Tinytiny** | `public/data/tinytiny.json` | 5 | 91 |
-| **Sylvanian Families** | `public/data/sylvanian-families.json` | 43 | 295 |
+| **Sylvanian Families** | `public/data/sylvanian-families.json` | 50 | 339 |
 | **Zsiga** | `public/data/zsiga.json` | 18 | 201 |
 | **Jellycat** | `public/data/jellycat.json` | 9 | 3,765 |
 | **Pokémon TCG** | `public/data/pokemon-tcg.json` | 178 | 35,602 |

@@ -209,6 +209,19 @@
       "releaseDate": "2025"
     },
     {
+      "id": "sf-16a-baby-adventure",
+      "name": "Sylvanian Families · Baby Adventure Series",
+      "shortName": "Baby Adventure Series",
+      "subtitle": "Main Series (8 figures)",
+      "maker": "Epoch",
+      "accent": "#B88B4A",
+      "accentSoft": "#FAF4EA",
+      "accentText": "#7A5724",
+      "emoji": "🧭",
+      "sylvanianCategory": "blind-bag",
+      "releaseDate": "2026"
+    },
+    {
       "id": "sf-16b-baby-magical-wizard-friends",
       "name": "Sylvanian Families · Baby Magical Wizard Friends",
       "shortName": "Baby Magical Wizard Friends",
@@ -287,6 +300,19 @@
       "releaseDate": "2025"
     },
     {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "Sylvanian Families · Kuji 2026 · Starry Sky Pajama Party",
+      "shortName": "Kuji 2026 · Starry Sky Pajama Party",
+      "subtitle": "Kuji Lottery (Japan Only) (8 figures)",
+      "maker": "Epoch",
+      "accent": "#5C85B8",
+      "accentSoft": "#ECF2FA",
+      "accentText": "#315482",
+      "emoji": "🌙",
+      "sylvanianCategory": "blind-bag",
+      "releaseDate": "2026"
+    },
+    {
       "id": "sf-22-40th-anniversary-rabbits",
       "name": "Sylvanian Families · 40th Anniversary Rabbits",
       "shortName": "40th Anniversary Rabbits",
@@ -342,7 +368,7 @@
       "id": "sf-26-aqua-parade",
       "name": "Sylvanian Families · Aqua Parade",
       "shortName": "Aqua Parade",
-      "subtitle": "Official Store 6-Figure Bags (1 figures)",
+      "subtitle": "Official Store 6-Figure Bags (6 figures)",
       "maker": "Epoch",
       "accent": "#D98A4E",
       "accentSoft": "#FDF2E8",
@@ -417,6 +443,19 @@
       "releaseDate": "2025"
     },
     {
+      "id": "sf-31b-space-costume",
+      "name": "Sylvanian Families · Baby Space Costume",
+      "shortName": "Baby Space Costume",
+      "subtitle": "Official Store 6-Figure Bags (6 figures)",
+      "maker": "Epoch",
+      "accent": "#5C85B8",
+      "accentSoft": "#ECF2FA",
+      "accentText": "#315482",
+      "emoji": "🚀",
+      "sylvanianCategory": "blind-bag",
+      "releaseDate": "2026"
+    },
+    {
       "id": "sf-32-seaside-friends-children",
       "name": "Sylvanian Families · Seaside Friends (Children)",
       "shortName": "Seaside Friends (Children)",
@@ -454,6 +493,32 @@
       "emoji": "☕",
       "sylvanianCategory": "blind-box",
       "releaseDate": "2025"
+    },
+    {
+      "id": "sf-34b-hamburger-shop-children",
+      "name": "Sylvanian Families · Hamburger Shop (Children)",
+      "shortName": "Hamburger Shop (Children)",
+      "subtitle": "Boxes (4 figures)",
+      "maker": "Epoch",
+      "accent": "#C97B63",
+      "accentSoft": "#FAF0EC",
+      "accentText": "#874532",
+      "emoji": "🍟",
+      "sylvanianCategory": "blind-bag",
+      "releaseDate": "2026"
+    },
+    {
+      "id": "sf-34c-space-costume-children",
+      "name": "Sylvanian Families · Space Costume (Children)",
+      "shortName": "Space Costume (Children)",
+      "subtitle": "Boxes (4 figures)",
+      "maker": "Epoch",
+      "accent": "#9B6BB8",
+      "accentSoft": "#F4EEFA",
+      "accentText": "#5E3478",
+      "emoji": "🛸",
+      "sylvanianCategory": "blind-bag",
+      "releaseDate": "2026"
     },
     {
       "id": "sf-35-mermaid-baby-furniture",
@@ -511,7 +576,7 @@
       "id": "sf-39-bistro-babies",
       "name": "Sylvanian Families · Bistro Babies",
       "shortName": "Bistro Babies",
-      "subtitle": "Calico Critters (9 figures)",
+      "subtitle": "Calico Critters (6 figures)",
       "maker": "Epoch",
       "accent": "#4F94A8",
       "accentSoft": "#EAF5F8",
@@ -543,6 +608,32 @@
       "accentSoft": "#EEF6EF",
       "accentText": "#3E6342",
       "emoji": "👑",
+      "sylvanianCategory": "blind-bag",
+      "releaseDate": "2025"
+    },
+    {
+      "id": "sf-43-mini-blooming-babies",
+      "name": "Sylvanian Families · Mini Blooming Babies Series",
+      "shortName": "Mini Blooming Babies Series",
+      "subtitle": "Others · Newborns (6 figures)",
+      "maker": "Epoch",
+      "accent": "#D46C8C",
+      "accentSoft": "#FCEEF3",
+      "accentText": "#8E2F4C",
+      "emoji": "🌷",
+      "sylvanianCategory": "blind-bag",
+      "releaseDate": "2025"
+    },
+    {
+      "id": "sf-44-mini-forest-costume-babies",
+      "name": "Sylvanian Families · Mini Forest Costume Babies Series",
+      "shortName": "Mini Forest Costume Babies Series",
+      "subtitle": "Others · Newborns (6 figures)",
+      "maker": "Epoch",
+      "accent": "#7A9E7E",
+      "accentSoft": "#EEF6EF",
+      "accentText": "#3E6342",
+      "emoji": "🍄",
       "sylvanianCategory": "blind-bag",
       "releaseDate": "2025"
     },
@@ -680,7 +771,7 @@
       "image": "/images/sf-02-baby-shopping-fluffy-dream-collection-koara.webp",
       "sourceUrl": "https://store.kobeejapan.net/products/1013268",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/DSC_9392.jpg?v=1795763982",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1035638"
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013268"
     },
     {
       "id": "sf-02-baby-shopping-fluffy-dream-collection-silk-cat",
@@ -1306,7 +1397,7 @@
       "rarity": "Regular",
       "image": "/images/sf-08-baby-treats-white-rabbit-baby.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1014177",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013914",
       "imageSourceUrl": "https://store.kobeejapan.net/collections/blind-bag"
     },
     {
@@ -1350,7 +1441,7 @@
       "rarity": "Regular",
       "image": "/images/sf-08-baby-treats-otter-baby.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1015328",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013912",
       "imageSourceUrl": "https://store.kobeejapan.net/collections/blind-bag"
     },
     {
@@ -1890,7 +1981,7 @@
       "image": "/images/sf-14-blooming-baby-friends-series-latte-cat-umbrella.webp",
       "sourceUrl": "https://store.kobeejapan.net/products/1014278",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_9158-1024x1024.jpg?v=1795764471",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1037113"
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1014278"
     },
     {
       "id": "sf-14-blooming-baby-friends-series-small-flora-rabbit-cloud",
@@ -2109,7 +2200,7 @@
       "rarity": "Regular",
       "image": "/images/sf-17-kuji-2021-shopping-walnut-squirrel-baby-shopping-kuji.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
-      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Walnut%20Squirrel%20Baby%20%28Shopping%20Kuji%29",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013265",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/DSC_8071-1024x1024.jpg?v=1795763978"
     },
     {
@@ -2142,7 +2233,7 @@
       "rarity": "Regular",
       "image": "/images/sf-17-kuji-2021-shopping-maple-cat-baby-shopping-kuji.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1013263",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013269",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/DSC_9364.jpg?v=1795763983"
     },
     {
@@ -2417,7 +2508,7 @@
       "rarity": "Regular",
       "image": "/images/sf-24-flower-beds-sea-otter-small-baby.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1015328",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013912",
       "imageSourceUrl": "https://store.kobeejapan.net/collections/blind-bag"
     },
     {
@@ -2428,7 +2519,7 @@
       "rarity": "Regular",
       "image": "/images/sf-24-flower-beds-persian-cat-small-baby.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1014999",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1014767",
       "imageSourceUrl": "https://store.kobeejapan.net/collections/blind-bag"
     },
     {
@@ -2505,7 +2596,7 @@
       "rarity": "Regular",
       "image": "/images/sf-25-flower-sofas-fennec-fox-baby-with-flower-sofa.webp",
       "sourceUrl": "https://store.kobeejapan.net/products/1015372",
-      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Fennec%20Fox%20Baby%20with%20Flower%20Sofa",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015372",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1596-1024x1024.jpg?v=1796110936"
     },
     {
@@ -2538,7 +2629,7 @@
       "rarity": "Regular",
       "image": "/images/sf-25-flower-sofas-deer-baby-with-flower-sofa.webp",
       "sourceUrl": "https://store.kobeejapan.net/products/1015373",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1015330",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015373",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1597-1024x1024.jpg?v=1796110937"
     },
     {
@@ -2825,7 +2916,7 @@
       "image": "/images/sf-31-tea-party-elephant-baby-teapot.webp",
       "sourceUrl": "https://store.kobeejapan.net/products/1015355",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1549-1024x1024.jpg?v=1795765171",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1036087"
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015355"
     },
     {
       "id": "sf-31-tea-party-giraffe-baby-tea-can",
@@ -2869,7 +2960,7 @@
       "image": "/images/sf-31-tea-party-deer-baby-teacup.webp",
       "sourceUrl": "https://store.kobeejapan.net/products/1015351",
       "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1562-1024x1024_0ba4de98-9ea3-4090-bddf-0447b2009e60.jpg?v=1795765169",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/3000150"
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015351"
     },
     {
       "id": "sf-31-tea-party-koala-baby-blueberry-cake",
@@ -3246,6 +3337,72 @@
       "imageSourceUrl": "https://static.wikia.nocookie.net/sylvanian/images/6/6f/Mini_Fairytale_Babies_Series.jpg/revision/latest?cb=20260413061809"
     },
     {
+      "id": "sf-43-mini-blooming-babies-husky-baby-with-mushroom-hat",
+      "collectionId": "sf-43-mini-blooming-babies",
+      "name": "Husky Baby with Mushroom Hat",
+      "series": "Mini Blooming Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-43-mini-blooming-babies-husky-baby-with-mushroom-hat.webp",
+      "sourceUrl": "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1014280",
+      "imageSourceUrl": "https://www.toys-shop.gr/400740-thickbox_default/the-sylvanian-families-mini-blooming-baby-series.jpg"
+    },
+    {
+      "id": "sf-43-mini-blooming-babies-splashy-otter-baby-in-tree-costume",
+      "collectionId": "sf-43-mini-blooming-babies",
+      "name": "Splashy Otter Baby in Tree Costume",
+      "series": "Mini Blooming Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-43-mini-blooming-babies-splashy-otter-baby-in-tree-costume.webp",
+      "sourceUrl": "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Splashy%20Otter%20Baby%20in%20Tree%20Costume",
+      "imageSourceUrl": "https://www.toys-shop.gr/400740-thickbox_default/the-sylvanian-families-mini-blooming-baby-series.jpg"
+    },
+    {
+      "id": "sf-43-mini-blooming-babies-sleeping-chocolate-rabbit-baby-in-tulip",
+      "collectionId": "sf-43-mini-blooming-babies",
+      "name": "Sleeping Chocolate Rabbit Baby in Tulip",
+      "series": "Mini Blooming Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-43-mini-blooming-babies-sleeping-chocolate-rabbit-baby-in-tulip.webp",
+      "sourceUrl": "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Sleeping%20Chocolate%20Rabbit%20Baby%20in%20Tulip",
+      "imageSourceUrl": "https://www.toys-shop.gr/400740-thickbox_default/the-sylvanian-families-mini-blooming-baby-series.jpg"
+    },
+    {
+      "id": "sf-43-mini-blooming-babies-persian-cat-baby-with-wings-on-cloud",
+      "collectionId": "sf-43-mini-blooming-babies",
+      "name": "Persian Cat Baby with Wings on Cloud",
+      "series": "Mini Blooming Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-43-mini-blooming-babies-persian-cat-baby-with-wings-on-cloud.webp",
+      "sourceUrl": "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Persian%20Cat%20Baby%20with%20Wings%20on%20Cloud",
+      "imageSourceUrl": "https://www.toys-shop.gr/400740-thickbox_default/the-sylvanian-families-mini-blooming-baby-series.jpg"
+    },
+    {
+      "id": "sf-43-mini-blooming-babies-fennec-fox-baby-on-cloud-with-flower",
+      "collectionId": "sf-43-mini-blooming-babies",
+      "name": "Fennec Fox Baby on Cloud with Flower",
+      "series": "Mini Blooming Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-43-mini-blooming-babies-fennec-fox-baby-on-cloud-with-flower.webp",
+      "sourceUrl": "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Fennec%20Fox%20Baby%20on%20Cloud%20with%20Flower",
+      "imageSourceUrl": "https://www.toys-shop.gr/400740-thickbox_default/the-sylvanian-families-mini-blooming-baby-series.jpg"
+    },
+    {
+      "id": "sf-43-mini-blooming-babies-latte-cat-baby-with-watering-can",
+      "collectionId": "sf-43-mini-blooming-babies",
+      "name": "Latte Cat Baby with Watering Can",
+      "series": "Mini Blooming Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-43-mini-blooming-babies-latte-cat-baby-with-watering-can.webp",
+      "sourceUrl": "https://www.toys-shop.gr/en/p/toys/dolls/miniatures/1077071-epoch-sylvanian-families-the-sylvanian-families-mini-blooming-baby-series-5882.html",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Latte%20Cat%20Baby%20with%20Watering%20Can",
+      "imageSourceUrl": "https://www.toys-shop.gr/400740-thickbox_default/the-sylvanian-families-mini-blooming-baby-series.jpg"
+    },
+    {
       "id": "sf-42-6-figure-baby-shopping-chocolate-rabbit-baby-with-bread",
       "collectionId": "sf-42-6-figure-baby-shopping",
       "name": "Chocolate Rabbit Baby with Bread",
@@ -3264,7 +3421,7 @@
       "rarity": "Regular",
       "image": "/images/sf-42-6-figure-baby-shopping-walnut-squirrel-baby-with-shopping-cart.webp",
       "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1015329",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013263",
       "imageSourceUrl": "https://static.wikia.nocookie.net/sylvanian/images/6/6b/Baby_Shopping_Series_5794.jpg/revision/latest?cb=20260415061303"
     },
     {
@@ -3275,7 +3432,7 @@
       "rarity": "Regular",
       "image": "/images/sf-42-6-figure-baby-shopping-silk-cat-baby-with-cash-register.webp",
       "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1013263",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1014178",
       "imageSourceUrl": "https://static.wikia.nocookie.net/sylvanian/images/6/6b/Baby_Shopping_Series_5794.jpg/revision/latest?cb=20260415061303"
     },
     {
@@ -3286,7 +3443,7 @@
       "rarity": "Regular",
       "image": "/images/sf-42-6-figure-baby-shopping-toy-poodle-baby-with-popcorn-cart.webp",
       "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags",
-      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Toy%20Poodle%20Baby%20with%20Popcorn%20Cart",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013264",
       "imageSourceUrl": "https://static.wikia.nocookie.net/sylvanian/images/6/6b/Baby_Shopping_Series_5794.jpg/revision/latest?cb=20260415061303"
     },
     {
@@ -3297,7 +3454,7 @@
       "rarity": "Regular",
       "image": "/images/sf-42-6-figure-baby-shopping-bear-baby-with-toast.webp",
       "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags",
-      "priceSourceUrl": "https://store.kobeejapan.net/products/1013267",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016391",
       "imageSourceUrl": "https://static.wikia.nocookie.net/sylvanian/images/6/6b/Baby_Shopping_Series_5794.jpg/revision/latest?cb=20260415061303"
     },
     {
@@ -3720,31 +3877,31 @@
     },
     {
       "id": "sf-39-bistro-babies-doki-doki-friends-hamburger-shop-chocolat-rabbit-girl",
-      "collectionId": "sf-39-bistro-babies",
+      "collectionId": "sf-34b-hamburger-shop-children",
       "name": "Chocolate Rabbit Girl",
-      "series": "Bistro Babies",
+      "series": "Hamburger Shop (Children)",
       "rarity": "Regular",
       "image": "/images/sf-39-bistro-babies-doki-doki-friends-hamburger-shop-chocolat-rabbit-girl.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
-      "priceSourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015672",
       "imageSourceUrl": "https://store.kobeejapan.net/collections/blind-bag"
     },
     {
       "id": "sf-39-bistro-babies-doki-doki-friends-hamburger-shop-latte-cat-girl",
-      "collectionId": "sf-39-bistro-babies",
+      "collectionId": "sf-34b-hamburger-shop-children",
       "name": "Latte Cat Girl",
-      "series": "Bistro Babies",
+      "series": "Hamburger Shop (Children)",
       "rarity": "Regular",
       "image": "/images/sf-39-bistro-babies-doki-doki-friends-hamburger-shop-latte-cat-girl.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
-      "priceSourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015670",
       "imageSourceUrl": "https://store.kobeejapan.net/collections/blind-bag"
     },
     {
       "id": "sf-39-bistro-babies-doki-doki-friends-hamburger-shop-panda-girl",
-      "collectionId": "sf-39-bistro-babies",
+      "collectionId": "sf-34b-hamburger-shop-children",
       "name": "Panda Girl",
-      "series": "Bistro Babies",
+      "series": "Hamburger Shop (Children)",
       "rarity": "Regular",
       "image": "/images/sf-39-bistro-babies-doki-doki-friends-hamburger-shop-panda-girl.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
@@ -3753,9 +3910,9 @@
     },
     {
       "id": "sf-39-bistro-babies-doki-doki-friends-hamburger-shop-husky-boy",
-      "collectionId": "sf-39-bistro-babies",
+      "collectionId": "sf-34b-hamburger-shop-children",
       "name": "Husky Boy",
-      "series": "Bistro Babies",
+      "series": "Hamburger Shop (Children)",
       "rarity": "Regular",
       "image": "/images/sf-39-bistro-babies-doki-doki-friends-hamburger-shop-husky-boy.webp",
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
@@ -3805,6 +3962,424 @@
       "sourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
       "priceSourceUrl": "https://store.kobeejapan.net/products/1015331",
       "imageSourceUrl": "https://store.kobeejapan.net/collections/blind-bag"
+    },
+    {
+      "id": "sf-16a-baby-adventure-tiger-baby",
+      "collectionId": "sf-16a-baby-adventure",
+      "name": "Tiger Baby (Cowboy Hat)",
+      "series": "Baby Adventure Series",
+      "rarity": "Regular",
+      "image": "/images/sf-16a-baby-adventure-tiger-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015684",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015684",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E3340-1024x1024_05dd59aa-705a-4c72-b7ce-7d93f43738c2.jpg?v=1796111140"
+    },
+    {
+      "id": "sf-16a-baby-adventure-chocolate-rabbit-baby",
+      "collectionId": "sf-16a-baby-adventure",
+      "name": "Chocolate Rabbit Baby (Tiara)",
+      "series": "Baby Adventure Series",
+      "rarity": "Regular",
+      "image": "/images/sf-16a-baby-adventure-chocolate-rabbit-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015685",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015685",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E3360-1024x1024_3ba21714-ea1a-4762-a424-35c43648d96e.jpg?v=1796111141"
+    },
+    {
+      "id": "sf-16a-baby-adventure-little-latte-cat",
+      "collectionId": "sf-16a-baby-adventure",
+      "name": "Little Latte Cat (Mine Cart)",
+      "series": "Baby Adventure Series",
+      "rarity": "Regular",
+      "image": "/images/sf-16a-baby-adventure-little-latte-cat.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015686",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015686",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_3362-1024x1024.jpg?v=1796111142"
+    },
+    {
+      "id": "sf-16a-baby-adventure-seal-crocodile",
+      "collectionId": "sf-16a-baby-adventure",
+      "name": "Seal Baby (Crocodile Costume)",
+      "series": "Baby Adventure Series",
+      "rarity": "Regular",
+      "image": "/images/sf-16a-baby-adventure-seal-crocodile.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015687",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015687",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E3346-1024x1024_def55f2d-23e5-4560-a398-38d25b8c62a1.jpg?v=1796111142"
+    },
+    {
+      "id": "sf-16a-baby-adventure-little-panda-mummy",
+      "collectionId": "sf-16a-baby-adventure",
+      "name": "Little Panda (Mummy Costume)",
+      "series": "Baby Adventure Series",
+      "rarity": "Regular",
+      "image": "/images/sf-16a-baby-adventure-little-panda-mummy.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015688",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015688",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E3364-1024x1024_d1f9dff4-be55-4248-a13f-c17ae8d5367a.jpg?v=1796111142"
+    },
+    {
+      "id": "sf-16a-baby-adventure-husky-baby",
+      "collectionId": "sf-16a-baby-adventure",
+      "name": "Husky Baby (Pickaxe)",
+      "series": "Baby Adventure Series",
+      "rarity": "Regular",
+      "image": "/images/sf-16a-baby-adventure-husky-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015689",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015689",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E3350-1024x1024_b7d39269-b932-42e8-88c6-cc83549cd752.jpg?v=1796111143"
+    },
+    {
+      "id": "sf-16a-baby-adventure-little-milk-rabbit-cactus",
+      "collectionId": "sf-16a-baby-adventure",
+      "name": "Little Milk Rabbit (Cactus Costume)",
+      "series": "Baby Adventure Series",
+      "rarity": "Regular",
+      "image": "/images/sf-16a-baby-adventure-little-milk-rabbit-cactus.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015690",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015690",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E3353-1024x1024_b9cdaab0-6947-45c3-b9ec-fe36a7a53f38.jpg?v=1796111144"
+    },
+    {
+      "id": "sf-16a-baby-adventure-secret-persian-cat",
+      "collectionId": "sf-16a-baby-adventure",
+      "name": "Secret · Persian Cat Baby",
+      "series": "Baby Adventure Series",
+      "rarity": "Secret",
+      "image": "/images/sf-16a-baby-adventure-secret-persian-cat.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015691",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013882",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E3355-1024x1024_93bb2d06-d1e2-48bd-a0a3-86677d8b1eb5.jpg?v=1796111145"
+    },
+    {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party-persian-cat-tiny-baby",
+      "collectionId": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "Persian Cat Tiny Baby",
+      "series": "Kuji 2026 · Starry Sky Pajama Party",
+      "rarity": "Regular",
+      "image": "/images/sf-21b-kuji-2026-starry-sky-pajama-party-persian-cat-tiny-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016253",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016253",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1537.jpg?v=1796111387"
+    },
+    {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party-marguerite-rabbit-baby",
+      "collectionId": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "Marguerite Rabbit Baby",
+      "series": "Kuji 2026 · Starry Sky Pajama Party",
+      "rarity": "Regular",
+      "image": "/images/sf-21b-kuji-2026-starry-sky-pajama-party-marguerite-rabbit-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016254",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016254",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1533.jpg?v=1796111387"
+    },
+    {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party-shimaenaga-baby",
+      "collectionId": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "Shimaenaga Baby",
+      "series": "Kuji 2026 · Starry Sky Pajama Party",
+      "rarity": "Regular",
+      "image": "/images/sf-21b-kuji-2026-starry-sky-pajama-party-shimaenaga-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016255",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016255",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1535.jpg?v=1796111388"
+    },
+    {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party-fennec-fox-baby",
+      "collectionId": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "Fennec Fox Baby",
+      "series": "Kuji 2026 · Starry Sky Pajama Party",
+      "rarity": "Regular",
+      "image": "/images/sf-21b-kuji-2026-starry-sky-pajama-party-fennec-fox-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016256",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016256",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1528.jpg?v=1796111388"
+    },
+    {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party-french-bulldog-tiny-baby",
+      "collectionId": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "French Bulldog Tiny Baby",
+      "series": "Kuji 2026 · Starry Sky Pajama Party",
+      "rarity": "Regular",
+      "image": "/images/sf-21b-kuji-2026-starry-sky-pajama-party-french-bulldog-tiny-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016257",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016257",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1525.jpg?v=1796111389"
+    },
+    {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party-hamster-tiny-baby",
+      "collectionId": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "Hamster Tiny Baby",
+      "series": "Kuji 2026 · Starry Sky Pajama Party",
+      "rarity": "Regular",
+      "image": "/images/sf-21b-kuji-2026-starry-sky-pajama-party-hamster-tiny-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016258",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016258",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1531.jpg?v=1796111389"
+    },
+    {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party-seal-baby",
+      "collectionId": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "Seal Baby",
+      "series": "Kuji 2026 · Starry Sky Pajama Party",
+      "rarity": "Regular",
+      "image": "/images/sf-21b-kuji-2026-starry-sky-pajama-party-seal-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016259",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016259",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1523.jpg?v=1796111390"
+    },
+    {
+      "id": "sf-21b-kuji-2026-starry-sky-pajama-party-secret-biscuit-bear-baby",
+      "collectionId": "sf-21b-kuji-2026-starry-sky-pajama-party",
+      "name": "Secret · Biscuit Bear Baby",
+      "series": "Kuji 2026 · Starry Sky Pajama Party",
+      "rarity": "Secret",
+      "image": "/images/sf-21b-kuji-2026-starry-sky-pajama-party-secret-biscuit-bear-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016260",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016260",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_1521.jpg?v=1796801513"
+    },
+    {
+      "id": "sf-26-aqua-parade-baby-silk-cat-with-jellyfish-hat",
+      "collectionId": "sf-26-aqua-parade",
+      "name": "Baby Silk Cat With Jellyfish Hat",
+      "series": "Aqua Parade",
+      "rarity": "Regular",
+      "image": "/images/sf-26-aqua-parade-baby-silk-cat-with-jellyfish-hat.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1013903",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013903",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/DSC_5427-1024x1024.jpg?v=1796109976"
+    },
+    {
+      "id": "sf-26-aqua-parade-baby-bear-with-purple-fish-hat",
+      "collectionId": "sf-26-aqua-parade",
+      "name": "Baby Bear With Purple Fish Hat",
+      "series": "Aqua Parade",
+      "rarity": "Regular",
+      "image": "/images/sf-26-aqua-parade-baby-bear-with-purple-fish-hat.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1013904",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013904",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/2023-09-037.jpg?v=1796109977"
+    },
+    {
+      "id": "sf-26-aqua-parade-baby-bear-with-light-blue-crab-hat",
+      "collectionId": "sf-26-aqua-parade",
+      "name": "Baby Bear With Light Blue Crab Hat",
+      "series": "Aqua Parade",
+      "rarity": "Regular",
+      "image": "/images/sf-26-aqua-parade-baby-bear-with-light-blue-crab-hat.webp",
+      "sourceUrl": "https://teenyweenyclub.com/dokidoki_aquaparade/",
+      "priceSourceUrl": "https://store.kobeejapan.net/collections/blind-bag",
+      "imageSourceUrl": "https://teenyweenyclub.com/wp-content/uploads/2022/08/aqua15.jpg"
+    },
+    {
+      "id": "sf-26-aqua-parade-baby-chiffon-dog-with-pink-crab-hat",
+      "collectionId": "sf-26-aqua-parade",
+      "name": "Baby Chiffon Dog With Pink Crab Hat",
+      "series": "Aqua Parade",
+      "rarity": "Regular",
+      "image": "/images/sf-26-aqua-parade-baby-chiffon-dog-with-pink-crab-hat.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1013906",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013906",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/2023-09-028_8bb7bb10-da21-44da-b7e9-6016367605cb.jpg?v=1755082064"
+    },
+    {
+      "id": "sf-26-aqua-parade-baby-chiffon-dog-with-yellow-fish-hat",
+      "collectionId": "sf-26-aqua-parade",
+      "name": "Baby Chiffon Dog With Yellow Fish Hat",
+      "series": "Aqua Parade",
+      "rarity": "Regular",
+      "image": "/images/sf-26-aqua-parade-baby-chiffon-dog-with-yellow-fish-hat.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1013907",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1013907",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/DSC_5405-1024x1024_3c96e21e-58d1-44c7-b8fe-ffceefa4d52b.jpg?v=1755082069"
+    },
+    {
+      "id": "sf-39-bistro-babies-latte-cat",
+      "collectionId": "sf-39-bistro-babies",
+      "name": "Latte Cat",
+      "series": "Bistro Babies",
+      "rarity": "Regular",
+      "image": "/images/sf-39-bistro-babies-latte-cat.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1015670",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015203",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_2969-1024x1024_8cbe9ae1-d0a7-48ad-8933-7ad8fd566bcb.jpg?v=1796111133"
+    },
+    {
+      "id": "sf-44-mini-forest-costume-babies-drake-husky-with-acorn-hat",
+      "collectionId": "sf-44-mini-forest-costume-babies",
+      "name": "Drake Husky with Acorn Hat",
+      "series": "Mini Forest Costume Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-44-mini-forest-costume-babies-drake-husky-with-acorn-hat.webp",
+      "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Drake%20Husky%20with%20Acorn%20Hat",
+      "imageSourceUrl": "https://www.toys-shop.gr/380051-thickbox_default/sylvanian-families-mini-forest-costume-babies-series.jpg"
+    },
+    {
+      "id": "sf-44-mini-forest-costume-babies-flora-chocolate-with-lily-of-the-valley",
+      "collectionId": "sf-44-mini-forest-costume-babies",
+      "name": "Flora Chocolate with Lily of the Valley",
+      "series": "Mini Forest Costume Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-44-mini-forest-costume-babies-flora-chocolate-with-lily-of-the-valley.webp",
+      "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Flora%20Chocolate%20with%20Lily%20of%20the%20Valley",
+      "imageSourceUrl": "https://www.toys-shop.gr/380051-thickbox_default/sylvanian-families-mini-forest-costume-babies-series.jpg"
+    },
+    {
+      "id": "sf-44-mini-forest-costume-babies-baby-in-mushroom-costume",
+      "collectionId": "sf-44-mini-forest-costume-babies",
+      "name": "Baby in Mushroom Costume",
+      "series": "Mini Forest Costume Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-44-mini-forest-costume-babies-baby-in-mushroom-costume.webp",
+      "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015327",
+      "imageSourceUrl": "https://www.toys-shop.gr/380051-thickbox_default/sylvanian-families-mini-forest-costume-babies-series.jpg"
+    },
+    {
+      "id": "sf-44-mini-forest-costume-babies-owen-periwinkle-with-leaf-raft",
+      "collectionId": "sf-44-mini-forest-costume-babies",
+      "name": "Owen Periwinkle with Leaf Raft",
+      "series": "Mini Forest Costume Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-44-mini-forest-costume-babies-owen-periwinkle-with-leaf-raft.webp",
+      "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Owen%20Periwinkle%20with%20Leaf%20Raft",
+      "imageSourceUrl": "https://www.toys-shop.gr/380051-thickbox_default/sylvanian-families-mini-forest-costume-babies-series.jpg"
+    },
+    {
+      "id": "sf-44-mini-forest-costume-babies-kangaroo-baby-in-apple-costume",
+      "collectionId": "sf-44-mini-forest-costume-babies",
+      "name": "Kangaroo Baby in Apple Costume",
+      "series": "Mini Forest Costume Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-44-mini-forest-costume-babies-kangaroo-baby-in-apple-costume.webp",
+      "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Kangaroo%20Baby%20in%20Apple%20Costume",
+      "imageSourceUrl": "https://www.toys-shop.gr/380051-thickbox_default/sylvanian-families-mini-forest-costume-babies-series.jpg"
+    },
+    {
+      "id": "sf-44-mini-forest-costume-babies-brianna-persian-with-green-leaf",
+      "collectionId": "sf-44-mini-forest-costume-babies",
+      "name": "Brianna Persian with Green Leaf",
+      "series": "Mini Forest Costume Babies Series",
+      "rarity": "Regular",
+      "image": "/images/sf-44-mini-forest-costume-babies-brianna-persian-with-green-leaf.webp",
+      "sourceUrl": "https://sylvanianfamilies.fandom.com/wiki/Baby_Series_Blind_Bags/Mini_Babies",
+      "priceSourceUrl": "https://store.kobeejapan.net/search?q=Brianna%20Persian%20with%20Green%20Leaf",
+      "imageSourceUrl": "https://www.toys-shop.gr/380051-thickbox_default/sylvanian-families-mini-forest-costume-babies-series.jpg"
+    },
+    {
+      "id": "sf-31b-space-costume-sheep-baby",
+      "collectionId": "sf-31b-space-costume",
+      "name": "Sheep Baby (Rocket Costume)",
+      "series": "Baby Space Costume",
+      "rarity": "Regular",
+      "image": "/images/sf-31b-space-costume-sheep-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016352",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016352",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9872.jpg?v=1796111456"
+    },
+    {
+      "id": "sf-31b-space-costume-little-persian-cat",
+      "collectionId": "sf-31b-space-costume",
+      "name": "Little Persian Cat (UFO Beam Costume)",
+      "series": "Baby Space Costume",
+      "rarity": "Regular",
+      "image": "/images/sf-31b-space-costume-little-persian-cat.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016353",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016353",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9874.jpg?v=1796178120"
+    },
+    {
+      "id": "sf-31b-space-costume-panda-baby",
+      "collectionId": "sf-31b-space-costume",
+      "name": "Panda Baby (Ringed Planet Costume)",
+      "series": "Baby Space Costume",
+      "rarity": "Regular",
+      "image": "/images/sf-31b-space-costume-panda-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016354",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016354",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9876.jpg?v=1798159834"
+    },
+    {
+      "id": "sf-31b-space-costume-striped-cat-baby",
+      "collectionId": "sf-31b-space-costume",
+      "name": "Striped Cat Baby (UFO Costume)",
+      "series": "Baby Space Costume",
+      "rarity": "Regular",
+      "image": "/images/sf-31b-space-costume-striped-cat-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016355",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1015327",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9878.jpg?v=1798159791"
+    },
+    {
+      "id": "sf-31b-space-costume-white-rabbit-baby",
+      "collectionId": "sf-31b-space-costume",
+      "name": "White Rabbit Baby (Space Pattern Costume)",
+      "series": "Baby Space Costume",
+      "rarity": "Regular",
+      "image": "/images/sf-31b-space-costume-white-rabbit-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016356",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016356",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9880.jpg?v=1798159852"
+    },
+    {
+      "id": "sf-31b-space-costume-husky-baby",
+      "collectionId": "sf-31b-space-costume",
+      "name": "Husky Baby (Cute Alien Costume)",
+      "series": "Baby Space Costume",
+      "rarity": "Regular",
+      "image": "/images/sf-31b-space-costume-husky-baby.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016357",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016357",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9882.jpg?v=1798159816"
+    },
+    {
+      "id": "sf-34c-space-costume-children-biscuit-bear-boy",
+      "collectionId": "sf-34c-space-costume-children",
+      "name": "Biscuit Bear Boy",
+      "series": "Space Costume (Children)",
+      "rarity": "Regular",
+      "image": "/images/sf-34c-space-costume-children-biscuit-bear-boy.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016345",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016345",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9709.jpg?v=1796111448"
+    },
+    {
+      "id": "sf-34c-space-costume-children-persian-cat-girl",
+      "collectionId": "sf-34c-space-costume-children",
+      "name": "Persian Cat Girl",
+      "series": "Space Costume (Children)",
+      "rarity": "Regular",
+      "image": "/images/sf-34c-space-costume-children-persian-cat-girl.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016346",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/sj144527",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9710.jpg?v=1796111449"
+    },
+    {
+      "id": "sf-34c-space-costume-children-striped-cat-girl",
+      "collectionId": "sf-34c-space-costume-children",
+      "name": "Striped Cat Girl",
+      "series": "Space Costume (Children)",
+      "rarity": "Regular",
+      "image": "/images/sf-34c-space-costume-children-striped-cat-girl.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016347",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016347",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9711.jpg?v=1796111452"
+    },
+    {
+      "id": "sf-34c-space-costume-children-flora-rabbit-girl",
+      "collectionId": "sf-34c-space-costume-children",
+      "name": "Flora Rabbit Girl",
+      "series": "Space Costume (Children)",
+      "rarity": "Regular",
+      "image": "/images/sf-34c-space-costume-children-flora-rabbit-girl.webp",
+      "sourceUrl": "https://store.kobeejapan.net/products/1016348",
+      "priceSourceUrl": "https://store.kobeejapan.net/products/1016348",
+      "imageSourceUrl": "https://cdn.shopify.com/s/files/1/0246/4386/2602/files/IMG_E9712.jpg?v=1796111453"
     }
   ]
 }
