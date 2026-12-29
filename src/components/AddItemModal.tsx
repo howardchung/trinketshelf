@@ -172,6 +172,7 @@ export function AddItemModal({ defaultCollectionId, onAdd, onClose }: AddItemMod
               >
                 <option value="owned">Owned</option>
                 <option value="wishlist">Wishlist / ISO</option>
+                <option value="purchased">Purchased</option>
                 <option value="duplicate">For Trade</option>
                 <option value="unowned">Not Owned</option>
               </select>

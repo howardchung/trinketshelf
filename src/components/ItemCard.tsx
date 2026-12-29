@@ -1,4 +1,4 @@
-import { Check, Heart, Repeat } from 'lucide-react';
+import { Check, Heart, Repeat, ShoppingBag } from 'lucide-react';
 import { formatUsd, getItemPrice, isEstimatedPrice } from '../data/prices';
 import type { CatalogItem, ItemTrackingState } from '../types';
 
@@ -8,6 +8,7 @@ interface ItemCardProps {
   onOpenDetail: () => void;
   onToggleOwned: () => void;
   onToggleWishlist: () => void;
+  onTogglePurchased: () => void;
 }
 
 export function ItemCard({
@@ -16,10 +17,12 @@ export function ItemCard({
   onOpenDetail,
   onToggleOwned,
   onToggleWishlist,
+  onTogglePurchased,
 }: ItemCardProps) {
   const isOwned = tracking.status === 'owned';
   const isDup = tracking.status === 'duplicate';
   const isWishlist = tracking.status === 'wishlist';
+  const isPurchased = tracking.status === 'purchased';
   const unitPrice = getItemPrice(item.id, tracking.customPrice, item.price);
   const isEst = isEstimatedPrice(item.id, tracking.customPrice, item.price);
 
@@ -33,7 +36,7 @@ export function ItemCard({
           loading="lazy"
         />
         <div className="item-top-badges">
-          <div>
+          <div style={{ display: 'flex', gap: 4, flexWrap: 'wrap' }}>
             {item.rarity !== 'Regular' && (
               <span className={`rarity-badge rarity-${item.rarity}`}>
                 {item.rarity === 'Secret'
@@ -42,6 +45,9 @@ export function ItemCard({
                   ? '🍀 Lucky'
                   : item.rarity}
               </span>
+            )}
+            {isPurchased && (
+              <span className="purchased-badge">Purchased</span>
             )}
           </div>
           {tracking.quantity > 1 && (
@@ -60,25 +66,73 @@ export function ItemCard({
         </div>
 
         <div className="item-actions">
-          <button
-            type="button"
-            className={`quick-btn ${isOwned ? 'active-owned' : ''} ${isDup ? 'active-dup' : ''}`}
-            onClick={onToggleOwned}
-            title={isOwned ? 'Mark as not owned' : 'Mark as owned'}
-          >
-            {isDup ? <Repeat size={14} /> : <Check size={14} />}
-            <span>{isDup ? 'For Trade' : isOwned ? 'Owned' : 'Collect'}</span>
-          </button>
+          {isWishlist ? (
+            <>
+              <button
+                type="button"
+                className="quick-btn quick-btn-purchase"
+                onClick={onTogglePurchased}
+                title="Mark as purchased"
+              >
+                <ShoppingBag size={14} />
+                <span>Purchased</span>
+              </button>
 
-          <button
-            type="button"
-            className={`quick-btn quick-btn-icon ${isWishlist ? 'active-wishlist' : ''}`}
-            onClick={onToggleWishlist}
-            title={isWishlist ? 'Remove from wishlist' : 'Add to wishlist'}
-            aria-label={isWishlist ? 'Remove from wishlist' : 'Add to wishlist'}
-          >
-            <Heart size={15} fill={isWishlist ? 'currentColor' : 'none'} />
-          </button>
+              <button
+                type="button"
+                className="quick-btn quick-btn-icon active-wishlist"
+                onClick={onToggleWishlist}
+                title="Remove from wishlist"
+                aria-label="Remove from wishlist"
+              >
+                <Heart size={15} fill="currentColor" />
+              </button>
+            </>
+          ) : isPurchased ? (
+            <>
+              <button
+                type="button"
+                className="quick-btn"
+                onClick={onToggleOwned}
+                title="Mark as owned"
+              >
+                <Check size={14} />
+                <span>Mark Owned</span>
+              </button>
+
+              <button
+                type="button"
+                className="quick-btn quick-btn-icon active-purchased"
+                onClick={onTogglePurchased}
+                title="Unmark as purchased"
+                aria-label="Unmark as purchased"
+              >
+                <ShoppingBag size={15} />
+              </button>
+            </>
+          ) : (
+            <>
+              <button
+                type="button"
+                className={`quick-btn ${isOwned ? 'active-owned' : ''} ${isDup ? 'active-dup' : ''}`}
+                onClick={onToggleOwned}
+                title={isOwned ? 'Mark as not owned' : 'Mark as owned'}
+              >
+                {isDup ? <Repeat size={14} /> : <Check size={14} />}
+                <span>{isDup ? 'For Trade' : isOwned ? 'Owned' : 'Collect'}</span>
+              </button>
+
+              <button
+                type="button"
+                className="quick-btn quick-btn-icon"
+                onClick={onToggleWishlist}
+                title="Add to wishlist"
+                aria-label="Add to wishlist"
+              >
+                <Heart size={15} fill="none" />
+              </button>
+            </>
+          )}
         </div>
       </div>
     </article>

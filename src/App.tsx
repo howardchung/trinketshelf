@@ -999,6 +999,7 @@ export default function App() {
                 ['all', 'All'],
                 ['owned', 'Owned'],
                 ['wishlist', 'Wishlist'],
+                ['purchased', 'Purchased'],
                 ['duplicate', 'For Trade'],
                 ['unowned', 'Missing'],
               ] as [StatusFilter, string][]
@@ -1089,16 +1090,32 @@ export default function App() {
         ) : (
           <>
             <div className="items-grid">
-              {filteredItems.slice(0, visibleLimit).map((item) => (
-                <ItemCard
-                  key={item.id}
-                  item={item}
-                  tracking={getTracking(item.id)}
-                  onOpenDetail={() => setSelectedItemId(item.id)}
-                  onToggleOwned={() => toggleStatusQuick(item.id, 'owned', item.price)}
-                  onToggleWishlist={() => toggleStatusQuick(item.id, 'wishlist', item.price)}
-                />
-              ))}
+              {filteredItems.slice(0, visibleLimit).map((item) => {
+                const tr = getTracking(item.id);
+                return (
+                  <ItemCard
+                    key={item.id}
+                    item={item}
+                    tracking={tr}
+                    onOpenDetail={() => setSelectedItemId(item.id)}
+                    onToggleOwned={() => {
+                      const wasPurchased = tr.status === 'purchased';
+                      toggleStatusQuick(item.id, 'owned', item.price);
+                      if (wasPurchased) {
+                        showToast(`Marked "${item.name}" as owned`);
+                      }
+                    }}
+                    onToggleWishlist={() => toggleStatusQuick(item.id, 'wishlist', item.price)}
+                    onTogglePurchased={() => {
+                      const willBePurchased = tr.status !== 'purchased';
+                      toggleStatusQuick(item.id, 'purchased', item.price);
+                      if (willBePurchased) {
+                        showToast(`Marked "${item.name}" as purchased`);
+                      }
+                    }}
+                  />
+                );
+              })}
             </div>
             {filteredItems.length > visibleLimit && (
               <div style={{ display: 'flex', justifyContent: 'center', marginTop: 20 }}>
