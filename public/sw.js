@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trinketshelf-v129';
+const CACHE_NAME = 'trinketshelf-v130';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -51,11 +51,31 @@ self.addEventListener('fetch', (event) => {
 
   if (url.origin !== self.location.origin) return;
 
-  // Cache-first for images, icons, catalog/price JSONs, and hashed assets
+  // Network-first with cache fallback for catalog/price JSONs
+  if (url.pathname.startsWith('/data/')) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch((err) =>
+          caches.match(request).then((cached) => {
+            if (cached) return cached;
+            throw err;
+          })
+        )
+    );
+    return;
+  }
+
+  // Cache-first for images, icons, and hashed assets
   if (
     url.pathname.startsWith('/images/') ||
     url.pathname.startsWith('/icons/') ||
-    url.pathname.startsWith('/data/') ||
     url.pathname.startsWith('/assets/')
   ) {
     event.respondWith(
