@@ -29,6 +29,7 @@ import shutil
 import subprocess
 import tempfile
 import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -477,20 +478,62 @@ def _upgrade_pc_image(uri: str) -> str:
     return re.sub(r"/60\.jpg$", "/240.jpg", uri)
 
 
+def _preserve_existing_csv4c(
+    set_metas: list[dict[str, Any]],
+    cards_by_set: dict[str, list[dict[str, Any]]],
+    reason: str,
+) -> None:
+    set_id = "csv4c"
+    if cards_by_set.get(set_id) and any(s.get("setId") == set_id for s in set_metas):
+        print(
+            f"  WARN: CSV4C fetch failed ({reason}); keeping existing "
+            f"{len(cards_by_set[set_id])} cached CSV4C cards."
+        )
+        return
+
+    if POKEMON_JSON.exists():
+        try:
+            existing_metas, existing_cards = load_existing_pokemon_json()
+            csv4c_meta = next((s for s in existing_metas if s.get("setId") == set_id), None)
+            csv4c_cards = existing_cards.get(set_id, [])
+            if csv4c_meta and csv4c_cards:
+                cards_by_set[set_id] = csv4c_cards
+                set_metas[:] = [s for s in set_metas if s["setId"] != set_id]
+                set_metas.append(csv4c_meta)
+                set_metas.sort(key=lambda s: s.get("releaseDate", ""), reverse=True)
+                print(
+                    f"  WARN: CSV4C fetch failed ({reason}); preserved existing "
+                    f"{len(csv4c_cards)} CSV4C cards from {POKEMON_JSON.name}."
+                )
+                return
+        except Exception as exc:
+            print(f"  WARN: Could not read existing CSV4C from {POKEMON_JSON.name}: {exc}")
+
+    print(f"  WARN: CSV4C fetch failed ({reason}) and no cached CSV4C data was found; skipping CSV4C.")
+
+
 def merge_csv4c_set(
     set_metas: list[dict[str, Any]],
     cards_by_set: dict[str, list[dict[str, Any]]],
 ) -> None:
     print("\nStage 2: Fetching Simplified Chinese 'Reward Round' (CSV4C) from PriceCharting...")
     prods: list[dict[str, Any]] = []
-    for cursor in (0, 150, 300):
-        url = f"https://www.pricecharting.com/console/pokemon-chinese-csv4c?sort=model-number&cursor={cursor}&format=json"
-        req = urllib.request.Request(url, headers={"User-Agent": PC_UA})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            batch = json.loads(r.read().decode("utf-8")).get("products", [])
-        if not batch:
-            break
-        prods.extend(batch)
+    try:
+        for cursor in (0, 150, 300):
+            url = f"https://www.pricecharting.com/console/pokemon-chinese-csv4c?sort=model-number&cursor={cursor}&format=json"
+            req = urllib.request.Request(url, headers={"User-Agent": PC_UA})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                batch = json.loads(r.read().decode("utf-8")).get("products", [])
+            if not batch:
+                break
+            prods.extend(batch)
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as exc:
+        _preserve_existing_csv4c(set_metas, cards_by_set, str(exc))
+        return
+
+    if not prods:
+        _preserve_existing_csv4c(set_metas, cards_by_set, "empty product list")
+        return
 
     # Build fallback Scarlet & Violet artwork index from in-memory English SV sets
     fallback_imgs: dict[str, str] = {}
