@@ -1023,6 +1023,42 @@ button, input, select, textarea {
   color: var(--text-secondary);
 }
 
+.swipe-back-indicator {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  z-index: 60;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-56px, -50%, 0) scale(0.85);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.2s ease,
+    background-color 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+  will-change: transform, opacity;
+}
+
+.swipe-back-indicator[data-dragging='true'] {
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.swipe-back-indicator[data-ready='true'] {
+  background: var(--text);
+  color: #FFFFFF;
+  border-color: var(--text);
+}
+
 .toast {
   position: fixed;
   bottom: 24px;

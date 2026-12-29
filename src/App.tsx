@@ -32,6 +32,7 @@ import { formatUsdWhole, getItemPrice } from './data/prices';
 import { useCollectionStore } from './hooks/useCollectionStore';
 import { useGitHubSync } from './hooks/useGitHubSync';
 import { usePwaInstall } from './hooks/usePwaInstall';
+import { useSwipeBack } from './hooks/useSwipeBack';
 import type { CatalogItem, CollectionId, ItemStatus, TopLevelShelfId } from './types';
 import { CollectionOverview, type OverviewCardGroup } from './components/CollectionOverview';
 import { PokemonSetsOverview } from './components/PokemonSetsOverview';
@@ -161,6 +162,7 @@ export default function App() {
   const toastTimerRef = useRef<number | null>(null);
   const scrollPositionsRef = useRef<Record<string, number>>({});
   const pendingScrollYRef = useRef<number | null>(null);
+  const swipeIndicatorRef = useRef<HTMLDivElement | null>(null);
 
   const [visibleLimit, setVisibleLimit] = useState(120);
   const viewKey = `${activeShelf}::${activeSubSeries}`;
@@ -473,6 +475,21 @@ export default function App() {
     }
     setVisibleLimit(120);
   };
+
+  const hasOpenModal = Boolean(selectedItemId) || showAddModal || showGitHubModal;
+
+  useSwipeBack({
+    enabled: activeShelf !== 'overview' && !hasOpenModal,
+    onBack: () => {
+      if (activeShelf === 'overview') return;
+      if (activeSubSeries !== 'all') {
+        selectSubSeries('all');
+      } else {
+        selectTopShelf('overview');
+      }
+    },
+    indicatorRef: swipeIndicatorRef,
+  });
 
   const defaultAddCollectionId: CollectionId =
     activeSubCollection?.id ??
@@ -1164,6 +1181,14 @@ export default function App() {
           onClose={() => setShowGitHubModal(false)}
         />
       )}
+
+      <div
+        ref={swipeIndicatorRef}
+        className="swipe-back-indicator"
+        aria-hidden="true"
+      >
+        <ArrowLeft size={20} />
+      </div>
 
       {toast && <div className="toast">{toast}</div>}
     </div>
