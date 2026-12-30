@@ -283,14 +283,6 @@ EXPLICIT_AV_ITEM_MAP: dict[str, str] = {
     "sonny-lim-enjoy-the-moment-2022-secret": "page-59-10-friendship-work-with-sonny-angel",
     "sonny-lim-creatures-series-2022-secret": "page-69-13-peanut",
     "sonny-lim-harvest-series-2021-secret": "page-51-09-happiness",
-    "sonny-lim-halloween-series-2021-secret": "page-41-07-rabbit-pumpkin-orange",
-    "sonny-lim-halloween-series-2021-secret-purple": "page-41-08-rabbit-pumpkin-purple",
-    "sonny-lim-halloween-series-2021-secret-green": "page-41-09-rabbit-pumpkin-green",
-    "sonny-lim-halloween-series-2021-secret-pink": "page-41-14-rabbit-pumpkin-pink",
-    "sonny-lim-halloween-series-2021-robby": "page-41-10-pumpkin-pants-robby-angel-orange",
-    "sonny-lim-halloween-series-2021-robby-purple": "page-41-11-pumpkin-pants-robby-angel-purple",
-    "sonny-lim-halloween-series-2021-robby-green": "page-41-12-pumpkin-pants-robby-angel-green",
-    "sonny-lim-halloween-series-2021-robby-pink": "page-41-13-pumpkin-pants-robby-angel-pink",
     "sonny-lim-in-wonderland-series-2020-secret": "page-55-07-humpty-dumpty",
     "sonny-lim-cactus-series-2020-secret": "page-46-13-mexican-cactus",
     "sonny-lim-cactus-series-2020-robby": "page-46-18-cactus-robby-angel",
@@ -309,7 +301,6 @@ EXPLICIT_AV_ITEM_MAP: dict[str, str] = {
     "sonny-lim-christmas-series-2016-secret": "page-33-05-santa-claus",
     "sonny-lim-christmas-series-2017-secret": "page-31-26-wood-doll-santa",
     "sonny-lim-christmas-series-2018-secret": "page-31-13-classic-santa",
-    "sonny-lim-christmas-presents-from-2020-robby": "page-31-08-angel-robby-angel",
     "sonny-vin-halloween-series-2015-glow-in-the-dark-vampire": "page-42-19-vampire",
     "sonny-vin-easter-series-2017-easter-clover": "page-40-27-clover-field-2017",
     "sonny-vin-easter-series-2017-easter-egg": "page-40-25-egg-bonnet-2017",
@@ -879,6 +870,7 @@ def main() -> None:
         is_robby = "robby" in nm.lower() or bool(ov.get("isRobby"))
         is_sec = is_robby or bool(ov.get("isSecret")) or ("secret" in nm.lower())
         av_records.append({
+            "name": nm,
             "series": ser,
             "ser_toks": ser_toks(ser),
             "ser_years": set(re.findall(r"20\d\d", ser)),
@@ -983,10 +975,15 @@ def main() -> None:
                 if not st or not rec["ser_toks"]:
                     continue
                 ser_sc = len(st & rec["ser_toks"]) / len(st | rec["ser_toks"])
+                if st <= rec["ser_toks"]:
+                    ser_sc = max(ser_sc, 0.9)
                 if ser_sc < 0.55:
                     continue
-            if is_robby:
-                n_sc = 1.0
+            if nm.strip().lower() == rec["name"].strip().lower():
+                n_sc = 2.0
+            elif is_robby:
+                inter = len(nt & rec["name_toks"]) if nt and rec["name_toks"] else 0
+                n_sc = (inter / max(len(nt), len(rec["name_toks"]))) if inter else 0.5
             elif is_sec and ("secret" in nm.lower() and not (nt - st)):
                 n_sc = 0.9
             else:

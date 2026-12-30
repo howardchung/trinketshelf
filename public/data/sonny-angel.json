@@ -10089,7 +10089,7 @@
     {
       "id": "sonny-lim-halloween-series-2021-secret",
       "collectionId": "sonny-lim-halloween-series-2021",
-      "name": "Pumpkin Rabbit (Orange)",
+      "name": "Rabbit Pumpkin (Orange)",
       "series": "Halloween Series(2021)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-halloween-series-2021-secret.webp",
@@ -10100,7 +10100,7 @@
     {
       "id": "sonny-lim-halloween-series-2021-robby",
       "collectionId": "sonny-lim-halloween-series-2021",
-      "name": "Pumpkin Pants Robby (Orange)",
+      "name": "Pumpkin Pants Robby Angel (Orange)",
       "series": "Halloween Series(2021)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-halloween-series-2021-robby.webp",
@@ -10199,7 +10199,7 @@
     {
       "id": "sonny-lim-christmas-presents-from-2020-robby",
       "collectionId": "sonny-lim-christmas-presents-from-2020",
-      "name": "Robby Angel (Christmas Presents from (2020))",
+      "name": "Angel Robby Angel",
       "series": "Christmas Presents from (2020)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-christmas-presents-from-2020-robby.webp",
@@ -10705,7 +10705,7 @@
     {
       "id": "sonny-lim-halloween-series-2021-secret-purple",
       "collectionId": "sonny-lim-halloween-series-2021",
-      "name": "Pumpkin Rabbit (Purple)",
+      "name": "Rabbit Pumpkin (Purple)",
       "series": "Halloween Series(2021)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-halloween-series-2021-secret-purple.webp",
@@ -10716,7 +10716,7 @@
     {
       "id": "sonny-lim-halloween-series-2021-robby-purple",
       "collectionId": "sonny-lim-halloween-series-2021",
-      "name": "Pumpkin Pants Robby (Purple)",
+      "name": "Pumpkin Pants Robby Angel (Purple)",
       "series": "Halloween Series(2021)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-halloween-series-2021-robby-purple.webp",
@@ -10727,7 +10727,7 @@
     {
       "id": "sonny-lim-halloween-series-2021-secret-green",
       "collectionId": "sonny-lim-halloween-series-2021",
-      "name": "Pumpkin Rabbit (Green)",
+      "name": "Rabbit Pumpkin (Green)",
       "series": "Halloween Series(2021)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-halloween-series-2021-secret-green.webp",
@@ -10738,7 +10738,7 @@
     {
       "id": "sonny-lim-halloween-series-2021-robby-green",
       "collectionId": "sonny-lim-halloween-series-2021",
-      "name": "Pumpkin Pants Robby (Green)",
+      "name": "Pumpkin Pants Robby Angel (Green)",
       "series": "Halloween Series(2021)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-halloween-series-2021-robby-green.webp",
@@ -10749,7 +10749,7 @@
     {
       "id": "sonny-lim-halloween-series-2021-secret-pink",
       "collectionId": "sonny-lim-halloween-series-2021",
-      "name": "Pumpkin Rabbit (Pink)",
+      "name": "Rabbit Pumpkin (Pink)",
       "series": "Halloween Series(2021)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-halloween-series-2021-secret-pink.webp",
@@ -10760,7 +10760,7 @@
     {
       "id": "sonny-lim-halloween-series-2021-robby-pink",
       "collectionId": "sonny-lim-halloween-series-2021",
-      "name": "Pumpkin Pants Robby (Pink)",
+      "name": "Pumpkin Pants Robby Angel (Pink)",
       "series": "Halloween Series(2021)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-halloween-series-2021-robby-pink.webp",
@@ -13774,11 +13774,11 @@
     {
       "id": "sonny-vin-valentine-s-chocolate-2016-berry-chocolate",
       "collectionId": "sonny-vin-valentine-s-chocolate-2016",
-      "name": "Berry Chocolate",
+      "name": "Berrys Chocolate",
       "series": "Valentine's Chocolate (2016)",
       "rarity": "Special",
       "image": "/images/sonny-vin-valentine-s-chocolate-2016-berry-chocolate.webp",
-      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/valentine-mixed-user-sources/orange-chocolate.png",
+      "imageSourceUrl": "https://angelvaulttracker.com/app/assets/manual/valentine-mixed-user-sources/berrys-chocolate.png",
       "sourceUrl": "https://toysez.com/collections/sonny-angel",
       "priceSourceUrl": "https://toysez.com/products/sonny-angel-valentines-day-series-2016-berry-chocolate-confirmed-style"
     },
