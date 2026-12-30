@@ -808,6 +808,7 @@ def main() -> None:
     # --- Stage 3: Upgrade remaining non-official images to Angel Vault PNGs + enforce curated removals ---
     print("\nStage 3: Upgrading non-official images & enforcing catalog hygiene...")
     av_records = []
+    current_av_urls: set[str] = set()
     for x in av_items:
         ov = manual_overrides.get(x["id"]) or {}
         ser = ov.get("displaySeries") or ov.get("series") or x.get("series", "")
@@ -818,6 +819,7 @@ def main() -> None:
             url = f"{AV_ORIGIN}/{urllib.parse.quote(imgmap[x['id']]['path'].lstrip('./'), safe='/')}"
         if not url:
             continue
+        current_av_urls.add(url)
         nm = ov.get("name") or x.get("name", "")
         is_robby = "robby" in nm.lower() or bool(ov.get("isRobby"))
         is_sec = is_robby or bool(ov.get("isSecret")) or ("secret" in nm.lower())
@@ -882,8 +884,10 @@ def main() -> None:
             except Exception:
                 pass
 
-        # Upgrade non-official / non-AV image to Angel Vault PNG if a match exists
-        if "sonnyangel.com" in src or "angelvaulttracker.com" in src:
+        # Upgrade non-official or stale Angel Vault image to current Angel Vault PNG if a match exists
+        if "sonnyangel.com" in src:
+            continue
+        if "angelvaulttracker.com" in src and src in current_av_urls:
             continue
         cid = it["collectionId"]
         nm = it["name"]
