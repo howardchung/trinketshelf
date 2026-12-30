@@ -4259,7 +4259,7 @@
     {
       "id": "sonny-fruit-sprout",
       "collectionId": "sonny-fruit",
-      "name": "Sprout",
+      "name": "Seed Leaf",
       "series": "Fruit Series",
       "rarity": "Secret",
       "image": "/images/sonny-fruit-sprout.webp",
@@ -4347,7 +4347,7 @@
     {
       "id": "sonny-sweets-chef",
       "collectionId": "sonny-sweets",
-      "name": "Chef",
+      "name": "Patissier",
       "series": "Sweets Series",
       "rarity": "Secret",
       "image": "/images/sonny-sweets-chef.webp",
@@ -5315,7 +5315,7 @@
     {
       "id": "sonny-hip-looking-back-2024-secret",
       "collectionId": "sonny-hip-looking-back-2024",
-      "name": "Squirrel",
+      "name": "Chipmunk",
       "series": "Hippers · Looking Back (2024)",
       "rarity": "Secret",
       "image": "/images/sonny-hip-looking-back-2024-secret.webp",
@@ -5337,7 +5337,7 @@
     {
       "id": "sonny-hip-harvest-2022-secret",
       "collectionId": "sonny-hip-harvest-2022",
-      "name": "Harvest Sprout",
+      "name": "Seed Leaf",
       "series": "Hippers · Harvest (2022)",
       "rarity": "Secret",
       "image": "/images/sonny-hip-harvest-2022-secret.webp",
@@ -9495,7 +9495,7 @@
     {
       "id": "sonny-lim-cat-christmas-series-secret",
       "collectionId": "sonny-lim-cat-christmas-series",
-      "name": "Cat Christmas Series Secret",
+      "name": "Silver Tabby",
       "series": "Cat Christmas Series",
       "rarity": "Secret",
       "image": "/images/sonny-lim-cat-christmas-series-secret.webp",
@@ -9517,7 +9517,7 @@
     {
       "id": "sonny-lim-summer-vacation-series-sun-kissed-style-secret",
       "collectionId": "sonny-lim-summer-vacation-series-sun-kissed-style",
-      "name": "Summer Vacation Series Sun-Kissed Style Secret",
+      "name": "Unicorn",
       "series": "Summer Vacation Series Sun-Kissed Style",
       "rarity": "Secret",
       "image": "/images/sonny-lim-summer-vacation-series-sun-kissed-style-secret.webp",
@@ -9539,7 +9539,7 @@
     {
       "id": "sonny-lim-strawberry-love-series-secret",
       "collectionId": "sonny-lim-strawberry-love-series",
-      "name": "Strawberry Love Series Secret",
+      "name": "Strawberry Jam",
       "series": "Strawberry Love Series",
       "rarity": "Secret",
       "image": "/images/sonny-lim-strawberry-love-series-secret.webp",
@@ -9605,7 +9605,7 @@
     {
       "id": "sonny-lim-pumpkin-patch-series-secret",
       "collectionId": "sonny-lim-pumpkin-patch-series",
-      "name": "Pumpkin Patch Series Secret",
+      "name": "Ghost",
       "series": "Pumpkin Patch Series",
       "rarity": "Secret",
       "image": "/images/sonny-lim-pumpkin-patch-series-secret.webp",
@@ -9726,7 +9726,7 @@
     {
       "id": "sonny-lim-dinosaur-2024-secret",
       "collectionId": "sonny-lim-dinosaur-2024",
-      "name": "Newborn Baby Brachiosaurus",
+      "name": "Dino Hatchling",
       "series": "Dinosaur(2024)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-dinosaur-2024-secret.webp",
@@ -9924,7 +9924,7 @@
     {
       "id": "sonny-lim-enjoy-the-moment-2022-secret",
       "collectionId": "sonny-lim-enjoy-the-moment-2022",
-      "name": "Enjoy the Moment (2022) Secret",
+      "name": "Friendship Work With Sonny Angel",
       "series": "Enjoy the Moment (2022)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-enjoy-the-moment-2022-secret.webp",
@@ -10232,7 +10232,7 @@
     {
       "id": "sonny-lim-in-wonderland-series-2020-secret",
       "collectionId": "sonny-lim-in-wonderland-series-2020",
-      "name": "Wonderland Egg",
+      "name": "Humpty Dumpty",
       "series": "in Wonderland Series (2020)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-in-wonderland-series-2020-secret.webp",
@@ -10298,7 +10298,7 @@
     {
       "id": "sonny-lim-valentine-series-2020-secret",
       "collectionId": "sonny-lim-valentine-series-2020",
-      "name": "Valentine Series (2020) Secret",
+      "name": "Chocolate Toy Poodle",
       "series": "Valentine Series (2020)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-valentine-series-2020-secret.webp",
@@ -10320,7 +10320,7 @@
     {
       "id": "sonny-lim-christmas-series-2019-secret",
       "collectionId": "sonny-lim-christmas-series-2019",
-      "name": "Christmas Series (2019) Secret",
+      "name": "Wool Snowman",
       "series": "Christmas Series (2019)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-christmas-series-2019-secret.webp",
@@ -10342,7 +10342,7 @@
     {
       "id": "sonny-lim-new-york-series-secret",
       "collectionId": "sonny-lim-new-york-series",
-      "name": "New York Series Secret",
+      "name": "NY Bull",
       "series": "New York Series",
       "rarity": "Secret",
       "image": "/images/sonny-lim-new-york-series-secret.webp",
@@ -10364,7 +10364,7 @@
     {
       "id": "sonny-lim-circus-series-secret",
       "collectionId": "sonny-lim-circus-series",
-      "name": "Circus Rabbit (Secret)",
+      "name": "Silk Hat Rabbit",
       "series": "Circus Series",
       "rarity": "Secret",
       "image": "/images/sonny-lim-circus-series-secret.webp",
@@ -10441,7 +10441,7 @@
     {
       "id": "sonny-lim-valentine-s-day-series-2017-secret",
       "collectionId": "sonny-lim-valentine-s-day-series-2017",
-      "name": "Secret Pink Cat",
+      "name": "Sweet Kitty",
       "series": "Valentine's Day Series 2017",
       "rarity": "Secret",
       "image": "/images/sonny-lim-valentine-s-day-series-2017-secret.webp",
@@ -10485,7 +10485,7 @@
     {
       "id": "sonny-lim-summer-vacation-series-2017-secret",
       "collectionId": "sonny-lim-summer-vacation-series-2017",
-      "name": "Summer Vacation Series 2017 Secret",
+      "name": "White Swimwear",
       "series": "Summer Vacation Series 2017",
       "rarity": "Secret",
       "image": "/images/sonny-lim-summer-vacation-series-2017-secret.webp",
@@ -10507,7 +10507,7 @@
     {
       "id": "sonny-lim-summer-series-2018-secret",
       "collectionId": "sonny-lim-summer-series-2018",
-      "name": "Summer Series (2018) Secret",
+      "name": "Sailor",
       "series": "Summer Series (2018)",
       "rarity": "Secret",
       "image": "/images/sonny-lim-summer-series-2018-secret.webp",
@@ -10529,7 +10529,7 @@
     {
       "id": "sonny-lim-christmas-series-2016-secret",
       "collectionId": "sonny-lim-christmas-series-2016",
-      "name": "Christmas Series 2016 Secret",
+      "name": "Santa Claus",
       "series": "Christmas Series 2016",
       "rarity": "Secret",
       "image": "/images/sonny-lim-christmas-series-2016-secret.webp",
@@ -10551,7 +10551,7 @@
     {
       "id": "sonny-lim-christmas-series-2017-secret",
       "collectionId": "sonny-lim-christmas-series-2017",
-      "name": "Christmas Series 2017 Secret",
+      "name": "Wood Doll Santa",
       "series": "Christmas Series 2017",
       "rarity": "Secret",
       "image": "/images/sonny-lim-christmas-series-2017-secret.webp",
@@ -10573,7 +10573,7 @@
     {
       "id": "sonny-lim-christmas-series-2018-secret",
       "collectionId": "sonny-lim-christmas-series-2018",
-      "name": "Christmas Series 2018 Secret",
+      "name": "Classic Santa",
       "series": "Christmas Series 2018",
       "rarity": "Secret",
       "image": "/images/sonny-lim-christmas-series-2018-secret.webp",
@@ -13389,7 +13389,7 @@
     {
       "id": "sonny-vin-halloween-series-2015-glow-in-the-dark-vampire",
       "collectionId": "sonny-vin-halloween-series-2015",
-      "name": "Glow-in-the-Dark Vampire",
+      "name": "Vampire",
       "series": "Halloween Series (2015)",
       "rarity": "Secret",
       "image": "/images/sonny-vin-halloween-series-2015-glow-in-the-dark-vampire.webp",
@@ -13620,7 +13620,7 @@
     {
       "id": "sonny-vin-easter-series-2017-easter-clover",
       "collectionId": "sonny-vin-easter-series-2017",
-      "name": "Easter Clover",
+      "name": "Clover Field",
       "series": "Easter Series (2017)",
       "rarity": "Special",
       "image": "/images/sonny-vin-easter-series-2017-easter-clover.webp",
@@ -13642,7 +13642,7 @@
     {
       "id": "sonny-vin-easter-series-2017-easter-egg",
       "collectionId": "sonny-vin-easter-series-2017",
-      "name": "Easter Egg",
+      "name": "Egg Bonnet",
       "series": "Easter Series (2017)",
       "rarity": "Special",
       "image": "/images/sonny-vin-easter-series-2017-easter-egg.webp",
@@ -13741,7 +13741,7 @@
     {
       "id": "sonny-vin-easter-series-2018-egg-paint-easter-egg-secret",
       "collectionId": "sonny-vin-easter-series-2018-egg-paint",
-      "name": "Easter Egg Secret",
+      "name": "Hatched Egg",
       "series": "Easter Series (2018) · Egg Paint",
       "rarity": "Secret",
       "image": "/images/sonny-vin-easter-series-2018-egg-paint-easter-egg-secret.webp",
