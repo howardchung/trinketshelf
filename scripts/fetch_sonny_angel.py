@@ -283,6 +283,14 @@ EXPLICIT_AV_ITEM_MAP: dict[str, str] = {
     "sonny-lim-enjoy-the-moment-2022-secret": "page-59-10-friendship-work-with-sonny-angel",
     "sonny-lim-creatures-series-2022-secret": "page-69-13-peanut",
     "sonny-lim-harvest-series-2021-secret": "page-51-09-happiness",
+    "sonny-lim-halloween-series-2021-secret": "page-41-07-rabbit-pumpkin-orange",
+    "sonny-lim-halloween-series-2021-secret-purple": "page-41-08-rabbit-pumpkin-purple",
+    "sonny-lim-halloween-series-2021-secret-green": "page-41-09-rabbit-pumpkin-green",
+    "sonny-lim-halloween-series-2021-secret-pink": "page-41-14-rabbit-pumpkin-pink",
+    "sonny-lim-halloween-series-2021-robby": "page-41-10-pumpkin-pants-robby-angel-orange",
+    "sonny-lim-halloween-series-2021-robby-purple": "page-41-11-pumpkin-pants-robby-angel-purple",
+    "sonny-lim-halloween-series-2021-robby-green": "page-41-12-pumpkin-pants-robby-angel-green",
+    "sonny-lim-halloween-series-2021-robby-pink": "page-41-13-pumpkin-pants-robby-angel-pink",
     "sonny-lim-in-wonderland-series-2020-secret": "page-55-07-humpty-dumpty",
     "sonny-lim-cactus-series-2020-secret": "page-46-13-mexican-cactus",
     "sonny-lim-cactus-series-2020-robby": "page-46-18-cactus-robby-angel",
@@ -301,7 +309,12 @@ EXPLICIT_AV_ITEM_MAP: dict[str, str] = {
     "sonny-lim-christmas-series-2016-secret": "page-33-05-santa-claus",
     "sonny-lim-christmas-series-2017-secret": "page-31-26-wood-doll-santa",
     "sonny-lim-christmas-series-2018-secret": "page-31-13-classic-santa",
+    "sonny-lim-christmas-presents-from-2020-robby": "page-31-08-angel-robby-angel",
     "sonny-vin-halloween-series-2015-glow-in-the-dark-vampire": "page-42-19-vampire",
+    "sonny-vin-easter-series-2017-easter-clover": "page-40-27-clover-field-2017",
+    "sonny-vin-easter-series-2017-easter-egg": "page-40-25-egg-bonnet-2017",
+    "sonny-vin-easter-series-2018-egg-paint-easter-bunny": "page-39-08-easter-bunny",
+    "sonny-vin-easter-series-2018-egg-paint-easter-lamb": "page-39-11-easter-lamb",
     "sonny-vin-easter-series-2018-egg-paint-hatched-egg": "page-39-22-hatched-egg",
     "sonny-vin-easter-series-2018-egg-paint-easter-bunny-secret": "page-39-21-easter-bunny",
     "sonny-vin-easter-series-2018-egg-paint-easter-egg-secret": "page-39-09-hoiched-eada",
@@ -925,21 +938,26 @@ def main() -> None:
             except Exception:
                 pass
 
-        # Upgrade non-official / non-AV image to Angel Vault PNG if a match exists
-        if "sonnyangel.com" in src or "angelvaulttracker.com" in src:
-            continue
+        # Enforce explicit Angel Vault item mappings (even if currently using a wrong AV URL)
         explicit_av_id = EXPLICIT_AV_ITEM_MAP.get(it["id"])
         if explicit_av_id and explicit_av_id in av_url_by_id:
             target_url = av_url_by_id[explicit_av_id]
-            try:
-                out_p = PUBLIC_IMG_DIR / f"{it['id']}.webp"
-                if save_webp_from_url(target_url, out_p, dry_run=args.dry_run):
-                    it["image"] = f"/images/{it['id']}.webp"
-                    it["imageSourceUrl"] = target_url
-                    switched_nonofficial += 1
-                    continue
-            except Exception:
-                pass
+            if src != target_url or args.refresh_images:
+                try:
+                    out_p = PUBLIC_IMG_DIR / f"{it['id']}.webp"
+                    if save_webp_from_url(target_url, out_p, dry_run=args.dry_run):
+                        it["image"] = f"/images/{it['id']}.webp"
+                        it["imageSourceUrl"] = target_url
+                        switched_nonofficial += 1
+                        continue
+                except Exception:
+                    pass
+            else:
+                continue
+
+        # Upgrade non-official / non-AV image to Angel Vault PNG if a match exists
+        if "sonnyangel.com" in src or "angelvaulttracker.com" in src:
+            continue
         cid = it["collectionId"]
         nm = it["name"]
         ser = it["series"]
