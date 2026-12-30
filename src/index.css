@@ -16,10 +16,6 @@
   --wishlist-text: #B9314F;
   --wishlist-border: #F7C2CE;
 
-  --purchased-bg: #E6F2FE;
-  --purchased-text: #1D5FA7;
-  --purchased-border: #B3D4FC;
-
   --dup-bg: #F0ECFA;
   --dup-text: #5B3FA6;
   --dup-border: #D4C7F2;
@@ -663,10 +659,6 @@ button, input, select, textarea {
   border-color: var(--wishlist-border);
 }
 
-.item-card.status-purchased {
-  border-color: var(--purchased-border);
-}
-
 .item-card.status-duplicate {
   border-color: var(--dup-border);
 }
@@ -742,18 +734,6 @@ button, input, select, textarea {
   border-radius: var(--radius-pill);
   background: var(--text);
   color: #FFFFFF;
-}
-
-.purchased-badge {
-  font-size: 0.68rem;
-  font-weight: 700;
-  padding: 3px 8px;
-  border-radius: var(--radius-pill);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  background: var(--purchased-bg);
-  color: var(--purchased-text);
-  border: 1px solid var(--purchased-border);
 }
 
 .item-body {
@@ -850,18 +830,6 @@ button, input, select, textarea {
   background: var(--wishlist-bg);
   color: var(--wishlist-text);
   border-color: var(--wishlist-border);
-}
-
-.quick-btn.active-purchased {
-  background: var(--purchased-bg);
-  color: var(--purchased-text);
-  border-color: var(--purchased-border);
-}
-
-.quick-btn.quick-btn-purchase:hover {
-  background: var(--purchased-bg);
-  color: var(--purchased-text);
-  border-color: var(--purchased-border);
 }
 
 /* Modals */
@@ -963,10 +931,6 @@ button, input, select, textarea {
   transition: all 0.15s ease;
 }
 
-.status-option:last-child:nth-child(odd) {
-  grid-column: 1 / -1;
-}
-
 .status-option.selected-unowned {
   background: var(--surface-muted);
   border-color: var(--text);
@@ -983,12 +947,6 @@ button, input, select, textarea {
   background: var(--wishlist-bg);
   border-color: var(--wishlist-text);
   color: var(--wishlist-text);
-}
-
-.status-option.selected-purchased {
-  background: var(--purchased-bg);
-  border-color: var(--purchased-text);
-  color: var(--purchased-text);
 }
 
 .status-option.selected-duplicate {

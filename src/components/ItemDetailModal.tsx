@@ -1,4 +1,4 @@
-import { Check, Circle, ExternalLink, Heart, Image as ImageIcon, Repeat, ShoppingBag, Trash2, X } from 'lucide-react';
+import { Check, Circle, ExternalLink, Heart, Image as ImageIcon, Repeat, Trash2, X } from 'lucide-react';
 import { formatUsd, getItemPrice, isEstimatedPrice } from '../data/prices';
 import { getItemProvenanceLinks } from '../data/sources';
 import type { CatalogItem, CollectionMeta, ItemStatus, ItemTrackingState } from '../types';
@@ -16,7 +16,6 @@ const STATUS_OPTIONS: { value: ItemStatus; label: string; icon: typeof Check }[]
   { value: 'unowned', label: 'Not Owned', icon: Circle },
   { value: 'owned', label: 'Owned', icon: Check },
   { value: 'wishlist', label: 'Wishlist / ISO', icon: Heart },
-  { value: 'purchased', label: 'Purchased', icon: ShoppingBag },
   { value: 'duplicate', label: 'For Trade / Dup', icon: Repeat },
 ];
 
@@ -28,10 +27,7 @@ export function ItemDetailModal({
   onDeleteCustom,
   onClose,
 }: ItemDetailModalProps) {
-  const showQty =
-    tracking.status === 'owned' ||
-    tracking.status === 'purchased' ||
-    tracking.status === 'duplicate';
+  const showQty = tracking.status === 'owned' || tracking.status === 'duplicate';
   const defaultPrice = getItemPrice(item.id, undefined, item.price);
   const effectivePrice = getItemPrice(item.id, tracking.customPrice, item.price);
   const isDefaultEst = isEstimatedPrice(item.id, undefined, item.price);
@@ -223,7 +219,7 @@ export function ItemDetailModal({
 
               <div className="field-group" style={{ flex: 1, minWidth: 150 }}>
                 <label className="field-label" htmlFor="acquired-date">
-                  {tracking.status === 'purchased' ? 'Purchase Date' : 'Acquired Date'}
+                  Acquired Date
                 </label>
                 <input
                   id="acquired-date"

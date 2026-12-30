@@ -93,7 +93,7 @@ export function useCollectionStore() {
         const next: ItemTrackingState = { ...current, ...patch };
 
         if (patch.status) {
-          if ((patch.status === 'owned' || patch.status === 'purchased') && next.quantity < 1) {
+          if (patch.status === 'owned' && next.quantity < 1) {
             next.quantity = 1;
             if (!next.acquiredDate) {
               next.acquiredDate = new Date().toISOString().slice(0, 10);
@@ -122,7 +122,7 @@ export function useCollectionStore() {
   );
 
   const toggleStatusQuick = useCallback(
-    (itemId: string, target: 'owned' | 'wishlist' | 'purchased', cachedPrice?: number) => {
+    (itemId: string, target: 'owned' | 'wishlist', cachedPrice?: number) => {
       const current = store.tracking[itemId] ?? EMPTY_TRACKING;
       const nextStatus: ItemStatus = current.status === target ? 'unowned' : target;
       updateTracking(itemId, {
@@ -143,17 +143,11 @@ export function useCollectionStore() {
         ...prev.tracking,
         [id]: {
           status: initialStatus,
-          quantity:
-            initialStatus === 'owned' || initialStatus === 'purchased'
-              ? 1
-              : initialStatus === 'duplicate'
-              ? 2
-              : 0,
+          quantity: initialStatus === 'owned' ? 1 : initialStatus === 'duplicate' ? 2 : 0,
           notes: '',
-          acquiredDate:
-            initialStatus === 'owned' || initialStatus === 'purchased' || initialStatus === 'duplicate'
-              ? new Date().toISOString().slice(0, 10)
-              : undefined,
+          acquiredDate: initialStatus === 'owned' || initialStatus === 'duplicate'
+            ? new Date().toISOString().slice(0, 10)
+            : undefined,
         },
       },
     }));

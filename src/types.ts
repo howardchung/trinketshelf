@@ -29,7 +29,7 @@ export type CollectionId =
   | `smiski-${string}`
   | `pkmn-${string}`;
 
-export type ItemStatus = 'unowned' | 'owned' | 'wishlist' | 'purchased' | 'duplicate';
+export type ItemStatus = 'unowned' | 'owned' | 'wishlist' | 'duplicate';
 
 export type ItemRarity = 'Regular' | 'Special' | 'Lucky' | 'Secret';
 
