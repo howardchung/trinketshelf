@@ -154,7 +154,7 @@ BACKFILL_SPECS: list[tuple[str, str, str, list[tuple[str, str, str]]]] = [
         ("Mouse 2020", "Mouse 2020", "Special"),
         ("Cow 2021", "Cow 2021", "Special"),
         ("Tiger 2022", "Tiger 2022", "Special"),
-        ("Robby 2023", "Robby 2023", "Secret"),
+        ("Rabbit 2023", "Rabbit 2023", "Special"),
         ("Dragon 2024", "Dragon 2024", "Special"),
     ]),
     ("sonny-lim-animal-series-ver-3-special-color", "Animal Series ver.3 Special Color", "Animal Series Ver. 3 Special Color", [
@@ -638,8 +638,15 @@ def main() -> None:
             if not matches:
                 continue
             av_it = matches[-1]
+            existing_same_name = next(
+                (x for x in items_list if x["collectionId"] == col_id and x["name"].lower() == disp_name.lower()),
+                None,
+            )
             if new_id in existing_by_id:
                 maybe_upgrade_existing(existing_by_id[new_id], av_it)
+                continue
+            if existing_same_name is not None:
+                maybe_upgrade_existing(existing_same_name, av_it)
                 continue
             out_img = PUBLIC_IMG_DIR / f"{new_id}.webp"
             src_img_url = download_av_image(av_it, imgmap, manual_overrides, out_img, dry_run=args.dry_run)
