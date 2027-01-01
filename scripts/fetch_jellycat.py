@@ -36,7 +36,6 @@ JELLYCAT_SKIP = (
     "puzzle", "mug", "pacifier", "teether", "crib", "mobile", "robe",
     "slipper", "hat", "costume", "outfit", "playmat", "pillow", "cushion",
     "lamp", "gigantic", "plush toys", "soft toys", "bundle", "set of", "hc",
-    "assorted", "mystery", "gift card", "seasonal original",
 )
 
 STOCKISTS = [
@@ -47,39 +46,10 @@ STOCKISTS = [
     ("https://kolkid.ca/collections/jellycat/products.json?limit=250&page=1", 0.72),
 ]
 
-COLLECTION_SERIES_LABEL: dict[str, str] = {
-    "jc-amuseables": "Amuseables",
-    "jc-bashful-bunnies": "Bashful Bunnies",
-    "jc-blossom-bunnies": "Blossom Bunnies",
-    "jc-bashful-animals": "Bashful Animals",
-    "jc-bears": "Bears & Bartholomew",
-    "jc-dragons": "Dragons",
-    "jc-smudge": "Smudge",
-    "jc-bag-charms": "Bag Charms",
-    "jc-animals": "Animals & Friends",
-}
-
-
-def clean_jellycat_title(title: str) -> str:
-    s = title.strip()
-    s = re.sub(r"^Jellycat\s*[-–:|]?\s*", "", s, flags=re.I)
-    s = re.sub(r"\s+by\s+Jellycat\s*$", "", s, flags=re.I)
-    s = re.sub(r"\bKey\s*Chain\s+Bag\s+Charm\b", "Bag Charm", s, flags=re.I)
-    s = re.sub(r"\bKeyring\s+Bag\s+Charm\b", "Bag Charm", s, flags=re.I)
-    s = re.sub(r"\s*[-–]\s*\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?\s*(?:in|inch|inches|cm)\b", "", s, flags=re.I)
-    s = re.sub(r"\s*\(\s*(?:20\d\d|bashful)\s*\)\s*$", "", s, flags=re.I)
-    s = re.sub(
-        r"\s+(?:Really\s+Big|Original|Small|Medium|Large|Huge|Big|Tiny|Little)\s*$",
-        "",
-        s,
-        flags=re.I,
-    )
-    s = re.sub(r"\s+", " ", s).strip(" -–:|")
-    return s
-
 
 def jc_key(name: str) -> str:
-    s = clean_jellycat_title(name).lower()
+    s = name.lower().strip()
+    s = re.sub(r"^jellycat\s*[-–:|]?\s*", "", s)
     s = re.sub(
         r"\b(small|medium|large|huge|big|tiny|really|gigantic|original|plush|toy|soft|stuffed|animal|\d+\s*(?:in|inch|cm|\"))\b",
         " ",
@@ -89,37 +59,8 @@ def jc_key(name: str) -> str:
     return slugify(s)
 
 
-def classify_jellycat_collection(name: str) -> str:
-    nl = name.lower()
-    if "bag charm" in nl or "keychain" in nl or "keyring" in nl:
-        return "jc-bag-charms"
-    if "amuseable" in nl:
-        return "jc-amuseables"
-    if "blossom" in nl and "bunny" in nl:
-        return "jc-blossom-bunnies"
-    if "bashful" in nl and "bunny" in nl:
-        return "jc-bashful-bunnies"
-    if "bashful" in nl:
-        return "jc-bashful-animals"
-    if "dragon" in nl:
-        return "jc-dragons"
-    if "smudge" in nl:
-        return "jc-smudge"
-    if "bear" in nl or "bartholomew" in nl or "bumbly" in nl:
-        return "jc-bears"
-    return "jc-animals"
-
-
-def _is_non_plush_jellycat(tl: str) -> bool:
-    if any(bad in tl for bad in JELLYCAT_SKIP):
-        return True
-    if re.search(r"\bbag\b", tl) and "bag charm" not in tl:
-        return True
-    return False
-
-
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Sync Jellycat catalog, discover new plushies & upgrade SVG placeholders.")
+    parser = argparse.ArgumentParser(description="Sync Jellycat catalog & upgrade SVG placeholders.")
     parser.add_argument("--refresh-images", action="store_true", help="Re-download existing local WebPs.")
     parser.add_argument("--skip-prices", action="store_true", help="Skip refreshing live market prices.")
     parser.add_argument("--dry-run", action="store_true", help="Preview changes without modifying files.")
@@ -129,82 +70,41 @@ def main() -> None:
     prices: dict[str, float] = json.loads(PRICES_JSON.read_text(encoding="utf-8")) if PRICES_JSON.is_file() else {}
 
     svg_by_key = {jc_key(it["name"]): it for it in jc["items"] if it["image"].endswith(".svg")}
-    existing_keys = {jc_key(it["name"]) for it in jc["items"]}
-    used_ids = {it["id"] for it in jc["items"]}
     tasks: list[tuple[str, str]] = []
     upgraded = 0
-    discovered = 0
 
-    for url, fx in STOCKISTS:
-        host = url.split("/")[2]
-        for p in fetch_shopify_products(url):
-            title = (p.get("title") or "").strip()
-            tl = title.lower()
-            if _is_non_plush_jellycat(tl):
-                continue
-            imgs = p.get("images") or []
-            if not imgs or not imgs[0].get("src"):
-                continue
-            key = jc_key(title)
-            if not key:
-                continue
-            handle = p.get("handle", "")
-            prod_url = f"https://{host}/products/{handle}" if handle else f"https://{host}/collections/jellycat"
-            img_src = imgs[0]["src"]
-            price_val = None
-            if p.get("variants") and p["variants"][0].get("price"):
-                try:
-                    pv = float(p["variants"][0]["price"])
-                    if pv > 0:
-                        price_val = round(pv * fx, 2)
-                except Exception:
-                    pass
-
-            # 1. Upgrade existing SVG placeholder on exact normalized key match
-            it = svg_by_key.pop(key, None)
-            if it:
-                tasks.append((it["id"], img_src))
+    if svg_by_key:
+        for url, fx in STOCKISTS:
+            for p in fetch_shopify_products(url):
+                title = (p.get("title") or "").strip()
+                tl = title.lower()
+                if any(bad in tl for bad in JELLYCAT_SKIP):
+                    continue
+                imgs = p.get("images") or []
+                if not imgs or not imgs[0].get("src"):
+                    continue
+                it = svg_by_key.pop(jc_key(title), None)
+                if not it:
+                    continue
+                tasks.append((it["id"], imgs[0]["src"]))
                 old_svg = IMAGES_DIR / f"{it['id']}.svg"
                 if not args.dry_run and old_svg.exists():
                     old_svg.unlink()
                 it["image"] = f"/images/{it['id']}.webp"
-                it["sourceUrl"] = prod_url
-                it["imageSourceUrl"] = img_src
-                if price_val is not None:
-                    it["priceSourceUrl"] = prod_url
+                host = url.split("/")[2]
+                handle = p.get("handle", "")
+                it["sourceUrl"] = f"https://{host}/products/{handle}" if handle else f"https://{host}/collections/jellycat"
+                it["imageSourceUrl"] = imgs[0]["src"]
+                if p.get("variants") and p["variants"][0].get("price"):
+                    it["priceSourceUrl"] = it["sourceUrl"]
                     if it["id"] not in prices:
-                        prices[it["id"]] = price_val
+                        try:
+                            pv = float(p["variants"][0]["price"])
+                            if pv > 0:
+                                prices[it["id"]] = round(pv * fx, 2)
+                        except Exception:
+                            pass
                 upgraded += 1
-                continue
-
-            # 2. Discover newly released Jellycat plushies not yet in catalog
-            if key in existing_keys:
-                continue
-            clean_name = clean_jellycat_title(title)
-            if len(clean_name) < 3:
-                continue
-            cid = classify_jellycat_collection(clean_name)
-            iid = f"{cid}-{slugify(clean_name)}"
-            if iid in used_ids:
-                existing_keys.add(key)
-                continue
-            existing_keys.add(key)
-            used_ids.add(iid)
-            tasks.append((iid, img_src))
-            if price_val is not None:
-                prices[iid] = price_val
-            jc["items"].append({
-                "id": iid,
-                "collectionId": cid,
-                "name": clean_name,
-                "series": COLLECTION_SERIES_LABEL.get(cid, "Animals & Friends"),
-                "rarity": "Regular",
-                "image": f"/images/{iid}.webp",
-                "sourceUrl": prod_url,
-                "imageSourceUrl": img_src,
-                **({"priceSourceUrl": prod_url} if price_val is not None else {}),
-            })
-            discovered += 1
 
     queued_ids = {iid for iid, _ in tasks}
     repaired = 0
@@ -230,7 +130,7 @@ def main() -> None:
                 except Exception as exc:
                     print(f"  WARN {futs[fut]}: {exc}")
 
-    if (upgraded or discovered) and not args.dry_run:
+    if upgraded and not args.dry_run:
         JELLYCAT_JSON.write_text(json.dumps(jc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         if PRICES_JSON.is_file():
             PRICES_JSON.write_text(json.dumps(prices, indent=2) + "\n", encoding="utf-8")
@@ -239,7 +139,7 @@ def main() -> None:
     svgs = sum(1 for i in jc["items"] if i["image"].endswith(".svg"))
     print(
         f"Summary (Jellycat): {len(jc['collections'])} series, {len(jc['items'])} plushies "
-        f"({webps} WebP, {svgs} SVG | discovered=+{discovered}, upgraded_svgs={upgraded}, repaired_imgs={repaired})"
+        f"({webps} WebP, {svgs} SVG | upgraded_svgs={upgraded}, repaired_imgs={repaired})"
     )
 
     if not args.skip_prices:
