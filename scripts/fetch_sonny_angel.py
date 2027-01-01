@@ -30,6 +30,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import html as html_mod
 import io
 import json
 import re
@@ -500,6 +501,201 @@ def infer_rarity(name: str, av_item: dict, is_dup_name: bool) -> str:
     return "Special"
 
 
+# Official sonnyangel.com product pages (WordPress Tabby + FooGallery)
+SONNYANGEL_PRODUCT_PAGES: list[tuple[str, str, str, str, str, str, str, str]] = [
+    # (sonny_category, id_prefix, subtitle_prefix, url, accent, accent_soft, accent_text, emoji)
+    ("regular", "sonny-", "Regular Mini Figure Series", "https://www.sonnyangel.com/en/products/", "#E86A7D", "#FDECEF", "#A83247", "✨"),
+    ("regular", "sonny-", "Gift Mini Figure Series", "https://www.sonnyangel.com/renewal/en/products/mini-figure-gift/", "#E86A7D", "#FDECEF", "#A83247", "🎁"),
+    ("hippers", "sonny-hip-", "HIPPERS Series", "https://www.sonnyangel.com/renewal/en/products/mini-figure-hippers/", "#5B8EC9", "#ECF3FA", "#2D598A", "📎"),
+    ("limited", "sonny-lim-", "Limited Series", "https://www.sonnyangel.com/renewal/en/products/mini-figure-limited/", "#E86A7D", "#FDECEF", "#A83247", "✨"),
+    ("artist", "sonny-art-", "Artist Collection", "https://www.sonnyangel.com/renewal/en/products/artist-collection/", "#C97B63", "#FAF0EC", "#874532", "🎨"),
+    ("special", "sonny-spc-", "Special / Others", "https://www.sonnyangel.com/renewal/en/products/others/", "#C97B63", "#FAF0EC", "#874532", "✨"),
+]
+
+# Known typo / spacing normalizations on sonnyangel.com
+SA_TITLE_NORMALIZE = (
+    ("harverst", "harvest"),
+    ("newyork", "new york"),
+    ("editon", "edition"),
+)
+
+
+def _norm_sa_title(title: str) -> str:
+    s = title.lower()
+    for a, b in SA_TITLE_NORMALIZE:
+        s = s.replace(a, b)
+    return s
+
+
+def _parse_sonnyangel_tabs(page_html: str) -> list[tuple[str, list[tuple[str, str]]]]:
+    """Parse WordPress Tabby + FooGallery series tabs from a sonnyangel.com product page."""
+    tabs: list[tuple[str, list[tuple[str, str]]]] = []
+    parts = re.split(r"<h2[^>]*class=[\"'][^\"']*tabtitle[^\"']*[\"'][^>]*>", page_html)
+    for part in parts[1:]:
+        m_title = re.match(r"(.*?)</h2>", part, re.S)
+        if not m_title:
+            continue
+        title = html_mod.unescape(re.sub(r"<[^>]+>", "", m_title.group(1))).strip()
+        if not title:
+            continue
+        figs: list[tuple[str, str]] = []
+        fg_blocks = re.findall(r"<div class=\"fg-item\"[^>]*>.*?</figure></div>", part, re.S)
+        for blk in fg_blocks:
+            m_href = re.search(r"<a[^>]*href=\"([^\"]+)\"", blk)
+            if not m_href:
+                continue
+            img_url = m_href.group(1).strip()
+            m_cap = re.search(r"data-caption-title=\"([^\"]*)\"", blk)
+            m_div_cap = re.search(r"<div class=\"fg-caption-title\">(.*?)</div>", blk, re.S)
+            m_img_title = re.search(r"<img[^>]*title=\"([^\"]*)\"", blk)
+            raw_name = (
+                html_mod.unescape(m_cap.group(1)).strip()
+                if m_cap and m_cap.group(1).strip()
+                else html_mod.unescape(re.sub(r"<[^>]+>", "", m_div_cap.group(1))).strip()
+                if m_div_cap and m_div_cap.group(1).strip()
+                else html_mod.unescape(m_img_title.group(1)).strip()
+                if m_img_title and m_img_title.group(1).strip()
+                else Path(urllib.parse.urlparse(img_url).path).stem.replace("_", " ").replace("-", " ").strip()
+            )
+            if raw_name and img_url.startswith("http"):
+                figs.append((raw_name, img_url))
+        if figs:
+            tabs.append((title, figs))
+    return tabs
+
+
+def discover_sonnyangel_official_sets(data: dict, dry_run: bool = False) -> tuple[int, int]:
+    """Discover newly published Sonny Angel series directly from sonnyangel.com."""
+    existing_records: list[tuple[set[str], set[str], set[str], str]] = []
+    for c in data["collections"]:
+        nm = c.get("shortName") or c["name"].replace("Sonny Angel · ", "")
+        toks = series_tokens(_norm_sa_title(nm)) - {"unrefined"}
+        name_yrs = set(re.findall(r"20\d\d", nm))
+        rel_yrs = set(name_yrs)
+        if not rel_yrs and c.get("releaseDate"):
+            m_rel = re.match(r"(20\d\d)", c["releaseDate"])
+            if m_rel:
+                rel_yrs.add(m_rel.group(1))
+        existing_records.append((toks, name_yrs, rel_yrs, c.get("sonnyCategory") or ""))
+
+    existing_col_ids = {c["id"] for c in data["collections"]}
+    used_ids = {it["id"] for it in data["items"]}
+
+    def is_covered(title: str, cat: str) -> bool:
+        ct = series_tokens(_norm_sa_title(title)) - {"unrefined"}
+        if not ct:
+            return True
+        cy = set(re.findall(r"20\d\d", title))
+        for et, ey_name, ey_all, ecat in existing_records:
+            if not et:
+                continue
+            if (cat == "hippers") != (ecat == "hippers"):
+                continue
+            if (cat == "unrefined") != (ecat == "unrefined"):
+                continue
+            if cy and ey_name:
+                if not (cy & ey_name):
+                    continue
+            elif cy and ey_all:
+                if not any(abs(int(y1) - int(y2)) <= 1 for y1 in cy for y2 in ey_all):
+                    continue
+            if len(ct & et) / len(ct | et) >= 0.60:
+                return True
+            if cy and ey_name and (cy & ey_name) and ct <= et:
+                return True
+        return False
+
+    added_cols = 0
+    added_items = 0
+
+    for base_cat, base_prefix, sub_prefix, url, accent, accent_soft, accent_text, emoji in SONNYANGEL_PRODUCT_PAGES:
+        try:
+            page_html = fetch_bytes(url).decode("utf-8", errors="ignore")
+        except Exception as exc:
+            print(f"  WARN sonnyangel.com ({url}): {exc}")
+            continue
+
+        for raw_title, figs in _parse_sonnyangel_tabs(page_html):
+            is_unrefined = "~2018" in raw_title or "~2019" in raw_title
+            cat = "unrefined" if (base_cat == "regular" and is_unrefined) else base_cat
+            prefix = "sonny-unr-" if cat == "unrefined" else base_prefix
+
+            clean_series = re.sub(r"^Sonny Angel\s+", "", raw_title, flags=re.I).strip() or raw_title
+            slug_base = re.sub(r"^hippers\s+", "", clean_series, flags=re.I).strip() if cat == "hippers" else clean_series
+            cid = f"{prefix}{slugify(slug_base)}"
+            if cid in existing_col_ids or is_covered(raw_title, cat):
+                continue
+
+            # Infer releaseDate from upload path (/wp-content/uploads/YYYY/MM/) or title year
+            release_date: str | None = None
+            for _, img_u in figs:
+                m_up = re.search(r"/uploads/(20\d\d)/(0[1-9]|1[0-2])/", img_u)
+                if m_up:
+                    release_date = f"{m_up.group(1)}-{m_up.group(2)}"
+                    break
+            if not release_date:
+                m_yr = YEAR_RE.search(raw_title)
+                if m_yr:
+                    release_date = m_yr.group(1)
+
+            col_obj: dict[str, str] = {
+                "id": cid,
+                "name": f"Sonny Angel · {clean_series}",
+                "shortName": clean_series,
+                "parentShelf": "sonny-angel",
+                "sonnyCategory": cat,
+                "subtitle": f"{sub_prefix} ({len(figs)} figures)",
+                "maker": "Dreams Inc.",
+                "accent": accent,
+                "accentSoft": accent_soft,
+                "accentText": accent_text,
+                "emoji": emoji,
+            }
+            if release_date:
+                col_obj["releaseDate"] = release_date
+
+            data["collections"].insert(0, col_obj)
+            existing_col_ids.add(cid)
+            new_yrs = set(re.findall(r"20\d\d", raw_title))
+            existing_records.append((
+                series_tokens(_norm_sa_title(raw_title)),
+                new_yrs,
+                new_yrs or ({release_date[:4]} if release_date else set()),
+                cat,
+            ))
+            added_cols += 1
+            print(f"  [SONNYANGEL.COM] +{cid}: {clean_series} ({len(figs)} figs, release={release_date})")
+
+            for fig_name, img_url in figs:
+                iid = f"{cid}-{slugify(fig_name)}"
+                if iid in used_ids:
+                    n = 2
+                    while f"{iid}-{n}" in used_ids:
+                        n += 1
+                    iid = f"{iid}-{n}"
+                used_ids.add(iid)
+                if not dry_run:
+                    try:
+                        download_and_normalize_image(img_url, IMAGES_DIR / f"{iid}.webp", overwrite=True)
+                    except Exception as exc:
+                        print(f"  WARN sonnyangel.com {iid}: {exc}")
+                is_sec = "secret" in fig_name.lower() or "robby" in fig_name.lower()
+                data["items"].append({
+                    "id": iid,
+                    "collectionId": cid,
+                    "name": fig_name,
+                    "series": clean_series,
+                    "rarity": "Secret" if is_sec else "Regular",
+                    "image": f"/images/{iid}.webp",
+                    "sourceUrl": url,
+                    "imageSourceUrl": img_url,
+                    "priceSourceUrl": TOYSEZ_FALLBACK,
+                })
+                added_items += 1
+
+    return added_cols, added_items
+
+
 # Already-covered / alias series to skip during Toysez new-set discovery
 SKIP_TOYSEZ_SERIES = (
     "h family",
@@ -809,7 +1005,11 @@ def main() -> None:
             existing_by_id[new_it["id"]] = new_it
             extra_items += 1
 
-    # --- Part D: Discover newly released Limited series on Toysez ---
+    # --- Part D: Discover newly published official series on sonnyangel.com ---
+    print("\nStage 2: Checking sonnyangel.com & Toysez for newly released series...")
+    sa_cols, sa_items = discover_sonnyangel_official_sets(data, dry_run=args.dry_run)
+
+    # --- Part E: Discover newly released Limited series on Toysez ---
     toysez_added = discover_toysez_new_sets(data, dry_run=args.dry_run)
 
     # --- Stage 3: Upgrade remaining non-official images to Angel Vault PNGs + enforce curated removals ---
@@ -969,8 +1169,9 @@ def main() -> None:
     print(
         f"\nSummary: {tot_cols} Sonny Angel series, {tot_items} figures "
         f"(backfilled={backfilled}, added_curated={added_cols}/{added_items}, "
-        f"added_archive={extra_cols}/{extra_items}, toysez_new={toysez_added}, upgraded_overrides={upgraded_overrides}, "
-        f"switched_nonofficial={switched_nonofficial}, removed={removed_cnt}, repaired={repaired_imgs})"
+        f"added_archive={extra_cols}/{extra_items}, official_new={sa_cols}/{sa_items}, toysez_new={toysez_added}, "
+        f"upgraded_overrides={upgraded_overrides}, switched_nonofficial={switched_nonofficial}, "
+        f"removed={removed_cnt}, repaired={repaired_imgs})"
     )
 
     if not args.skip_prices:
