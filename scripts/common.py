@@ -260,6 +260,113 @@ def sync_popmart_shelf(
             })
             added += 1
 
+    # Secondary discovery source: Toysez (catches newly released series before Art Toy Familia)
+    existing_col_fig_names: list[set[str]] = []
+    for c in data["collections"]:
+        cid_c = c["id"]
+        fnames = {
+            slugify(re.sub(r"\s*\([^)]*\)", "", it["name"]))
+            for it in data["items"]
+            if it["collectionId"] == cid_c
+        }
+        if fnames:
+            existing_col_fig_names.append(fnames)
+
+    toysez_prods: list[dict] = []
+    for pg in range(1, 4):
+        batch = fetch_shopify_products(f"https://toysez.com/collections/{shelf_slug}/products.json?limit=250&page={pg}")
+        if not batch:
+            break
+        toysez_prods.extend(batch)
+        if len(batch) < 250:
+            break
+
+    tz_groups: dict[str, list[dict]] = {}
+    for p in toysez_prods:
+        t = (p.get("title") or "").strip()
+        tl = t.lower()
+        if any(bad in tl for bad in SKIP_POPMART_TITLE_WORDS) or any(bad in tl for bad in SKIP_VARIANT_WORDS):
+            continue
+        if "pop mart" in tl or "ring box" in tl:
+            continue
+        m = re.match(
+            rf"^{re.escape(shelf_label)}\s+(.+?Series(?:\s+Blocks\s+Series)?)\s*[:\-–]?\s+(.+?)(?:\s*\((?:Confirmed Style|Secret Edition|1/\d+)\))?$",
+            t,
+            flags=re.I,
+        )
+        if not m:
+            continue
+        ser = re.sub(r"\s+", " ", m.group(1)).strip()
+        fig = re.sub(r"\s+", " ", m.group(2)).strip()
+        imgs = p.get("images") or []
+        if not fig or not imgs or not imgs[0].get("src"):
+            continue
+        price = None
+        if p.get("variants") and p["variants"][0].get("price"):
+            try:
+                pv = float(p["variants"][0]["price"])
+                if pv > 0:
+                    price = round(pv, 2)
+            except Exception:
+                pass
+        handle = p.get("handle", "")
+        tz_groups.setdefault(ser, []).append({
+            "name": fig,
+            "img": imgs[0]["src"],
+            "price": price,
+            "url": f"https://toysez.com/products/{handle}" if handle else f"https://toysez.com/collections/{shelf_slug}",
+            "created_at": (p.get("created_at") or "")[:10],
+            "secret": "secret" in tl or "1/144" in tl or "1/72" in tl,
+        })
+
+    for short, figs in tz_groups.items():
+        if len(figs) < 4 or is_existing_series(short, existing_token_sets):
+            continue
+        cand_fnames = {slugify(re.sub(r"\s*\([^)]*\)", "", f["name"])) for f in figs}
+        if any(
+            len(cand_fnames & ef) / min(len(cand_fnames), len(ef)) >= 0.40
+            for ef in existing_col_fig_names
+            if ef
+        ):
+            continue
+        existing_token_sets.append(series_tokens(short))
+        existing_col_fig_names.append(cand_fnames)
+
+        cid = f"{id_prefix}-{slugify(short)}"
+        rel_date = figs[0].get("created_at") or ""
+        data["collections"].insert(0, {
+            "id": cid,
+            "name": f"{shelf_label} · {short}",
+            "shortName": short,
+            "subtitle": f"Blind Box Series ({len(figs)} figures)",
+            **({"releaseDate": rel_date} if rel_date else {}),
+            "maker": "POP MART",
+            "accent": accent,
+            "accentSoft": accent_soft,
+            "accentText": accent_text,
+            "emoji": emoji,
+        })
+        for f in figs:
+            iid = f"{cid}-{slugify(f['name'])}"
+            if iid in used_ids:
+                continue
+            used_ids.add(iid)
+            tasks.append((iid, f["img"]))
+            if f["price"] is not None:
+                prices[iid] = f["price"]
+            data["items"].append({
+                "id": iid,
+                "collectionId": cid,
+                "name": f["name"],
+                "series": short,
+                "rarity": "Secret" if f["secret"] else "Regular",
+                "image": f"/images/{iid}.webp",
+                "sourceUrl": f["url"],
+                "imageSourceUrl": f["img"],
+                **({"priceSourceUrl": f["url"]} if f["price"] is not None else {}),
+            })
+            added += 1
+
     # Repair any missing local WebPs from imageSourceUrl
     repaired = 0
     for it in data["items"]:

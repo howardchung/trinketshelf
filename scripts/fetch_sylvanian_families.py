@@ -44,7 +44,10 @@ from common import (
     download_and_normalize_image,
     fetch_json,
     fetch_store_prices,
+    is_existing_series,
     refresh_shelf_prices,
+    series_tokens,
+    slugify,
 )
 
 SF_JSON = PROJECT_ROOT / "public" / "data" / "sylvanian-families.json"
@@ -686,6 +689,126 @@ def save_cropped_webp(
     return save_normalized_webp(sub, dest_path)
 
 
+# Known Kobee Japan JP-translated series names already covered under EN titles in the catalog
+SKIP_KOBEE_COVERED_SERIES = {
+    "baby collection secret forest series",
+    "baby craft lovers series",
+    "baby dreamy marine series",
+    "baby mysterious wizard series",
+    "baby sea friends series",
+    "baby stylish hair series",
+    "baby sweets series",
+    "dreamy parade series",
+    "fairy forest friends series",
+    "flower garden friends series",
+    "lets play in the forest series",
+}
+
+
+def discover_kobee_new_sets(
+    data: dict,
+    prods: list[dict],
+    download_tasks: list[tuple[str, str, Path]],
+) -> tuple[int, int]:
+    """Discover newly released Sylvanian Families blind-bag series from Kobee Japan."""
+    existing_token_sets = [series_tokens(c.get("shortName") or c["name"]) for c in data["collections"]]
+    existing_col_ids = {c["id"] for c in data["collections"]}
+    used_ids = {it["id"] for it in data["items"]}
+    existing_urls = {
+        u
+        for it in data["items"]
+        for u in (it.get("sourceUrl"), it.get("imageSourceUrl"))
+        if u
+    }
+
+    groups: dict[tuple[str, str], list[dict]] = {}
+    for p in prods:
+        t = (p.get("title") or "").strip()
+        tl = t.lower()
+        if "[used]" in tl or any(pat in tl for pat in SKIP_PACK_PATTERNS):
+            continue
+        m = re.match(
+            r"^(.+?Series(?:\s+\d+)?)\s+(.+?)\s+(20\d\d)\s+Sylvanian\s+Families",
+            t,
+            flags=re.I,
+        )
+        if not m:
+            continue
+        ser = re.sub(r"\s+", " ", m.group(1)).strip()
+        fig = re.sub(r"\s+", " ", m.group(2)).strip()
+        yr = m.group(3)
+        if "blind bag" in fig.lower():
+            continue
+        imgs = p.get("images") or []
+        if not imgs or not imgs[0].get("src"):
+            continue
+        handle = p.get("handle", "")
+        prod_url = f"https://store.kobeejapan.net/products/{handle}" if handle else "https://store.kobeejapan.net/collections/blind-bag"
+        groups.setdefault((ser, yr), []).append({
+            "name": fig,
+            "img": imgs[0]["src"],
+            "url": prod_url,
+            "secret": "secret" in fig.lower() or "mystery" in fig.lower(),
+        })
+
+    added_cols = 0
+    added_items = 0
+    for (ser, yr), figs in sorted(groups.items(), key=lambda kv: kv[0][1], reverse=True):
+        if len(figs) < 4:
+            continue
+        if ser.lower() in SKIP_KOBEE_COVERED_SERIES or is_existing_series(ser, existing_token_sets):
+            continue
+        overlap_urls = sum(1 for f in figs if f["url"] in existing_urls or f["img"] in existing_urls)
+        if overlap_urls >= 2:
+            continue
+
+        cid = f"sf-{slugify(ser)}"
+        if cid in existing_col_ids:
+            continue
+        existing_col_ids.add(cid)
+        existing_token_sets.append(series_tokens(ser))
+
+        data["collections"].insert(0, {
+            "id": cid,
+            "name": f"Sylvanian Families · {ser}",
+            "shortName": ser,
+            "subtitle": f"Blind Bag Series ({len(figs)} figures)",
+            "releaseDate": yr,
+            "maker": "Epoch",
+            "accent": "#7A9E7E",
+            "accentSoft": "#EEF6EF",
+            "accentText": "#3E6342",
+            "emoji": "🌼",
+        })
+        added_cols += 1
+        print(f"  [KOBEE JAPAN] +{cid}: {ser} ({len(figs)} figs, {yr})")
+
+        for f in figs:
+            iid = f"{cid}-{slugify(f['name'])}"
+            if iid in used_ids:
+                n = 2
+                while f"{iid}-{n}" in used_ids:
+                    n += 1
+                iid = f"{iid}-{n}"
+            used_ids.add(iid)
+            out_path = IMAGES_DIR / f"{iid}.webp"
+            download_tasks.append((iid, f["img"], out_path))
+            data["items"].append({
+                "id": iid,
+                "collectionId": cid,
+                "name": f["name"],
+                "series": ser,
+                "rarity": "Secret" if f["secret"] else "Regular",
+                "image": f"/images/{iid}.webp",
+                "sourceUrl": f["url"],
+                "imageSourceUrl": f["img"],
+                "priceSourceUrl": f["url"],
+            })
+            added_items += 1
+
+    return added_cols, added_items
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Unified reproducible Sylvanian Families catalog & image sync.")
     parser.add_argument("--upgrade-svgs", action="store_true", help="Upgrade SVG placeholders using live Kobee Japan photos.")
@@ -760,9 +883,13 @@ def main() -> None:
             if not args.dry_run and old_svg.exists():
                 old_svg.unlink()
 
+    # Discover newly released blind-bag series from Kobee Japan
+    kobee_prods = fetch_kobee_products()
+    discovered_cols, discovered_items = discover_kobee_new_sets(data, kobee_prods, download_tasks)
+
     # Optional: upgrade remaining .svg placeholders using live Kobee Japan individual listings
     if args.upgrade_svgs:
-        prods = fetch_kobee_products()
+        prods = kobee_prods
         print(f"Fetched {len(prods)} Kobee Japan products for SVG upgrade check")
         index: list[tuple[set[str], str, str]] = []
         for p in prods:
@@ -861,14 +988,15 @@ def main() -> None:
             except Exception as exc:
                 print(f"  WARN crop {iid}: {exc}")
 
-    if not args.dry_run and (meta_updated or upgraded_svgs):
+    if not args.dry_run and (meta_updated or upgraded_svgs or discovered_items):
         SF_JSON.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     webps = sum(1 for i in data["items"] if i["image"].endswith(".webp"))
     svgs = sum(1 for i in data["items"] if i["image"].endswith(".svg"))
     print(
         f"Summary: {len(data['collections'])} Sylvanian Families series, {len(data['items'])} figures "
-        f"({webps} WebP, {svgs} SVG | meta_updated={meta_updated}, upgraded_svgs={upgraded_svgs}, "
+        f"({webps} WebP, {svgs} SVG | discovered=+{discovered_cols}/{discovered_items}, "
+        f"meta_updated={meta_updated}, upgraded_svgs={upgraded_svgs}, "
         f"repaired_webp={repaired_webp}, repaired_svg={repaired_svg})"
     )
 
